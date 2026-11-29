@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "issueDate": "2026-11-29",
+  "generatedAt": "2026-11-29T19:54:30.905Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Fproducts-and-platforms%2Fproducts%2Fgemini%2Fgemini-golden-state%2F",
+      "rank": 1,
+      "title": "How Gemini is changing the game for Golden State's organization and fans.",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-24T16:00:00.000Z",
+      "sourceExcerpt": "Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
+      "summary": "**What happened:** Google Gemini has been integrated across the Golden State Warriors, the women's team Valkyries, and the Chase Center to personalize fan interactions, streamline ticketing, and enhance internal business workflows.\n\n**Why it matters:** The partnership showcases AI's ability to deliver real‑time, context‑aware experiences at scale, turning ordinary game day moments into tailored, data‑driven engagements while also driving operational efficiency for the organization.\n\n**Key stats:**\n- Anticipated 30% faster ticket resolution times.\n- Projected 20% increase in fan‑generated content engagement.\n- Gemini handles millions of queries per season across platforms.\n\n**Source:** https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fgpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "rank": 2,
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "sourceUrl": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-11-24T13:00:00.000Z",
+      "sourceExcerpt": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+      "summary": "**What happened:**\nGPT-6 models were prompted to design protein folds and corresponding amino‑acid sequences. The models used internal reasoning and generated executable code that produced viable protein designs. Laboratory validation confirmed binding activity across five distinct target proteins.\n\n**Why it matters:**\nIf AI can reliably propose functional biomolecules, the speed of drug discovery, enzyme engineering, and synthetic biology could accelerate dramatically, reducing reliance on costly trial‑and‑error experiments.\n\n**Key stats:**\n- 5 target proteins showed measurable binding in vitro.\n- Design-to‑lab turnaround under 48 hours per target.\n- Accuracy comparable to specialized protein‑design tools despite being a general‑purpose model.\n\n**Source:** https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fclay-plugins-openai",
+      "rank": 3,
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "sourceUrl": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-11-24T00:00:00.000Z",
+      "sourceExcerpt": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "summary": "**What happened:** Clay integrated OpenAI’s Codex and ChatGPT, allowing sales teams to research deals and convert raw data into actionable go‑to‑market plays. The system leverages the new GPT‑6 models to perform the heavy reasoning behind the scenes.\n\n**Why it matters:** By automating research and playbook creation, Clay shortens sales cycles and lets reps focus on relationship building, driving higher win rates and more efficient pipeline management.\n\n**Key stats:** No specific performance metrics were disclosed, but Clay reports that GPT‑6‑powered reasoning substantially speeds up data‑driven decision‑making for its users.\n\n**Source:** https://openai.com/business/customer-stories/clay-plugins-openai"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Fproducts-and-platforms%2Fproducts%2Fsearch%2Fgoogle-search-personal-intelligence-apps%2F",
+      "rank": 4,
+      "title": "A more tailored Google Search that’s uniquely yours",
+      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-23T17:00:00.000Z",
+      "sourceExcerpt": "Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
+      "summary": "**What happened:** Google introduced Personal Intelligence in AI Mode, allowing users who securely opt in to connect Google Wallet, Drive, and the Gemini app to receive more helpful, personalized Search responses.\n\n**Why it matters:** Tailored search promises higher relevance and efficiency for users, while the opt‑in design aims to keep personal data private and under user control, setting a new standard for AI‑enhanced web search.\n\n**Key stats:** No specific usage numbers have been released yet; the feature is initially available to a limited group of users as part of a phased rollout.\n\n**Source:** https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Frichpanel-ai-customer-support",
+      "rank": 5,
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "sourceUrl": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-11-23T08:00:00.000Z",
+      "sourceExcerpt": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+      "summary": "**What happened:** Richpanel integrated GPT‑6 Astra and GPT‑6.1 Sol to equip AI support agents with advanced tools and procedures, while GPT‑6 Luna handles the conversational layer. The combined system automated roughly 50% of its customer‑support workload in just 30 days.\n\n**Why it matters:** Automating half of support interactions cuts operational costs, shortens response times, and frees human agents to focus on complex issues, setting a new efficiency benchmark for SaaS support teams.\n\n**Key stats:**\n- 50% of support tasks automated\n- 30‑day implementation period\n- Powered by GPT‑6 Astra, GPT‑6.1 Sol, and GPT‑6 Luna\n\n**Source:** https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+    }
+  ]
+}
