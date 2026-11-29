@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-11-29",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-29",
+  "content": "Today's AI briefing from The Gradient | 2026-11-29\n\n1. How Gemini is changing the game for Golden State's organization and fans.\nGoogle Gemini has been integrated across the Golden State Warriors, the women's team Valkyries, and the Chase Center to personalize fan interactions, streamline ticketing, and enhance internal business workflows.\n\n2. GPT-6 models demonstrate intrinsic protein-design capabilities\nGPT-6 models were prompted to design protein folds and corresponding amino‑acid sequences. The models used internal reasoning and generated executable code that produced viable protein designs. Laboratory validation confirmed binding activity across five distinct target proteins.\n\n3. Clay helps sales teams win with Codex and ChatGPT\nClay integrated OpenAI’s Codex and ChatGPT, allowing sales teams to research deals and convert raw data into actionable go‑to‑market plays. The system leverages the new GPT‑6 models to perform the heavy reasoning behind the scenes.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-29\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "12c29dbd107afa852719da5aa8b946399503b3d10bbe3866dc9b78fc6ff6328f",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "7f205ca0-00bc-421a-b347-309d24cce0f6",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-11-29T19:55:14.215Z"
+}
