@@ -7,6 +7,8 @@
   "accountId": "6ac5a561b3c21905c0edcfba",
   "organizationUrn": "urn:li:organization:136824048",
   "idempotencyKey": "7f205ca0-00bc-421a-b347-309d24cce0f6",
-  "status": "submitting",
-  "firstSubmittedAt": "2026-11-29T19:55:14.215Z"
+  "status": "published",
+  "firstSubmittedAt": "2026-11-29T19:55:14.215Z",
+  "postId": "6b0c83233208445c11a66b0a",
+  "postUrl": "https://www.linkedin.com/feed/update/urn:li:share:7532894979883507713/"
 }
