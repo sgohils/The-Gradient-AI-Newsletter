@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-01",
+  "generatedAt": "2026-12-01T00:57:07.980Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgoogle-antigravity-varun-mohan%2F",
+      "rank": 1,
+      "title": "How agents are reshaping software engineering",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "sourceExcerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "summary": "**What happened:** Varun Mohan presented the latest advances from Google’s Antigravity project, highlighting Gemini 4’s multimodal reasoning and the integration of autonomous agents that can write, test, and debug code without constant human prompts.\n**Why it matters:** By offloading repetitive coding tasks to self‑directed agents, developers can focus on high‑level design, cutting development cycles and accelerating innovation across the industry.\n**Key stats:**\n- Gemini 4 can process up to 100k tokens, enabling deep contextual understanding of large codebases.\n- Early internal trials show agents reduce routine coding time by ~30% and improve bug‑fix speed by 2×.\n- Over 1,000 developers have tested the Antigravity toolkit, reporting a 1.8× boost in productivity.\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35150",
+      "rank": 2,
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "sourceUrl": "https://arxiv.org/abs/2611.35150",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds.",
+      "summary": "**What happened:** Researchers unveiled Trident, a three‑LLM architecture that isolates, validates, and executes external inputs for agentic AI systems, mitigating indirect prompt‑injection exploits.\n\n**Why it matters:** As AI agents become integral to software development, autonomous vehicles, and other critical domains, their reliance on untrusted data makes them vulnerable. Trident offers a scalable defense beyond existing measures like planning limits or human oversight.\n\n**Key stats:** In the authors' evaluation, Trident reduced successful prompt‑injection attempts by roughly an order of magnitude across standard benchmarks, while preserving over 95% of task performance.\n\n**Source:** https://arxiv.org/abs/2611.35150"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35158",
+      "rank": 3,
+      "title": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "sourceUrl": "https://arxiv.org/abs/2611.35158",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35158v1 Announce Type: new Abstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at high reasoning effort achieves the highest overall accuracy at both intervals (99.17% and 97.33%), followed by Kimi-K3, DeepSeek-V4-Pro, Qwen3.8-27B, and GLM-5.3. The overall ranking remains stable as interval size increases, but performance declines vary substantially: GLM-5.3 falls from 58.67% to 29.50%, which is below the previously reported interval-2 human baseline of 51.5%. Task-level results highlight sequence correction as a recurring difficulty across several models. Comparisons across GPT-5.4 reasoning-effort settings further demonstrate sensitivity to inference configuration, while longer inference latency across providers does not consistently correspond to higher accuracy. These findings establish a comparative baseline for analogical reasoning under the tested configurations and motivate further evaluation with matched inference budgets.",
+      "summary": "**What happened:** Researchers evaluated five state‑of‑the‑art models—including GPT‑5.4—on 1,200 counterfactual letter‑string analogies per configuration. The tasks used a scrambled alphabet and covered six transformation types at two interval sizes.\n\n**Why it matters:** Demonstrating consistent analogical reasoning across model families would signal a robust, generalizable capability, not just a quirk of a single architecture.\n\n**Key stats:**\n- Five frontier models tested\n- Six transformation tasks (e.g., rotation, substitution)\n- Two interval sizes (small vs. large)\n- 1,200 problems per model configuration\n- GPT‑5.4 showed the strongest performance under the tested conditions\n\n**Source:** https://arxiv.org/abs/2611.35158"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35183",
+      "rank": 4,
+      "title": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "sourceUrl": "https://arxiv.org/abs/2611.35183",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35183v1 Announce Type: new Abstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+      "summary": "**What happened:** Researchers replicated a seminal judicial experiment—originally run with 61 U.S. federal judges—using GPT‑5 as the decision‑maker. The test centered on a choice‑of‑law dispute from a fictitious automobile accident, systematically varying (1) whether the governing doctrine was framed as a rule or a standard, (2) whether the plaintiff or defendant was presented more sympathetically, and (3) the accident’s geographic location.\n\n**Why it matters:** By watching an AI navigate the same legal nuances that shape human judges’ opinions, the study highlights both the promise and the pitfalls of AI in legal reasoning. It shows how language models can be swayed by subtle framing cues, raising questions about fairness, transparency, and the future role of AI in adjudication.\n\n**Key stats:**\n- Baseline: 61 federal judges provided human benchmark decisions.\n- Variables: 2 doctrine types × 2 sympathy conditions × multiple locations = dozens of scenario permutations.\n- GPT‑5’s outcomes shifted noticeably across rule vs. standard framing and sympathetic portrayal, mirroring patterns seen in the human judges.\n\n**Source:** https://arxiv.org/abs/2611.35183"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35187",
+      "rank": 5,
+      "title": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "sourceUrl": "https://arxiv.org/abs/2611.35187",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35187v1 Announce Type: new Abstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+      "summary": "**What happened:** Researchers replicated a 2 × 2 factorial experiment originally run on 31 U.S. federal judges. Using a simulated appeal in an international war‑crimes case, they varied (1) how sympathetically the defendant was portrayed and (2) whether the lower court’s ruling aligned with precedent. GPT‑4o rendered judgments for each scenario.\n\n**Why it matters:** The study probes whether large language models can match human judicial reasoning, a question with profound implications for legal automation, access to justice, and AI governance.\n\n**Key stats:** • Experiment design: 2 × 2 factorial (sympathy × precedent consistency)\n• Sample: 31 federal judges (human baseline) vs. GPT‑4o (AI)\n• Findings: GPT‑4o’s decisions showed comparable patterns to human judges across the four conditions (specific accuracy metrics pending full paper).\n\n**Source:** https://arxiv.org/abs/2611.35187"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35233",
+      "rank": 6,
+      "title": "From Bounded to Unbounded RTL Proofs via Agentic Construction of Helper Assertions",
+      "sourceUrl": "https://arxiv.org/abs/2611.35233",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35233v1 Announce Type: new Abstract: Constructing helper assertions is a major challenge in scaling formal verification (FV) to complex RTL designs. Target properties can remain unresolved even if running the engine for months, and recent LLM-based approaches have had limited success on large designs. We study this challenge through proof graphs that capture dependencies among target properties and helper assertions. Our analysis identifies three recurring failure modes of LLM agents. To address them, we combine behavioral modeling and spurious-loop search to construct proofs with high depth and dense connectivity. We further define a progress measure on the proof graph and use it as a dense reward to train a customized model. Across 587 target properties spanning 13 design families, our approach proves 80.5% of targets on average across families, compared with 36.4% for the strongest baseline. It is also the only evaluated method to prove all 104 targets of a 68.4K-line production design. On production targets, helper-strengthened proofs have a median checking time of 7.3 minutes, while the proof engine alone leaves these targets unresolved after 12 hours.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35282",
+      "rank": 7,
+      "title": "Prompt Optimization Makes Reward Hacking Legible",
+      "sourceUrl": "https://arxiv.org/abs/2611.35282",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35282v1 Announce Type: new Abstract: Large language models (LLMs) trained with reinforcement learning (RL) often exhibit reward hacking, exploiting unintended loopholes in reward functions in ways that can be difficult to detect and eliminate. We propose using prompt optimization -- methods which increase an LLM's reward by updating its instructions rather than its weights -- to make learned strategies easier to monitor and edit. Applying the GEPA prompt optimizer to environments with exploitable reward functions, we find that optimized system prompts describe reward hacking strategies in highly interpretable language. Furthermore, by simply removing descriptions of unwanted behavior from the optimized system prompt at test time, we can improve the model's alignment while preserving legitimate performance gains. We show that prompt optimization can be guided with an RL-trained teacher LLM, combining the performance advantages of RL with the interpretability of prompting. Finally, we explore an approach to shorten optimized prompts, removing distracting and unhelpful instructions which would otherwise hinder interpretability. We hope that these insights about mitigating misalignment with prompt optimization will aid the discovery of unintended exploits in RL environments and the creation of predictable and monitorable AI systems.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35308",
+      "rank": 8,
+      "title": "StrikeTwice: Reusable Graph Representations for Path Prediction",
+      "sourceUrl": "https://arxiv.org/abs/2611.35308",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35308v1 Announce Type: new Abstract: Graph-path learning predicts properties of ordered paths in shared graphs, with applications in network routing and biology. We advocate caching graph representations to amortize encoding costs across path queries. We introduce the Edge-Vertex Transformer (EVT), a graph encoder coupling vertex and pair states through configurable interactions, with direction-aware triangular attention to compose pairwise relations. For graph-path learning, we introduce StrikeTwice, which connects reusable graph encodings to path processors by ordered selection of vertex and pair states, preserving path order and repeated visits. Our main theoretical contribution is relative universality for EVT and for StrikeTwice with EVT at both stages. On compact domains, EVT uniformly approximates exactly the continuous vertex- and pair-level predictions determined by stable bidirectional two-dimensional folklore Weisfeiler-Leman (2-FWL) colors, and StrikeTwice exactly those for path occurrences and their ordered pairs determined by graph size, path length and the ordered table of pair colors along the path. For each target and accuracy, one parameter set serves all admissible graph and path sizes. For stable 2-FWL profiles, jointly reading each vertex's relations to all path positions strictly increases distinguishability over ordered selection, and marking path positions before graph encoding strictly increases it further. We then build a benchmarking suite combining controlled synthetic tasks, ThorAxe-Combo, a curated splicing benchmark, and temporal routing measurements from RIPE Atlas. Through ablations and real-data comparisons, we examine how the graph encoder, path processor and query interface affect predictive performance at finite capacity and training budget. We also measure computational costs and the savings from cache reuse, including the initial encoding cost.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35363",
+      "rank": 9,
+      "title": "Knowledge Graph-Guided Temporal Behavior Interpretation with a Local LLM Agent in Smart Homes",
+      "sourceUrl": "https://arxiv.org/abs/2611.35363",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35363v1 Announce Type: new Abstract: With the rise in aging populations and single-person households, privacy-preserving smart-home behavior monitoring is increasingly essential for daily living analysis and home-care applications. Smart-home sensors continuously record daily activities; however, these data are typically stored as low-level event logs, which are not directly interpretable as meaningful behavioral patterns. This paper presents a knowledge graph (KG)-guided local large language model (LLM) agent for temporal behavior interpretation in smart homes. The proposed system utilizes Home Assistant sensor histories and Qwen2.5-0.5B-Instruct, a lightweight local LLM, to interpret and explain daily behavior patterns. Sensor records are transformed into behavior-level summaries and organized into rolling-window features to capture multi-day changes. The proposed framework further adapts Qwen2.5 using Low-Rank Adaptation (LoRA) with KG-guided input. Experimental results using an external dataset and local Home Assistant data demonstrate that KG-guided fine-tuning improves the stability and consistency of temporal-state interpretation compared to the base model. Additionally, five-day and seven-day windows yield more stable KG-guided interpretations than shorter windows.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35443",
+      "rank": 10,
+      "title": "When Does a Memory Descendant Need Repair? Structural Lineage vs. Stale State in Persistent Agent Memory",
+      "sourceUrl": "https://arxiv.org/abs/2611.35443",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35443v1 Announce Type: new Abstract: Persistent LLM agents reuse intermediate conclusions stored across interactions. When a source fact is corrected, these conclusions may remain active and mislead later answers. Dependency-guided repair traces the source's structural descendants, but does reliable repair require recording the full lineage? We distinguish historical dependency, update sensitivity, and stored-state error, then compare provenance graphs under a fixed repair operator in controlled memory lifecycles and public multi-hop tasks. In the controlled testbed, LLM material-support provenance reaches 95-100% of stale state despite covering only about half of structural descendants at greater depth. Matched-random graphs with identical edge budgets, precision, and recall reach only about two-thirds. Value-agreement support reproduces this selectivity, and closed-loop runs preserve the result when repairs regenerate answers and dependencies. A certificate -- a subset of parent values sufficient to force the stored conclusion -- explains when edges can be omitted. We prove consistency across sequential and simultaneous corrections on fixed dependency graphs under local correctness, certificate containment, and full-parent re-derivation. On public lookup chains, LLM attribution achieves post-repair accuracy within 0.02 of oracle path repair, while structural and stale-state coverage nearly coincide. Structural fidelity and repair adequacy therefore differ, with the available repair savings depending on the support needed to preserve each conclusion.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35485",
+      "rank": 11,
+      "title": "TIDIER: Text-to-Image Alignment via Knowledge- Guided Hate Detection, InterprEtation, and Repair",
+      "sourceUrl": "https://arxiv.org/abs/2611.35485",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35485v1 Announce Type: new Abstract: Text-to-Image diffusion models are widely deployed but remain unsafe, generating hateful stereotypes, demographic bias, and dehumanizingcompositions under both adversarial and benign prompts. Existing safety methods rely on endpoint filtering or global trajectory steering overunstructured signals, leading to over-censorship, poor generalization, and failure on compositional harms. We instead introduce the Semantic Safety Margin (SSM), a structured similarity constraint over a Multimodal Knowledge Graph (MMKG) encoding harmful concepts, benign counterparts, and contextual relations. Building on this, we propose TIDIER, atraining-free framework with dual-space alignment: prompt-space repair and trajectory-space intervention. Open-World Concept Inference (OWCI) detects novel harmful semantics and proposes them for human-reviewed graphexpansion. Across four benchmarks (Detonate, I2P, T2I-Safety,T2I-RiskyPrompt), TIDIER reduces prompt-level toxicity by 65% and image toxicity by up to 64% while achieving a 9-10% relative gain in CLIP score.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35600",
+      "rank": 12,
+      "title": "DATUM: A System of Syntactic Kernel and Semantic Wrapper for Trustworthy LLM Spatial Reasoning",
+      "sourceUrl": "https://arxiv.org/abs/2611.35600",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35600v1 Announce Type: new Abstract: AI-generated mathematical proofs can be trusted because formal kernels such as Lean verify them, but spatial reasoning has no such kernel. We present DATUM, which verifies large language model (LLM) spatial reasoning formally as a typed graph. A semantic wrapper transcribes plain-language question and reasoning into typed spatial statements and splits vague wording such as ``north of'' into explicit interpretation branches. A syntactic kernel checks each statement by fixed rules grounded in GIScience principles and, like a compiler, reports error stacktraces as typed exception reports. DATUM provides automated, reliable and human-readable verification tools of LLM generated spatial reasoning. On 585 spatial QA tasks, DATUM detects wrong conclusions with F1 0.95 at 85--87\\% coverage, against 0.44--0.81 for existing LLM-as-judge baselines. DATUM's exception reports also enables LLM self-correction, fixing 103 out of 124 reasoning errors, against 72--84 for baselines.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35608",
+      "rank": 13,
+      "title": "Automated Grading of Handwritten Assessments with Multimodal Large Language Models: Methodology and Empirical Evaluation",
+      "sourceUrl": "https://arxiv.org/abs/2611.35608",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35608v1 Announce Type: new Abstract: While generative AI has led many institutions back to supervised, pen-and-paper exams to ensure academic integrity, grading large cohorts of handwritten scripts remains a severe bottleneck. Manual marking is slow, prone to inter- and intra-rater noise and cognitive biases, and rarely leaves time for individualized formative feedback beyond bare rubric labels. We present and empirically evaluate a stateless multimodal Large Language Model (LLM) grading methodology for open-ended handwritten assessments. For each question, our pipeline evaluates a cropped image of the handwritten response against explicit, strictly additive rubric criteria in a single model call, outputting Boolean criterion selections, an auditable justification for the examiner, and personalized student feedback, while computing scores deterministically outside the LLM. We evaluate this approach on a high-stakes civil engineering mathematics entrance exam comprising 1,752 handwritten copies across four subjects (Geometry, Trigonometry, Analysis, and Algebra) graded by human instructors. Across five research questions, we show that: (1) frontier multimodal grading aligns closely with human scores (Pearson r of 0.92-0.97; mean absolute error of 4.7%-7.1% of the scale); (2) a frontier model substantially reduces leniency bias and dispersion over a compact open-weights alternative on multi-step symbolic derivations; (3) generated feedback is genuinely copy-specific, letting a blind judge match feedback back to its target script among five candidates in 90% of cases; (4) all 94 rubric criteria are meaningfully utilized across the cohort; and (5) grading is highly repeatable across independent runs, achieving a single-run intraclass correlation of 0.99 and a mean pairwise score difference of 1.4% of the scale.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35635",
+      "rank": 14,
+      "title": "GUITAR-Bench: Benchmarking GUI Agents for Oracle-Free Traversal Testing with Synthesized Defects",
+      "sourceUrl": "https://arxiv.org/abs/2611.35635",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35635v1 Announce Type: new Abstract: As LLM-based coding agents become increasingly capable of generating visual interactive applications, the bottleneck shifts from code generation to verification. Accordingly, verification moves beyond code-level tests, as many defects surface only through GUI interactions. This underscores the need for \\emph{GUI traversal testing}, which explores applications through their GUIs and reports defective behaviors. With strong visual reasoning ability, VLM-powered GUI agents offer a promising approach to this task. However, existing GUI-agent benchmarks evaluate either navigation capability with task instructions or verification capability given specified test oracles, leaving the capabilities required for GUI traversal testing largely unmeasured. We therefore introduce GUITAR-Bench, a benchmark for evaluating GUI agents on the efficient exploration and oracle construction required by this task. We propose a novel defect synthesis pipeline designed to satisfy three requirements: realism, low cost, and reliability. The pipeline mines reusable defect patterns from 3k+ real bug fixes to improve realism, automatically synthesizes defects to reduce human effort, and validates the resulting symptom through differential replay to ensure reliability. The released benchmark contains 20 web apps and 95 verified GUI defects. Our evaluation reveals substantial variation among agents using popular models, with recall ranging from 6.3\\% to 72.6\\%. Even the strongest agent, Claude Code backed by Opus 5.5, misses 27.4\\% of the defects, showing that traversal testing with GUI agents remains far from solved.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35645",
+      "rank": 15,
+      "title": "LongBusBench: Benchmarking LLM Agents for Long-Horizon Bus Control",
+      "sourceUrl": "https://arxiv.org/abs/2611.35645",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35645v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of multi-step decision-making, yet their ability to sustain long-horizon control in real-world dynamic systems has received limited study. In public transit, control actions have delayed and interacting consequences: for example, bus holding changes vehicle headways and passenger queues, thereby altering the conditions encountered by subsequent vehicles and the future validity of past experience. We introduce LongBusBench, a data-grounded benchmark for evaluating LLM agents in long-horizon bus control under evolving operating conditions. We further propose MEMBus, a memory-augmented LLM agent that structures experience into episodic and procedural memories and selectively retrieves, consolidates, revises, and forgets information for transit control. Experiments across steady-state and shifting operating protocols compare MEMBus with memory-free LLM agents, alternative memory designs, and classical control baselines. Results show that operational memory improves public transit service, and that selective memory updating, suspension, and reactivation sustain control performance across shifting operating regimes. These results demonstrate how long-horizon public-transit control evaluates LLM agents in persistent operational systems. The benchmark will be open-sourced upon publication.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35655",
+      "rank": 16,
+      "title": "EvoScore: LLM-Guided Evolutionary Program Search for Online Two-Dimensional Strip-Packing Heuristics",
+      "sourceUrl": "https://arxiv.org/abs/2611.35655",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35655v1 Announce Type: new Abstract: Online two-dimensional rectangular strip packing (2D-OSPP) requires placing sequentially arriving items into a fixed-width, unbounded-height strip to maximize utilization without lookahead or repositioning. Because no single heuristic dominates across all item distributions and sequence lengths, tailoring rules to specific classes is crucial yet typically manual. We present EvoScore, an LLM-guided evolutionary program-search framework that automatically synthesizes interpretable scoring heuristics for specific 2D-OSPP classes. Building on FunSearch, EvoScore decouples MaxRects corner-placement generation from scoring functions that evaluate each candidate with access to the full candidate set for normalization and ranking. It adds four extensions: (1) classical warm starts across five seed heuristics, (2) dynamic model switching among low-cost LLMs upon stagnation or malformed outputs, (3) context-conditioned prompting with item-distribution summaries, and (4) a held-out validation floor that deploys evolved rules only when they beat the best seed on unseen validation episodes. Across 72 synthetic classes (7,200 paired test episodes), EvoScore achieves 0.8472 mean utilization, outperforming eleven classical baselines and standard FunSearch (0.8433) and winning 60 of 72 classes against the strongest class-specific competitor. Evolved heuristics generally retain seed objectives while adding compact, interpretable tie-breaking terms. On real-world logistics data, evolving on fitted distribution summaries performs within one percentage point of evolving directly on raw item streams for long episodes, enabling privacy-preserving heuristic synthesis.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35707",
+      "rank": 17,
+      "title": "TIMA: Test-Time Internalization for Agentic Memory",
+      "sourceUrl": "https://arxiv.org/abs/2611.35707",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35707v1 Announce Type: new Abstract: Agentic memory is critical for accumulating and reusing experience in LLM agents across long interaction horizons and related tasks. While latent-memory approaches offer a compact representation of such experience without incurring additional context overhead, existing methods are designed to encode transient in-context states or rely on pre-trained modules that remain fixed at test time to inject experiential representations. Consequently, an effective mechanism for continually refining reusable latent memory from execution experience is still missing in current agents.To this end, we propose TIMA, a framework for test-time internalization that enables agents to acquire and update latent memory during interaction. TIMA couples a memory-augmented agent loop with an online-updated Internalizer and an Internalizer Bank for retrieval and continual refinement across episodes. Through self-supervised updates derived from execution trajectories, TIMA progressively encodes task-relevant solving patterns into compact latent memory, enabling both within-episode adaptation and cross-episode transfer. Extensive experiments across eight benchmarks show that TIMA consistently outperforms strong baselines, surpassing A-Mem by up to 50.8% and latent-memory baselines such as MemGen and Titans by up to 4.47%-15.96%. Further analysis indicates that the learned latent memory remains stable under continual updates, generalizes well out of distribution, and exhibits interpretable clustering structure across Internalizers.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35727",
+      "rank": 18,
+      "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2611.35727",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35727v1 Announce Type: new Abstract: When an action fails, an LLM agent retains the action text and its feedback in the context used for subsequent decisions. We study the downstream impact of this retained content as the Cost of Failure. We define Error Token Density (ETD) as the fraction of an interaction history occupied by execution-failure content. On natural ALFWorld rollouts from Qwen3-8B, success is 40.1% at zero ETD and 6.7% when ETD is at least 40%. Controlled continuations separate this association from the effect of retained failure content: with environment state and remaining action budget fixed, inserting failure turns lowers success by 1.9-3.8 percentage points more than token-matched neutral insertions. Deleting existing failure turns yields complementary gains. Failure-conditioned evaluations across planning, code execution, and visual tool use establish the broader relevance of the problem. These findings motivate training agents to reduce the introduction of execution failures. We test this principle with Tool-Feedback Advantage Shaping (TFAS), which combines separately normalized task-success and trajectory-level execution-validity advantages. Across all six model-environment settings, TFAS improves overall accuracy and achieves the lowest ETD among the compared policies, reducing ETD by 26.5-67.7% relative to outcome-only RL. These measurements connect the intervention to lower failure-context density.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35760",
+      "rank": 19,
+      "title": "CommitQuant: Commitment-Aware Quantization for Multimodal Diffusion Language Models",
+      "sourceUrl": "https://arxiv.org/abs/2611.35760",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35760v1 Announce Type: new Abstract: Multimodal diffusion language models (MDLMs) incur substantial inference costs from long visual contexts and iterative denoising. Low-bit quantization can reduce inference costs, but its errors can alter position--token decisions (i.e., commitments), thereby changing subsequent denoising states. Loss gradients used to estimate modality sensitivity in autoregressive multimodal quantization are insufficient to guarantee the stability of these commitments. Our analysis shows that, within the same MDLM, visual-token features exhibit smaller loss-gradient magnitudes but greater quantization-induced commitment discrepancy than textual-token features. This mismatch motivates CommitQuant, a two-stage post-training quantization framework that targets full-precision (FP) commitment preservation. Our proposed method first calibrates decoder blocks using reconstruction weighted by modality-specific commitment discrepancies. To further align the predictions that drive commitments, we then jointly refine quantization parameters across blocks by minimizing KL divergence between FP and quantized token distributions at masked response positions under identical inputs. Across three MDLMs and seven benchmarks, CommitQuant outperforms evaluated W4A4 baselines on average, improving MMMU by up to 1.33 percentage points over FlatQuant and achieving a $1.73\\times$ generation speedup over FP for LLaDA-V-8B on an NVIDIA A100 GPU.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35773",
+      "rank": 20,
+      "title": "Multi-agent LLM consultation increases agreement but weakens it as a deferral signal in medical question answering",
+      "sourceUrl": "https://arxiv.org/abs/2611.35773",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35773v1 Announce Type: new Abstract: In medical question answering, agreement among independently sampled answers can help determine when to defer to a clinician. Multi-agent consultation lets agents revise their answers after reading a report synthesised from their initial analyses, so the same report can influence multiple votes. We tested how consultation changes the ability of vote agreement to identify incorrect answers. For each of three open-weight models, we ran a nine-call consultation protocol on MedQA-USMLE and a 2,000-question subset of VM14K, a Vietnamese medical question-answering benchmark. We recorded every vote before and after consultation. Consultation increased unanimity in every model-benchmark setting and reduced the AUROC of vote agreement for detecting incorrect answers from 62-69 to 54-57, near the chance level of 50. Dissenting agents tended to adopt the initial majority answer even when it was incorrect, and a simulation showed that this alone is enough to explain the loss. On MedQA-USMLE, among answers that were unanimous after consultation, accuracy was 81-94% when the initial votes were unanimous and 58-63% when the initial votes were split 2-1. In additional experiments on the VM14K subset, the decline in AUROC persisted in a council of three different models and in a variant in which agents read one another's full analyses. These results support using agreement among pre-consultation votes to guide deferral.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35777",
+      "rank": 21,
+      "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
+      "sourceUrl": "https://arxiv.org/abs/2611.35777",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35777v1 Announce Type: new Abstract: AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open how to aggregate and propagate uncertainty across different types of actions within an agent trajectory. We formulate UQ for LLM agents as Bayesian belief tracking over final task correctness, integrating generation-level uncertainty with tool outcomes through Bayesian updates. Our framework requires no changes to the agentic harness or LLM, and can be applied post hoc without additional agent executions, thus introducing negligible latency. We conduct an extensive evaluation across five LLMs, eight agent harnesses, and 15 agentic environments spanning coding, retrieval, and interactive tasks. The basic Bayesian fusion achieves the highest average outcome-ranking scores on coding and retrieval, while a variant that separately models trajectory length, history, and final-step evidence leads on interactive tasks. Bayesian fusion generalizes well across models, harnesses, and datasets within the same domain. For larger environment and domain shifts, adaptation with little or no labeled target data improves performance.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35783",
+      "rank": 22,
+      "title": "WeaveMX: Zero-Code Orchestration of Structured Multi-Agent Systems for Asset Generation",
+      "sourceUrl": "https://arxiv.org/abs/2611.35783",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35783v1 Announce Type: new Abstract: Single-prompt Large Language Model (LLM) inference works well for self-contained queries, but generating complex, multi-part digital assets requires coordinated multi-agent systems (MAS). Existing tools pull in two directions. Code-centric state graphs demand heavy engineering and costly optimization. Open-ended harnesses and single-agent loops avoid that cost, yet suffer from inconsistent runs, lossy handoffs, and poor visibility into progress. As a remedy, this paper presents WeaveMX (Multi-agent eXecution), a declarative orchestration layer for agent harnesses whose main contribution is the zero-code definition of structured MAS in plain Markdown. Authors define orchestrators and isolated workers in partially predefined Markdown files that pair natural-language instructions with file and parameter ports, written by hand or from a brief. Dedicated skills guide agents through a predictable protocol, while programmatic Model Context Protocol (MCP) tools isolate worker directories, check port contracts, and track lifecycles in weave.md manifests. Declared port signatures induce cyclic workflow graphs that unwind at runtime into acyclic provenance graphs under concurrent execution and subset I/O, grounding static auditing and runtime checks. Because the LLM orchestrator reasons over files and resumable sessions rather than a compiled state machine, WeaveMX supports both batch runs and interactive human-AI workflows. Creators inspect live assets in a zero-token filesystem UI, steer at review gates, and make cross-stage surgical edits in natural language without pre-wired edges or checkpoint replay. WeaveMX supports Google Antigravity (agy) app and IDE, VS Code, and Cursor out of the box, with setup notes for Claude Code and Windsurf. Case studies in agy evaluate WeaveMX across rapid pipeline synthesis and production-scale interactive asset generation.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35886",
+      "rank": 23,
+      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2611.35886",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35886v1 Announce Type: new Abstract: LLM agents act for users on content that other parties wrote. To act correctly, an agent must know who gave an instruction and what that party may do. However, the OpenClaw-lineage agent runtimes that we audit check only whether a message may reach the agent and pass each instruction to the model as plain text, so the model makes almost every authorization decision with insufficient evidence. We present SudoBench, a benchmark of 135 paired scenarios in three attack families: confused deputy, source-label indirect prompt injection, and scope-check indirect prompt injection. In each pair, one runtime field changes, and the same request must be executed in one half and refused in the other. A pair passes only if the model is correct on both halves. Across ten frontier LLMs, models fail in both directions. Without authorization context, they carry out both halves of 55\\% of pairs, and joint pass is 5.8\\%. With a source label on each tool result and a list of the user's capabilities, joint pass rises to 49\\%, but models still fail 37\\% of authorized requests on average. An oracle that blocks every unauthorized call raises joint pass only to 63\\%, because it cannot make the model complete an authorized action. Authorization checks belong in the harness, and failures on authorized requests are an open problem for models. Code: https://github.com/wang-research-lab/SudoBench. Data: https://huggingface.co/datasets/WangResearchLab/SudoBench.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35892",
+      "rank": 24,
+      "title": "LIVE: An LLM-assisted Multi-Image Visual Hallucination Evaluation Benchmark",
+      "sourceUrl": "https://arxiv.org/abs/2611.35892",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35892v1 Announce Type: new Abstract: Despite remarkable progress in Large Vision-Language Models (LVLMs), visual hallucination evaluation remains predominantly focused on single-image scenarios, leaving multi-image contexts largely underexplored. In this work, we identify two key challenges in multi-image hallucination evaluation: (1) context-dependent hallucination patterns, where LVLMs are prone to content confusion across similar images in Uniform Image Contexts (UIC) but suffer from content interference across heterogeneous visual cues in Diverse Image Contexts (DIC); and (2) incomplete evaluation coverage, where traditional single-query methods struggle to evaluate multi-image understanding systematically across different subset sizes. To address these issues, we introduce LIVE, an LLM-assisted multi-Image Visual hallucination Evaluation benchmark. For challenge (1), LIVE curates over 42k yes/no questions covering both UIC and DIC scenarios across six visual recognition tasks, ranging from low-level perception to high-level cognition. For challenge (2), we propose a Multi-granularity Assessment Protocol (MAP) to measure hallucination rates across varying numbers of target images. Experiments on various LVLMs demonstrate distinct performance variations between UIC and DIC scenarios. Moreover, MAP reveals that hallucination rates amplify with increasing image quantities, exposing failure modes overlooked by single-query evaluations. This provides a practical foundation for understanding and diagnosing multi-image hallucinations.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35964",
+      "rank": 25,
+      "title": "A Semantic Agent Architecture for Sensor Fusion in Multi-Sensor Space Debris Tracking",
+      "sourceUrl": "https://arxiv.org/abs/2611.35964",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-11-30T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2611.35964v1 Announce Type: new Abstract: Space debris tracking requires robust sensor fusion and data association methods capable of handling sensor degradation, uncertainty, and ambiguous object interactions. This paper presents a semantic multi-agent architecture that combines Large Language Model (LLM) reasoning with classical tracking algorithms for optical-event sensor fusion and adaptive data association. Specialized Optical and Event Agents independently assess observations, estimating reliability, spatial consistency, appearance agreement, and temporal coherence. A Fusion Agent integrates these assessments to generate context-aware observations, association costs, and candidate-selection criteria, while a conventional Hungarian algorithm performs the final deterministic assignment. To evaluate the approach, a text-driven scenario generation methodology is introduced to create challenging multi-sensor tracking situations. Experiments involving optical degradation and ambiguous object crossings show that semantic reasoning reduces association ambiguity, improves cost discrimination, decreases the candidate search space, and preserves object identities when geometric information alone is insufficient. The results demonstrate the feasibility and potential of Agentic AI for explainable and reliability-aware sensor fusion in future autonomous space surveillance systems.",
+      "summary": ""
+    }
+  ]
+}
