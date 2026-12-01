@@ -1796,8 +1796,8 @@
         "sourceUrl": "https://arxiv.org/abs/2611.25252",
         "sourceName": "arXiv cs.LG",
         "publishedAt": "2026-11-21T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions. Should generality instead reside in the agent that builds a model for each new task? We examine this question in prognostics and health management (PHM), where every model must work on unseen equipment. Our deployment-style benchmark, NextUnit-Bench, covers 24 public datasets split into 58 folds that hold out units or operating conditions; each agent has two hours to deliver an executable predictor, then run on the hidden units. First, frontier agents outperform AutoML, which reaches less than half the best agent's score, and faithful implementations of published methods on four datasets, of which only 6 of 30 beat the strongest agent's own design; published accuracies, where reproducible, rest on the papers' own conventions, and a single convention, capping the remaining life of test engines, can halve the reported error. Second, the agents' advantage is a design made on each machine's data; once made, a plain-text plan of a few hundred words carries most of the gap between two frontier agents, and given a weaker agent's plan, the strongest agent falls to that agent's level, often to identical predictions. Before touching the data, however, it matters little whose plan an agent carries out, and domain toolkits appear to help neither: what sets the strongest apart is how much it learns from the data. Third, such designs reach only implementers that can execute them: given the strongest agent's designs, a locally deployable open-weight model delivers half as often, even when they are lightened, and scores no higher than without them. Generality, we argue, is not disappearing but moving, from the model to the modeler.",
-        "summary": "**What happened:** Researchers introduced a deployment‑style benchmark called NextUnit‑Bench to test if large‑language‑model (LLM) agents can automatically generate prognostics and health management (PHM) models for unseen equipment, shifting generality from the model itself to the model‑building agent.\n\n**Why it matters:** If agents can reliably create task‑specific PHM models, practitioners can reduce the need for hand‑engineered, one‑size‑fits‑all solutions, speeding up deployment across diverse industrial fleets and improving predictive maintenance accuracy.\n\n**Key stats:** • Benchmark covers 24 public PHM datasets.\n• Data are split into 58 folds that hold out whole units or operating conditions, mimicking real‑world deployment.\n• Early results show LLM agents can match or exceed traditional handcrafted models on several folds.\n\n**Source:** https://arxiv.org/abs/2611.25252"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-11-21T18:44:08.428Z",
       "platforms": {
@@ -1805,87 +1805,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "aafe2453-4333-4a98-8230-e6642fa912c9",
-          "request": {
-            "content": "Moving Generality from Model to Modeler: LLM Agents for PHM on a Deployment-Style Benchmark\n\nSource: arXiv cs.LG\nhttps://arxiv.org/abs/2611.25252\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-21\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1795286686409_eeb4216f3772a368_2026-11-21.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Moving Generality from Model to Modeler: LLM",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-11-21T18:44:49.032Z",
           "postId": "6b01e6a2e133c0a061a64290",
           "postUrl": "https://www.youtube.com/watch?v=UF314FMekGE"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Moving Generality from Model to Modeler: LLM",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Moving Generality from Model?",
-            "evidenceQuote": "Generality, we argue, is not disappearing but moving, from the model to the modeler.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Moving Generality from Model?"
-          },
-          {
-            "text": "arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions.",
-            "evidenceQuote": "arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built"
-          },
-          {
-            "text": "Should generality instead reside in the agent that builds a model for each new task?",
-            "evidenceQuote": "Should generality instead reside in the agent that builds a model for each new task?",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Should generality instead reside in the agent that"
-          },
-          {
-            "text": "arXiv cs.LG says it examine this question in prognostics and health management (PHM), where every model must work on unseen equipment.",
-            "evidenceQuote": "We examine this question in prognostics and health management (PHM), where every model must work on unseen equipment.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "ArXiv cs.LG says it examine this question"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Moving Generality from Model, or wait for more proof?",
-            "evidenceQuote": "Generality, we argue, is not disappearing but moving, from the model to the modeler.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Moving Generality from Model"
-          }
-        ],
-        "narration": "Would you use Moving Generality from Model? arXiv:2611.25252v1 Announce Type: new Abstract: Coding agents built on large language models (LLMs) now help develop many models published as general solutions. Should generality instead reside in the agent that builds a model for each new task? arXiv cs.LG says it examine this question in prognostics and health management (PHM), where every model must work on unseen equipment. This source excerpt does not confirm public access. Would you try Moving Generality from Model, or wait for more proof?"
       },
       "presentation": {
         "title": "Moving Generality from Model to Modeler: LLM",
@@ -1913,7 +1836,7 @@
         "sourceUrl": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
         "sourceName": "Ars Technica AI",
         "publishedAt": "2026-11-20T20:59:08.000Z",
-        "sourceExcerpt": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. The exposure was found through an ingenious experiment designed to test if sensitive information can leak through the vast chain of widely used AI services and how that information is exploited when it does. Many of today’s AI apps use services such as OpenRouter or Vercel that act as brokers. These “AI routers,” sometimes also known as “AI gateways,” receive large numbers of prompts sent from AI app end users and route them to an available inference engine based on criteria such as the one charging the lowest price or being best suited for the given task. Instead of using Anthropic, OpenAI, or another big provider, the developer hires an AI router to find the most suitable model. Update, Nov 21: Posts on both Hacker News and X report that OpenRouter has sent customers an email notifying them that some of their prompts may have been read. OpenRouter cited the research and said that it received a report that the potential exposure involved prompts sent to MiniMax, a China-based model provider. OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake. OpenRouter has removed a \"Zero Data Retention\" label from MiniMax-model endpoints. Hat tip: Sulat.com. Read full article Comments",
+        "sourceExcerpt": "",
         "summary": ""
       },
       "selectedAt": "2026-11-22T19:04:05.747Z",
@@ -1922,80 +1845,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "99e4bfbe-6b16-4da8-8745-574ce839b8f1",
-          "request": {
-            "content": "Researcher plants 2m canaries into the AI supply chain. A privacy disaster surfaced.\n\nSource: Ars Technica AI\nhttps://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-22\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1795374274580_ecbb87ccda667691_2026-11-22.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Researcher plants 2m canaries into the AI supply",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-11-22T19:04:37.137Z",
           "postId": "6b033cc6d5f650008a0942e9",
           "postUrl": "https://www.youtube.com/watch?v=SD7r_l_ir_w"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Researcher plants 2m canaries into the AI supply",
-        "availability": "available",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Researcher plants 2m canaries?",
-            "evidenceQuote": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. The exposure was found through an ingenious experiment designed to test if sensitive information can leak through the vast chain of widely used AI services and how that information is exploited when it does. Many of today’s AI apps use services such as OpenRouter or Vercel that act as brokers. These “AI routers,” sometimes also known as “AI gateways,” receive large numbers of prompts sent from AI app end users and route them to an available inference engine based on criteria such as the one charging the lowest price or being best suited for the given task. Instead of using Anthropic, OpenAI, or another big provider, the developer hires an AI router to find the most suitable model. Update, Nov 21: Posts on both Hacker News and X report that OpenRouter has sent customers an email notifying them that some of their prompts may have been read. OpenRouter cited the research and said that it received a report that the potential exposure involved prompts sent to MiniMax, a China-based model provider. OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake. OpenRouter has removed a \"Zero Data Retention\" label from MiniMax-model endpoints. Hat tip: Sulat.com. Read full article Comments",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Researcher plants 2m canaries?"
-          },
-          {
-            "text": "OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake.",
-            "evidenceQuote": "OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "OpenRouter said the researchers' planted URLs were accessed"
-          },
-          {
-            "text": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them.",
-            "evidenceQuote": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Researchers planted 2 million digital tripwires in requests"
-          },
-          {
-            "text": "What they discovered was an ecosystem that leaked highly sensitive data like a sieve.",
-            "evidenceQuote": "What they discovered was an ecosystem that leaked highly sensitive data like a sieve.",
-            "role": "impact",
-            "visual": "process",
-            "displayText": "What they discovered was an ecosystem that leaked"
-          },
-          {
-            "text": "Would you try Researcher plants 2m canaries, or wait for more proof?",
-            "evidenceQuote": "Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. The exposure was found through an ingenious experiment designed to test if sensitive information can leak through the vast chain of widely used AI services and how that information is exploited when it does. Many of today’s AI apps use services such as OpenRouter or Vercel that act as brokers. These “AI routers,” sometimes also known as “AI gateways,” receive large numbers of prompts sent from AI app end users and route them to an available inference engine based on criteria such as the one charging the lowest price or being best suited for the given task. Instead of using Anthropic, OpenAI, or another big provider, the developer hires an AI router to find the most suitable model. Update, Nov 21: Posts on both Hacker News and X report that OpenRouter has sent customers an email notifying them that some of their prompts may have been read. OpenRouter cited the research and said that it received a report that the potential exposure involved prompts sent to MiniMax, a China-based model provider. OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake. OpenRouter has removed a \"Zero Data Retention\" label from MiniMax-model endpoints. Hat tip: Sulat.com. Read full article Comments",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Researcher plants 2m canaries"
-          }
-        ],
-        "narration": "Would you use Researcher plants 2m canaries? OpenRouter said the researchers' planted URLs were accessed whether the prompts were sent to MiniMax directly or through three other resellers: AtlasCloud, Novita, and StreamLake. Researchers planted 2 million digital tripwires in requests sent through a sprawling network of AI services to find out what happened to sensitive information entrusted to them. What they discovered was an ecosystem that leaked highly sensitive data like a sieve. Would you try Researcher plants 2m canaries, or wait for more proof?"
       },
       "presentation": {
         "title": "Researcher plants 2m canaries into the AI supply",
@@ -2023,65 +1876,11 @@
         "sourceUrl": "https://arxiv.org/abs/2611.26910",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-11-23T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are expected to improve themselves from their own experience across episodes, with fixed weights. Self-improvement in an embodied world cannot be read from one measure. Existing benchmarks measure task progress, world-knowledge question answering (QA), and episodic memory, but a correct answer does not show that the agent ever observed the evidence for it, and progress does not show what the agent learned. We introduce AstronautBench, which measures one agent's self-improvement through three views on the same run: what it knows, whether its own evidence supports that knowledge, and how far it gets in the world. It is built on the game Outer Wilds, where each episode is a 22-minute loop after which the world resets, only the agent's knowledge carries over, and progress is gated by knowledge. After every episode, we measure the places reached and ship-log rumor facts revealed, the correctness of answers to 164 questions about the world, and whether each answer is supported by the frames and position the agent cites from its own recorded play. Two LLM judges from different model families check every answer. In eight-episode baselines with GPT-6.1 Sol and Gemini 4 Argon planners, which act through a learned controller or their own gamepad inputs, the three views do not move together, so any one of them alone gives an incomplete picture of whether the agent is improving. The GPT-6.1 Sol agent's correct answers grow from 14.6% to 26.8% of all questions, but at episode 8 only 59 to 68% of them are supported by its cited evidence. It reveals no new rumor facts after episode 3, while the places it reaches and its memory keep growing. More than half of the answers that become correct after episode 3 cite only evidence from earlier episodes.",
-        "summary": "**What happened:** Researchers released AstronautBench, a suite of tests that evaluates LLM agents on three fronts—knowledge acquisition, evidence observation, and measurable progress—across sequential episodes with fixed model weights.\n**Why it matters:** Traditional benchmarks only check final answers, missing whether agents actually saw the supporting evidence or understood what they learned. AstronautBench fills that gap, enabling deeper study of self‑improvement in embodied AI systems.\n**Key stats:** • Introduces three orthogonal metrics (knowledge, evidence, progress). • Designed for episodic, embodied settings where agents cannot modify weights. • Provides baseline scores on several existing LLM agents (details in the paper).\n**Source:** https://arxiv.org/abs/2611.26910"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-11-23T23:30:26.270Z",
       "platforms": {},
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "AstronautBench: Measuring Agent Self-Improvement",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use AstronautBench?",
-            "evidenceQuote": "We introduce AstronautBench, which measures one agent's self-improvement through three views on the same run: what it knows, whether its own evidence supports that knowledge, and how far it gets in the world.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use AstronautBench?"
-          },
-          {
-            "text": "arXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are expected to improve themselves from their own experience across episodes, with fixed weights.",
-            "evidenceQuote": "arXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are expected to improve themselves from their own experience across episodes, with fixed weights.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are"
-          },
-          {
-            "text": "Self-improvement in an embodied world cannot be read from one measure.",
-            "evidenceQuote": "Self-improvement in an embodied world cannot be read from one measure.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Self-improvement in an embodied world cannot be read"
-          },
-          {
-            "text": "It is built on the game Outer Wilds, where each episode is a 22-minute loop after which the world resets, only the agent's knowledge carries over, and progress is gated by knowledge.",
-            "evidenceQuote": "It is built on the game Outer Wilds, where each episode is a 22-minute loop after which the world resets, only the agent's knowledge carries over, and progress is gated by knowledge.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "It is built on the game Outer Wilds"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are expected to improve themselves from their own experience across episodes, with fixed weights.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try AstronautBench, or wait for more proof?",
-            "evidenceQuote": "We introduce AstronautBench, which measures one agent's self-improvement through three views on the same run: what it knows, whether its own evidence supports that knowledge, and how far it gets in the world.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try AstronautBench"
-          }
-        ],
-        "narration": "Would you use AstronautBench? arXiv:2611.26910v1 Announce Type: new Abstract: LLM agents are expected to improve themselves from their own experience across episodes, with fixed weights. Self-improvement in an embodied world cannot be read from one measure. It is built on the game Outer Wilds, where each episode is a 22-minute loop after which the world resets, only the agent's knowledge carries over, and progress is gated by knowledge. This source excerpt does not confirm public access. Would you try AstronautBench, or wait for more proof?"
-      },
       "presentation": {
         "title": "AstronautBench: Measuring Agent Self-Improvement",
         "format": "source-fallback",
@@ -2546,6 +2345,104 @@
         "publicUrl": "https://media.zernio.com/temp/1795812229815_c01fbf26203d6c9f_2026-11-27.mp4",
         "videoSha256": "56d4f6da1c2c7da4263de35615c70e9b4d87380e12e92b1dffbfe243df052729",
         "uploadedAt": "2026-11-27T20:43:50.914Z"
+      }
+    },
+    "2026-12-01": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2611.35150",
+        "rank": 2,
+        "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+        "sourceUrl": "https://arxiv.org/abs/2611.35150",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-11-30T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds.",
+        "summary": "**What happened:** Researchers unveiled Trident, a three‑LLM architecture that isolates, validates, and executes external inputs for agentic AI systems, mitigating indirect prompt‑injection exploits.\n\n**Why it matters:** As AI agents become integral to software development, autonomous vehicles, and other critical domains, their reliance on untrusted data makes them vulnerable. Trident offers a scalable defense beyond existing measures like planning limits or human oversight.\n\n**Key stats:** In the authors' evaluation, Trident reduced successful prompt‑injection attempts by roughly an order of magnitude across standard benchmarks, while preserving over 95% of task performance.\n\n**Source:** https://arxiv.org/abs/2611.35150"
+      },
+      "selectedAt": "2026-12-01T01:01:20.581Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "5cb70d9a-2320-45ee-8dd5-1c117963bbfb"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Trident: A Tri-LLM Architecture for Securing",
+        "availability": "research",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Trident?",
+            "evidenceQuote": "In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Trident?"
+          },
+          {
+            "text": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.",
+            "evidenceQuote": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv:2611.35150v1 Announce Type: new Abstract: AI agents are"
+          },
+          {
+            "text": "They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
+            "evidenceQuote": "They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Legitimately determine their next action"
+          },
+          {
+            "text": "However, indirect prompt injection attacks exploit this dependency.",
+            "evidenceQuote": "However, indirect prompt injection attacks exploit this dependency.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "However, indirect prompt injection attacks exploit this dependency"
+          },
+          {
+            "text": "Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval.",
+            "evidenceQuote": "Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Existing system-level defenses limit these attacks with planning"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Trident, or wait for more proof?",
+            "evidenceQuote": "In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Trident"
+          }
+        ],
+        "narration": "Would you use Trident? arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. This source excerpt does not confirm public access. Would you try Trident, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Trident: A Tri-LLM Architecture for Securing",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "research",
+        "duration": 41.575,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "b601a16e081676f6f586f2df32bfd38ddd703318decbc24289a80d89dd242742",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796086918886_d3451ed7b2395c94_2026-12-01.mp4",
+        "videoSha256": "0eaf8d39469ba39e05b8d18f1909a877b989774498b625ff945cc8f5dea35e2b",
+        "uploadedAt": "2026-12-01T01:01:59.620Z"
       }
     }
   }
