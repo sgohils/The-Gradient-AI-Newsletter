@@ -2362,7 +2362,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "5cb70d9a-2320-45ee-8dd5-1c117963bbfb",
           "request": {
             "content": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35150\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-01\nAI-generated narration. #AI #AINews #Shorts",
@@ -2387,7 +2387,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-01T01:02:01.115Z"
+          "firstSubmittedAt": "2026-12-01T01:02:01.115Z",
+          "postId": "6b0e1c8acd7adc9c99c2b3c0",
+          "postUrl": "https://www.youtube.com/watch?v=nwwNXwC8mJE"
         }
       },
       "script": {
