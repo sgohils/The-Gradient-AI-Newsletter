@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-01",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-01",
+  "content": "Today's AI briefing from The Gradient | 2026-12-01\n\n1. How agents are reshaping software engineering\nVarun Mohan presented the latest advances from Google’s Antigravity project, highlighting Gemini 4’s multimodal reasoning and the integration of autonomous agents that can write, test, and debug code without constant human prompts.\n\n2. Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems\nResearchers unveiled Trident, a three‑LLM architecture that isolates, validates, and executes external inputs for agentic AI systems, mitigating indirect prompt‑injection exploits.\n\n3. Alphabet-Sequence Analogical Reasoning Across Large Language Models\nResearchers evaluated five state‑of‑the‑art models—including GPT‑5.4—on 1,200 counterfactual letter‑string analogies per configuration. The tasks used a scrambled alphabet and covered six transformation types at two interval sizes.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-01\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "25ba0a7d986115add97b6d82880a77f3b0df39927400e2999b8042065db1dc6a",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "013da2fd-e41b-442c-9a35-42fcc11b25ef",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-01T00:58:01.238Z"
+}
