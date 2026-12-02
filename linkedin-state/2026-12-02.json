@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-02",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-02",
+  "content": "Today's AI briefing from The Gradient | 2026-12-02\n\n1. GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution\nGLIMPSE enables LLM agents to search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier iteratively refines each spatial query plan, ensuring accurate results.\n\n2. SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs\nResearchers introduced SLED (Systematic LLM Evaluation and Dual‑assessment) to jointly measure answer quality and judge consistency for legal question‑answering tasks, focusing on non‑English, low‑resource settings.\n\n3. Knowledge or Capability? Choosing the Model and Its Document as One Decision\nResearchers introduced a joint routing and knowledge‑loading framework that simultaneously picks the most suitable large language model and the optimal document or skill file to embed in its prompt for each incoming request.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-02\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "2b825f9de9f9f6600c9ddc18d0d9f43b78796c522ed11624e584d01662f409ff",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "cb2c5896-e6f2-4168-9339-9869e4925c01",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-02T10:04:13.285Z"
+}
