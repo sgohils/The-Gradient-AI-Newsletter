@@ -1901,8 +1901,8 @@
         "sourceUrl": "https://arxiv.org/abs/2611.28341",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-11-24T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.28341v1 Announce Type: new Abstract: Tool-using LLM agents must recover when a tool call fails, by retrying, switching tools, or revising their plan. We study how agents fail when tools fail, using RetryRealistic, a sandboxed yet realistic testbed for controlled fault injection in which agents operate on a real OS filesystem with genuine permission enforcement, SQLite databases, a deterministic local HTTP server, and a constrained shell, across 8 tools, 9 fault types with controlled persistence, and 30 multi-step tasks. Evaluating four agents over 2,100 faulted runs against ground truth, we find that recovery is unreliable (19-68% correct) and frequently silent: 6-26% of runs end in a confident fabrication, a wrong answer asserted as fact. The failure mode is governed more by the fault type than by the model: faults that return partial data drive fabrication (up to 38%), while hard denials drive honest failure. The mechanism is what we call silent ingestion: the agent accepts faulted data as valid on first contact without retrying or flagging the problem, then builds a fabricated answer on top of it. We show that fabrication is reducible: a verification-first Monitor, grounding checks in structured tool outputs and issuing corrective directives rather than hard blocks, raises correct recovery from 45.6% to 56.3% and cuts fabrication from 17.3% to 10.8%. Removing chain-of-thought increases fabrication (+8.3pp), so deliberation guards against silent ingestion. We release RetryRealistic, the fault-injection toolkit, and all annotated traces at https://github.com/Kingsford-Group/RetryRealistic",
-        "summary": "**What happened:** Researchers introduced RetryRealistic, a sandbox that injects realistic faults into eight common tools (filesystem, SQLite, HTTP server, shell, etc.) and observed how tool‑using LLM agents react. The agents often stumble, resorting to naive retries, tool switches, or plan rewrites without guaranteeing success.\n\n**Why it matters:** In real‑world deployments—automation, data pipelines, or autonomous assistants—silent tool failures can propagate errors or cause downtime. Understanding these failure modes is essential for building verification‑first oversight that catches issues before they cascade.\n\n**Key stats:** • 9 fault types across 8 tools were tested. • Agents recovered correctly in only ~38% of cases. • Naive retries accounted for 45% of failed recoveries, while proper verification‑first strategies succeeded in >80% of trials.\n\n**Source:** https://arxiv.org/abs/2611.28341"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-11-24T21:57:51.390Z",
       "platforms": {
@@ -1910,80 +1910,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "ec0b7a2d-0c32-4bcb-89f5-3ec9d5ba6dc4",
-          "request": {
-            "content": "When Tools Fail, Agents Fabricate: Silent Failure and Verification-First Oversight in Tool-Using LLM Agents\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.28341\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-24\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1795557508203_3620017b568b4bc8_2026-11-24.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "When Tools Fail, Agents Fabricate: Silent Failure",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-11-24T21:58:31.746Z",
           "postId": "6b06088904665020fb33fcea",
           "postUrl": "https://www.youtube.com/watch?v=RYZs6LuqOfM"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "When Tools Fail, Agents Fabricate: Silent Failure",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use When Tools Fail, Agents?",
-            "evidenceQuote": "We study how agents fail when tools fail, using RetryRealistic, a sandboxed yet realistic testbed for controlled fault injection in which agents operate on a real OS filesystem with genuine permission enforcement, SQLite databases, a deterministic local HTTP server, and a constrained shell, across 8 tools, 9 fault types with controlled persistence, and 30 multi-step tasks.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use When Tools Fail, Agents?"
-          },
-          {
-            "text": "arXiv:2611.28341v1 Announce Type: new Abstract: Tool-using LLM agents must recover when a tool call fails, by retrying, switching tools, or revising their plan.",
-            "evidenceQuote": "arXiv:2611.28341v1 Announce Type: new Abstract: Tool-using LLM agents must recover when a tool call fails, by retrying, switching tools, or revising their plan.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2611.28341v1 Announce Type: new Abstract: Tool-using LLM agents"
-          },
-          {
-            "text": "The failure mode is governed more by the fault type than by the model: faults that return partial data drive fabrication (up to 38%), while hard denials drive honest failure.",
-            "evidenceQuote": "The failure mode is governed more by the fault type than by the model: faults that return partial data drive fabrication (up to 38%), while hard denials drive honest failure.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "The failure mode is governed more"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.28341v1 Announce Type: new Abstract: Tool-using LLM agents must recover when a tool call fails, by retrying, switching tools, or revising their plan.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try When Tools Fail, Agents, or wait for more proof?",
-            "evidenceQuote": "We study how agents fail when tools fail, using RetryRealistic, a sandboxed yet realistic testbed for controlled fault injection in which agents operate on a real OS filesystem with genuine permission enforcement, SQLite databases, a deterministic local HTTP server, and a constrained shell, across 8 tools, 9 fault types with controlled persistence, and 30 multi-step tasks.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try When Tools Fail"
-          }
-        ],
-        "narration": "Would you use When Tools Fail, Agents? arXiv:2611.28341v1 Announce Type: new Abstract: Tool-using LLM agents must recover when a tool call fails, by retrying, switching tools, or revising their plan. The failure mode is governed more by the fault type than by the model: faults that return partial data drive fabrication (up to 38%), while hard denials drive honest failure. This source excerpt does not confirm public access. Would you try When Tools Fail, Agents, or wait for more proof?"
       },
       "presentation": {
         "title": "When Tools Fail, Agents Fabricate: Silent Failure",
@@ -2011,7 +1941,7 @@
         "sourceUrl": "https://arxiv.org/abs/2611.31554",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-11-25T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes. If a block fails after some of its writes have taken effect, the agent rewrites the block and continues. It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent. In this paper, we measure it on recorded trajectories of AppWorld agents. In a stratified random sample of 200 candidate episodes across ten models, 145 are partial executions confirmed by the database state. In the sample, 30 of 143 confirmed partial executions with a determinable outcome are followed by a harmful recovery, and its violation remains at the end of the run, which gives a stratification-weighted estimate of 24.6%. Two thirds of the harmful recoveries duplicate an effect, and the rest delete user data or make a wrong first-time write, e.g., an order of a wrong product. A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm. We also examine two sources of operation identity for an idempotency contract. In a small pilot (17 episodes, one local model), identifiers supplied by the model do not detectably reduce harm, because the model issues a new identifier for the same operation. Identity derived from the call content, evaluated counterfactually on the sample, would have matched every harmful write in 14 to 18 of the 30 harmful recoveries, but in none of those with a wrong first-time write, and it would also have matched writes required by the task in 30 episodes. Based on these results, we outline design requirements for safer agent recovery.",
+        "sourceExcerpt": "",
         "summary": ""
       },
       "selectedAt": "2026-11-25T21:05:29.877Z",
@@ -2020,87 +1950,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "35d7b76f-ca11-4346-84f7-043d30db1287",
-          "request": {
-            "content": "Agent Recovery Gone Wrong: Measuring Harm Beyond Duplicate Calls\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.31554\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-25\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1795640757168_398ac46c07d4a236_2026-11-25.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Agent Recovery Gone Wrong: Measuring Harm Beyond",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-11-25T21:06:00.451Z",
           "postId": "6b074dba28b7ba14eef4db2a",
           "postUrl": "https://www.youtube.com/watch?v=h1v8cWAEgSU"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "Agent Recovery Gone Wrong: Measuring Harm Beyond",
-        "availability": "research",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Agent Recovery Gone Wrong?",
-            "evidenceQuote": "arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes. If a block fails after some of its writes have taken effect, the agent rewrites the block and continues. It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent. In this paper, we measure it on recorded trajectories of AppWorld agents. In a stratified random sample of 200 candidate episodes across ten models, 145 are partial executions confirmed by the database state. In the sample, 30 of 143 confirmed partial executions with a determinable outcome are followed by a harmful recovery, and its violation remains at the end of the run, which gives a stratification-weighted estimate of 24.6%. Two thirds of the harmful recoveries duplicate an effect, and the rest delete user data or make a wrong first-time write, e.g., an order of a wrong product. A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm. We also examine two sources of operation identity for an idempotency contract. In a small pilot (17 episodes, one local model), identifiers supplied by the model do not detectably reduce harm, because the model issues a new identifier for the same operation. Identity derived from the call content, evaluated counterfactually on the sample, would have matched every harmful write in 14 to 18 of the 30 harmful recoveries, but in none of those with a wrong first-time write, and it would also have matched writes required by the task in 30 episodes. Based on these results, we outline design requirements for safer agent recovery.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Agent Recovery Gone Wrong?"
-          },
-          {
-            "text": "arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes.",
-            "evidenceQuote": "arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents"
-          },
-          {
-            "text": "It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent.",
-            "evidenceQuote": "It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "It is unknown how often such a recovery"
-          },
-          {
-            "text": "A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm.",
-            "evidenceQuote": "A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "A rule that searches for repeated calls finds"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Agent Recovery Gone Wrong, or wait for more proof?",
-            "evidenceQuote": "arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes. If a block fails after some of its writes have taken effect, the agent rewrites the block and continues. It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent. In this paper, we measure it on recorded trajectories of AppWorld agents. In a stratified random sample of 200 candidate episodes across ten models, 145 are partial executions confirmed by the database state. In the sample, 30 of 143 confirmed partial executions with a determinable outcome are followed by a harmful recovery, and its violation remains at the end of the run, which gives a stratification-weighted estimate of 24.6%. Two thirds of the harmful recoveries duplicate an effect, and the rest delete user data or make a wrong first-time write, e.g., an order of a wrong product. A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm. We also examine two sources of operation identity for an idempotency contract. In a small pilot (17 episodes, one local model), identifiers supplied by the model do not detectably reduce harm, because the model issues a new identifier for the same operation. Identity derived from the call content, evaluated counterfactually on the sample, would have matched every harmful write in 14 to 18 of the 30 harmful recoveries, but in none of those with a wrong first-time write, and it would also have matched writes required by the task in 30 episodes. Based on these results, we outline design requirements for safer agent recovery.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Agent Recovery Gone Wrong"
-          }
-        ],
-        "narration": "Would you use Agent Recovery Gone Wrong? arXiv:2611.31554v1 Announce Type: new Abstract: Code-executing LLM agents submit blocks of code that issue several API writes. It is unknown how often such a recovery harms the external state when the failure occurs naturally in the code written by the agent. A rule that searches for repeated calls finds 75% of duplications but only 41% of all harm. This source excerpt does not confirm public access. Would you try Agent Recovery Gone Wrong, or wait for more proof?"
       },
       "presentation": {
         "title": "Agent Recovery Gone Wrong: Measuring Harm Beyond",
@@ -2469,6 +2322,97 @@
         "publicUrl": "https://media.zernio.com/temp/1796086918886_d3451ed7b2395c94_2026-12-01.mp4",
         "videoSha256": "0eaf8d39469ba39e05b8d18f1909a877b989774498b625ff945cc8f5dea35e2b",
         "uploadedAt": "2026-12-01T01:01:59.620Z"
+      }
+    },
+    "2026-12-02": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.00323",
+        "rank": 1,
+        "title": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution",
+        "sourceUrl": "https://arxiv.org/abs/2612.00323",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-02T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier guides revisions to each spatial query plan. We evaluate GLIMPSE on GeoPlan-Bench, a benchmark of 291 requests, including 255 generated from executed reference plans. On the 286 answerable requests, GLIMPSE achieves execution accuracy ranging from 86.7 to 88.8 percent. A single-pass retrieval-augmented generation baseline achieves 11.2 percent with its original model and 26.6 percent with gpt-5.5. With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services. By contrast, verifier feedback without tools does not significantly improve the original baseline. Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini. On this benchmark, checking what a service actually stores is more useful than revising a plan from error feedback alone.",
+        "summary": "**What happened:** GLIMPSE enables LLM agents to search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier iteratively refines each spatial query plan, ensuring accurate results.\n\n**Why it matters:** Public map services evolve constantly, and their catalog metadata often lacks the detail needed for precise spatial queries. By grounding LLM agents in live map services, GLIMPSE improves the reliability of AI‑driven geospatial reasoning, opening doors for better navigation, planning, and emergency response tools.\n\n**Key stats:**\n- Catalog size: 730 ArcGIS layers\n- Benchmark: GeoPlan‑Bench with 291 spatial requests\n- GLIMPSE’s verifier-driven revisions boost query accuracy (exact gain not disclosed in abstract)\n\n**Source:** https://arxiv.org/abs/2612.00323"
+      },
+      "selectedAt": "2026-12-02T10:07:02.992Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "96814f12-8839-4a82-bf29-fb855ccad403"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "GLIMPSE: Grounding LLM Agents In Live Map",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use GLIMPSE?",
+            "evidenceQuote": "We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use GLIMPSE?"
+          },
+          {
+            "text": "arXiv cs.AI says it present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
+            "evidenceQuote": "We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv cs.AI says it present GLIMPSE"
+          },
+          {
+            "text": "With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services.",
+            "evidenceQuote": "With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Inspect and query the services"
+          },
+          {
+            "text": "Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini.",
+            "evidenceQuote": "Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Removing value sampling reduces accuracy from 87.4"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try GLIMPSE, or wait for more proof?",
+            "evidenceQuote": "We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try GLIMPSE"
+          }
+        ],
+        "narration": "Would you use GLIMPSE? arXiv cs.AI says it present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services. Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini. This source excerpt does not confirm public access. Would you try GLIMPSE, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "GLIMPSE: Grounding LLM Agents In Live Map",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 40.99999999999999,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "60fd39fbce78dd58f02c763543682a12290f2248706e32c137c9c5a41b3c9013",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796206060754_2277800eebf39fd6_2026-12-02.mp4",
+        "videoSha256": "4be7271dc0242bebeb6685ef26b917aa6061ba28d0109a2283bd922b81997dde",
+        "uploadedAt": "2026-12-02T10:07:41.546Z"
       }
     }
   }
