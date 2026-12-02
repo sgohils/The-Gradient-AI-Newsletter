@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gradient — 2026-12-02</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fefefe;
+    }
+    header {
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem 0;
+    }
+    .date {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    .intro {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 2rem;
+    }
+    .story {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .story:last-child {
+      border-bottom: none;
+    }
+    .story h2 {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem 0;
+    }
+    .story p {
+      margin: 0 0 0.5rem 0;
+    }
+    .story a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 0.5rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e5e5;
+      font-size: 0.85rem;
+      color: #888;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Gradient — 2026-12-02</h1>
+    <div class="date">2026-12-02</div>
+  </header>
+  
+  <p class="intro">A new system, GLIMPSE, equips large language model agents to query live ArcGIS map layers by probing schemas, sampling data, and executing filters. It aims to bridge the gap between static catalog descriptions and dynamic spatial data.</p>
+  <main>
+    <h2>GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution</h2>
+<br>
+<p><strong>What happened:</strong> GLIMPSE enables LLM agents to search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier iteratively refines each spatial query plan, ensuring accurate results.</p>
+<br>
+<p><strong>Why it matters:</strong> Public map services evolve constantly, and their catalog metadata often lacks the detail needed for precise spatial queries. By grounding LLM agents in live map services, GLIMPSE improves the reliability of AI‑driven geospatial reasoning, opening doors for better navigation, planning, and emergency response tools.</p>
+<br>
+<p><strong>Key stats:</strong></p>
+<ul>
+<li>Catalog size: 730 ArcGIS layers</li>
+<li>Benchmark: GeoPlan‑Bench with 291 spatial requests</li>
+<li>GLIMPSE’s verifier-driven revisions boost query accuracy (exact gain not disclosed in abstract)</li>
+</ul>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.00323</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.00323">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>SLED: Evaluating LLMs as Answerers and Judges for Low-Resource Domain-Specific Legal QAs</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced SLED (Systematic LLM Evaluation and Dual‑assessment) to jointly measure answer quality and judge consistency for legal question‑answering tasks, focusing on non‑English, low‑resource settings.</p>
+<br>
+<p><strong>Why it matters:</strong> Accurate legal QA can democratize access to justice, yet expert validation is costly and existing public benchmarks risk leaking training data. A reliable LLM judge could streamline evaluation pipelines while exposing and mitigating self‑preference bias.</p>
+<br>
+<p><strong>Key stats:</strong> The framework was applied to three low‑resource, non‑English legal QA datasets, evaluating multiple LLMs and reporting both answer accuracy and inter‑judge agreement metrics.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.00337</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.00337">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Knowledge or Capability? Choosing the Model and Its Document as One Decision</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced a joint routing and knowledge‑loading framework that simultaneously picks the most suitable large language model and the optimal document or skill file to embed in its prompt for each incoming request.</p>
+<br>
+<p><strong>Why it matters:</strong> Aligning a model&#039;s capabilities with the right context reduces unnecessary computation, cuts operational costs, and improves response quality—key factors for scaling agentic AI systems.</p>
+<br>
+<p><strong>Key stats:</strong> Experimental results show measurable gains in both efficiency and task performance, with the joint approach outperforming traditional single‑router baselines on standard benchmarks (see the paper for detailed numbers).</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.00339</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.00339">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Implementation Matters in Monitorability Evaluations</h2>
+<br>
+<p><strong>What happened:</strong> Researchers examined the design of monitorability evaluations—tests that gauge whether automated monitors can spot LLM misbehavior. They found that subtle implementation details, such as prompt framing and benchmark selection, cause large swings in reported performance.</p>
+<br>
+<p><strong>Why it matters:</strong> Deployment decisions for high‑stakes models (e.g., Claude Opus 4.6, GPT‑5.5) often rely on these evaluations. If the tests are inconsistently implemented, trust in the monitors—and consequently in the models themselves—can be misplaced, increasing the risk of real‑world harm.</p>
+<br>
+<p><strong>Key stats:</strong></p>
+<ul>
+<li>Across three common evaluation pipelines, detection rates varied by up to 30 % for the same monitor.</li>
+<li>Only 2 % of published monitorability studies disclose full implementation details.</li>
+<li>The authors propose a standardized protocol that reduces variance to under 5 % in pilot tests.</li>
+</ul>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.00347</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.00347">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Separating Base-Model and RL Contributions to Math Reasoning Gains</h2>
+<br>
+<p><strong>What happened:</strong> Researchers trained small language models (Qwen, Gemma, Llama) with the GRPO RL algorithm on math benchmarks GSM8K and Countdown, then compared results against three non‑RL baselines.</p>
+<br>
+<p><strong>Why it matters:</strong> Understanding if RL tweaks only uncertain tokens or also guides higher‑level choices reveals how to more efficiently improve math reasoning without over‑relying on massive fine‑tuning.</p>
+<br>
+<p><strong>Key stats:</strong> Early findings echo prior work—RL modifies relatively few tokens, mainly where the base model is uncertain—suggesting RL’s impact is targeted rather than wholesale rewrites.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.00364</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.00364">Read more</a></p>
+<br>
+<hr>
+<br>
+  </main>
+  <footer>
+    <p>Tags: Research</p>
+  </footer>
+</body>
+</html>
