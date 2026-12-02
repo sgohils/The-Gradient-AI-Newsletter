@@ -2339,7 +2339,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "96814f12-8839-4a82-bf29-fb855ccad403",
           "request": {
             "content": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.00323\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-02\nAI-generated narration. #AI #AINews #Shorts",
@@ -2364,7 +2364,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-02T10:07:42.873Z"
+          "firstSubmittedAt": "2026-12-02T10:07:42.873Z",
+          "postId": "6b0fedf0ef666d8031f18fee",
+          "postUrl": "https://www.youtube.com/watch?v=lPa0HvLp2SY"
         }
       },
       "script": {
