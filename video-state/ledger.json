@@ -2386,7 +2386,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "0018046a-4ef6-47ab-86b3-56f2701cedad",
           "request": {
             "content": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.02543\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-03\nAI-generated narration. #AI #AINews #Shorts",
@@ -2411,7 +2411,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-03T14:30:10.170Z"
+          "firstSubmittedAt": "2026-12-03T14:30:10.170Z",
+          "postId": "6b117cf3c6222658446ecf7c",
+          "postUrl": "https://www.youtube.com/watch?v=hx-U51yPMno"
         }
       },
       "script": {
