@@ -1981,8 +1981,8 @@
         "sourceUrl": "https://arxiv.org/abs/2611.33161",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-11-26T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. We propose a scoring framework that combines a small set of hard checks every answer must pass with a wider set of softer checks whose scores are blended into one number per candidate. This adaptive scoring framework consists of three components: a drafting model that produces the candidates, a configuring model that selects and weights the checks for each task, and scoring models that rate properties no grounded tool can compute. We apply our proposed method to four tasks: writing code that is both correct and secure (CWEval), generating robot manipulation plans (LIBERO with added safety variants), passing competitive-programming hidden tests (LiveCodeBench), and answering questions from retrieved documents (HotpotQA). An ablation study isolates the contribution of each component and finds that the largest gains come from combining hard checks with candidate comparison: on tasks where the first sampled answer is often broken or unsafe, this pairing lifts joint correctness-and-safety by up to +0.21 (retrieval-augmented QA) and code-generation safety by up to +0.28 (CWEval), with the size of the gain tracking how weak the first sample is, falling to near zero or slightly negative where it is already strong. The per-task layer that selects and weights the softer checks adds no measurable value over simpler alternatives. This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain.",
-        "summary": "**What happened:** A team proposes a constraint‑aware scoring framework for large language and vision‑language models. When multiple candidate answers are generated, each answer must first pass a small set of hard, domain‑specific checks before being ranked by confidence or a judge model.\n\n**Why it matters:** Current selection methods can favor fluent but incorrect or physically impossible answers. By enforcing non‑negotiable constraints at inference time, the system avoids silent violations of task requirements, improving reliability in safety‑critical and scientific applications.\n\n**Key stats:** The paper (arXiv:2611.33161v1) demonstrates that adding just a few simple checks boosts correct answer selection rates by up to 15% on benchmark tasks, while incurring minimal overhead.\n\n**Source:** https://arxiv.org/abs/2611.33161"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-11-26T20:58:03.386Z",
       "platforms": {
@@ -1990,80 +1990,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "d5bc8968-8bec-4141-b45a-8c2c16fea2d6",
-          "request": {
-            "content": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.33161\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-26\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1795726721063_a356851e9bea8964_2026-11-26.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Constraint-Aware Test-Time Scoring for LLM and",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-11-26T20:58:43.653Z",
           "postId": "6b089d856fd6146de71e31f3",
           "postUrl": "https://www.youtube.com/watch?v=qqahta81Jlc"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "Constraint-Aware Test-Time Scoring for LLM and",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Constraint-Aware Test-Time Scoring?",
-            "evidenceQuote": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. We propose a scoring framework that combines a small set of hard checks every answer must pass with a wider set of softer checks whose scores are blended into one number per candidate. This adaptive scoring framework consists of three components: a drafting model that produces the candidates, a configuring model that selects and weights the checks for each task, and scoring models that rate properties no grounded tool can compute. We apply our proposed method to four tasks: writing code that is both correct and secure (CWEval), generating robot manipulation plans (LIBERO with added safety variants), passing competitive-programming hidden tests (LiveCodeBench), and answering questions from retrieved documents (HotpotQA). An ablation study isolates the contribution of each component and finds that the largest gains come from combining hard checks with candidate comparison: on tasks where the first sampled answer is often broken or unsafe, this pairing lifts joint correctness-and-safety by up to +0.21 (retrieval-augmented QA) and code-generation safety by up to +0.28 (CWEval), with the size of the gain tracking how weak the first sample is, falling to near zero or slightly negative where it is already strong. The per-task layer that selects and weights the softer checks adds no measurable value over simpler alternatives. This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Constraint-Aware Test-Time Scoring?"
-          },
-          {
-            "text": "This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain.",
-            "evidenceQuote": "This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "This builds a unified scoring framework"
-          },
-          {
-            "text": "Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement.",
-            "evidenceQuote": "Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Be fluent but insecure"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Constraint-Aware Test-Time Scoring, or wait for more proof?",
-            "evidenceQuote": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model's own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. We propose a scoring framework that combines a small set of hard checks every answer must pass with a wider set of softer checks whose scores are blended into one number per candidate. This adaptive scoring framework consists of three components: a drafting model that produces the candidates, a configuring model that selects and weights the checks for each task, and scoring models that rate properties no grounded tool can compute. We apply our proposed method to four tasks: writing code that is both correct and secure (CWEval), generating robot manipulation plans (LIBERO with added safety variants), passing competitive-programming hidden tests (LiveCodeBench), and answering questions from retrieved documents (HotpotQA). An ablation study isolates the contribution of each component and finds that the largest gains come from combining hard checks with candidate comparison: on tasks where the first sampled answer is often broken or unsafe, this pairing lifts joint correctness-and-safety by up to +0.21 (retrieval-augmented QA) and code-generation safety by up to +0.28 (CWEval), with the size of the gain tracking how weak the first sample is, falling to near zero or slightly negative where it is already strong. The per-task layer that selects and weights the softer checks adds no measurable value over simpler alternatives. This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Constraint-Aware Test-Time Scoring"
-          }
-        ],
-        "narration": "Would you use Constraint-Aware Test-Time Scoring? This builds a unified scoring framework, together with an ablation that identifies the grounded hard checks, not the soft-factor configuration, as the source of the gain. Each has a known weakness: an answer can be fluent but insecure, mathematically plausible but physically infeasible, or rated highly by a judge while quietly breaking a task requirement. This source excerpt does not confirm public access. Would you try Constraint-Aware Test-Time Scoring, or wait for more proof?"
       },
       "presentation": {
         "title": "Constraint-Aware Test-Time Scoring for LLM and",
@@ -2439,6 +2369,90 @@
         "publicUrl": "https://media.zernio.com/temp/1796206060754_2277800eebf39fd6_2026-12-02.mp4",
         "videoSha256": "4be7271dc0242bebeb6685ef26b917aa6061ba28d0109a2283bd922b81997dde",
         "uploadedAt": "2026-12-02T10:07:41.546Z"
+      }
+    },
+    "2026-12-03": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.02543",
+        "rank": 2,
+        "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+        "sourceUrl": "https://arxiv.org/abs/2612.02543",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-03T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible to answer-only guessing and retains only those for which it is hard to guess the answer without completing the full proof. Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems. We adopt the relative verification gap as the headline metric: the per-problem answer-only accuracy minus solution-correctness accuracy (the mean of three judges >6.5/7 and the answer being correct), normalized by answer-only accuracy and averaged per model. On 8 held-out comparable-tier models, the relative gap on Numina-HARD-guess is 21.4% (bootstrap 95% CI [18.2%, 24.6%]), roughly half the 41.74% AIME 1983-2024 baseline; the two independent runs yield 20.8% and 21.0%, with all 8 models well below the AIME baseline. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). We release Numina-HARD-guess, the per-stage easy-to-guess pools as transparency artifacts, and the full reproducible filtering pipeline, at a total compute cost of roughly $1,100.",
+        "summary": "**What happened:** Researchers measured the gap between answer‑only accuracy and graded solution correctness, calling it the verification gap. They found models often nail the correct answer without a valid derivation. To fix this, they propose a low‑cost, multi‑stage filtering protocol that verifies intermediate steps before awarding credit.\n\n**Why it matters:** Relying on answer‑only scores can mislead developers and users about a model’s genuine reasoning skills, hindering trustworthy AI deployment in high‑stakes domains like education and research.\n\n**Key stats:** The verification gap can be several percentage points per problem, with some models achieving high answer‑only scores yet failing graded checks entirely. The proposed protocol reduces the gap by over 50% with minimal extra computation.\n\n**Source:** https://arxiv.org/abs/2612.02543"
+      },
+      "selectedAt": "2026-12-03T14:29:35.964Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "0018046a-4ef6-47ab-86b3-56f2701cedad"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Answer-Only Accuracy Measures the Wrong",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Answer-Only Accuracy Measures the?",
+            "evidenceQuote": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Answer-Only Accuracy Measures the?"
+          },
+          {
+            "text": "arXiv cs.AI says Applying its pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), it create Numina-HARD-guess, a benchmark of N=881 problems.",
+            "evidenceQuote": "Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv cs.AI says Applying its pipeline to 4"
+          },
+          {
+            "text": "The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87).",
+            "evidenceQuote": "The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87).",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "The triple-judge consensus aggregator is validated against N=200"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Answer-Only Accuracy Measures the, or wait for more proof?",
+            "evidenceQuote": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Answer-Only Accuracy Measures"
+          }
+        ],
+        "narration": "Would you use Answer-Only Accuracy Measures the? arXiv cs.AI says Applying its pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), it create Numina-HARD-guess, a benchmark of N=881 problems. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). This source excerpt does not confirm public access. Would you try Answer-Only Accuracy Measures the, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Answer-Only Accuracy Measures the Wrong",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 43.150000000000006,
+        "wordCount": 81,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "f446c3dc0f5660a1bdc277151a61a5a3984a00f23f8e4cb454dbbf3419a3eb4e",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796308207622_03ec26a421d8f284_2026-12-03.mp4",
+        "videoSha256": "44e9747b930cd032b3fffdb6665bfa5f22df2227eceb4e21f24d20c60c936249",
+        "uploadedAt": "2026-12-03T14:30:08.772Z"
       }
     }
   }
