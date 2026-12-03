@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-03",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-03",
+  "content": "Today's AI briefing from The Gradient | 2026-12-03\n\n1. Momentic builds software tests that adapt as products change\nMomentic launched a new testing platform that employs GPT‑6.2 Sol and GPT‑6 Luna agents to automatically generate, run, and update software tests as product code changes.\n\n2. Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation\nResearchers measured the gap between answer‑only accuracy and graded solution correctness, calling it the verification gap. They found models often nail the correct answer without a valid derivation. To fix this, they propose a low‑cost, multi‑stage filtering protocol that verifies intermediate steps before awarding…\n\n3. Language as a First-Class Citizen in Multimodal Representation Learning\nA team introduced a framework that keeps language models frozen while projecting multimodal inputs through off‑the‑shelf encoders. This removes the need to jointly train perception modules with a single LLM.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-03\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "07727096ec7fece79ffa351d6b0c1531d415031aa555acbbb9ab1fd153008cd9",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "605962c1-8fe7-4795-bdea-c773d1eb255c",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-03T14:26:31.016Z"
+}
