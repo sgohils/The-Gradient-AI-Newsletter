@@ -2419,8 +2419,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "87152b94-5e97-4d09-bacb-6ecd109d2377"
+          "status": "submitting",
+          "idempotencyKey": "87152b94-5e97-4d09-bacb-6ecd109d2377",
+          "request": {
+            "content": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.04441\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-04\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1796374200619_bab05d2b604bd4dd_2026-12-04.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "SKILLTIDE: Managing the Tencent Machine Learning",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-04T08:50:03.369Z"
         }
       },
       "script": {
