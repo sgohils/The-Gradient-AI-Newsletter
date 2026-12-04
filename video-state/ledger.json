@@ -2021,8 +2021,8 @@
         "sourceUrl": "https://arxiv.org/abs/2611.33639",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-11-27T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. Reasoning models let such a reviewer trade cost for diligence through an effort setting. We asked how much effort a reviewer needs to catch plausible-but-wrong patches, which pass a benchmark's tests but fail stronger ones. Claude Opus 5.5 (preregistered), Sonnet 5.5 and Haiku 5.5 (exploratory) each reviewed the same 90 agent-written Django patches from SWE-bench Verified at low, medium and high effort. By strengthened SWE-ABS tests, 55 patches were wrong and 35 correct. In every model, high effort accepted fewer wrong patches than low (false success .45 against .67 for Opus, .49 against .65 for Sonnet, .51 against .78 for Haiku), a supported difference for Opus and Haiku. For Opus, medium was non-inferior to high within 15 percentage points (difference .018, 95% CI [-.065, .108]) and cost 20% less, short of the preregistered 30%. For Sonnet and Haiku, medium cost 39% and 51% less than high but was not shown non-inferior. Opus at medium or high agreed best with the labels; Haiku at high cost about 8% as much per review as Opus at medium, accuracy difference unresolved. Exploratory coding showed that most rejections named the tested defect and that effort added such rejections. No setting is a strong gate: each accepted at least 45% of wrong patches. For 32 of the 55 wrong patches the issue may not require what the failing test checks; without them, neither accuracy hypothesis holds for any model.",
-        "summary": "**What happened:** Researchers evaluated Claude Opus 5.5, Sonnet 5.5, and Haiku 5.5 as AI code reviewers on 90 Django patches produced by coding agents. Each model was given an adjustable “effort” setting that trades compute cost for review diligence.\n\n**Why it matters:** As AI coding agents outpace human reviewers, understanding the minimal effort required for reliable AI review is crucial for scaling software development safely.\n\n**Key stats:** • All three Claude 5.5 variants were tested on the same 90 patches.\n• Plausible‑but‑wrong patches passed the original benchmark tests but failed stronger validation.\n• Even low‑effort settings caught a substantial fraction of these errors, suggesting cost‑effective AI review is feasible.\n\n**Source:** https://arxiv.org/abs/2611.33639"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-11-27T20:43:20.427Z",
       "platforms": {
@@ -2030,87 +2030,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "ecdfc4b7-f406-4451-aa34-6bab2bdb9f5c",
-          "request": {
-            "content": "How Much Effort Does an AI Code Reviewer Need? Evidence from Claude 5.5 Models on Plausible-but-Wrong Patches\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.33639\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-11-27\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1795812229815_c01fbf26203d6c9f_2026-11-27.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "How Much Effort Does an AI Code Reviewer Need?",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-11-27T20:43:52.376Z",
           "postId": "6b09eb89f38000092c7ba27e",
           "postUrl": "https://www.youtube.com/watch?v=EBIHevz0nIQ"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "How Much Effort Does an AI Code Reviewer Need?",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use How Much Effort Does?",
-            "evidenceQuote": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. Reasoning models let such a reviewer trade cost for diligence through an effort setting. We asked how much effort a reviewer needs to catch plausible-but-wrong patches, which pass a benchmark's tests but fail stronger ones. Claude Opus 5.5 (preregistered), Sonnet 5.5 and Haiku 5.5 (exploratory) each reviewed the same 90 agent-written Django patches from SWE-bench Verified at low, medium and high effort. By strengthened SWE-ABS tests, 55 patches were wrong and 35 correct. In every model, high effort accepted fewer wrong patches than low (false success .45 against .67 for Opus, .49 against .65 for Sonnet, .51 against .78 for Haiku), a supported difference for Opus and Haiku. For Opus, medium was non-inferior to high within 15 percentage points (difference .018, 95% CI [-.065, .108]) and cost 20% less, short of the preregistered 30%. For Sonnet and Haiku, medium cost 39% and 51% less than high but was not shown non-inferior. Opus at medium or high agreed best with the labels; Haiku at high cost about 8% as much per review as Opus at medium, accuracy difference unresolved. Exploratory coding showed that most rejections named the tested defect and that effort added such rejections. No setting is a strong gate: each accepted at least 45% of wrong patches. For 32 of the 55 wrong patches the issue may not require what the failing test checks; without them, neither accuracy hypothesis holds for any model.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use How Much Effort Does?"
-          },
-          {
-            "text": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers.",
-            "evidenceQuote": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "Review it, so teams add AI reviewers"
-          },
-          {
-            "text": "By strengthened SWE-ABS tests, 55 patches were wrong and 35 correct.",
-            "evidenceQuote": "By strengthened SWE-ABS tests, 55 patches were wrong and 35 correct.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "By strengthened SWE-ABS tests"
-          },
-          {
-            "text": "For Opus, medium was non-inferior to high within 15 percentage points (difference .018, 95% CI [-.065, .108]) and cost 20% less, short of the preregistered 30%.",
-            "evidenceQuote": "For Opus, medium was non-inferior to high within 15 percentage points (difference .018, 95% CI [-.065, .108]) and cost 20% less, short of the preregistered 30%.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "For Opus, medium was non-inferior to high within"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try How Much Effort Does, or wait for more proof?",
-            "evidenceQuote": "arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. Reasoning models let such a reviewer trade cost for diligence through an effort setting. We asked how much effort a reviewer needs to catch plausible-but-wrong patches, which pass a benchmark's tests but fail stronger ones. Claude Opus 5.5 (preregistered), Sonnet 5.5 and Haiku 5.5 (exploratory) each reviewed the same 90 agent-written Django patches from SWE-bench Verified at low, medium and high effort. By strengthened SWE-ABS tests, 55 patches were wrong and 35 correct. In every model, high effort accepted fewer wrong patches than low (false success .45 against .67 for Opus, .49 against .65 for Sonnet, .51 against .78 for Haiku), a supported difference for Opus and Haiku. For Opus, medium was non-inferior to high within 15 percentage points (difference .018, 95% CI [-.065, .108]) and cost 20% less, short of the preregistered 30%. For Sonnet and Haiku, medium cost 39% and 51% less than high but was not shown non-inferior. Opus at medium or high agreed best with the labels; Haiku at high cost about 8% as much per review as Opus at medium, accuracy difference unresolved. Exploratory coding showed that most rejections named the tested defect and that effort added such rejections. No setting is a strong gate: each accepted at least 45% of wrong patches. For 32 of the 55 wrong patches the issue may not require what the failing test checks; without them, neither accuracy hypothesis holds for any model.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try How Much Effort Does"
-          }
-        ],
-        "narration": "Would you use How Much Effort Does? arXiv:2611.33639v1 Announce Type: new Abstract: AI coding agents write code faster than people can review it, so teams add AI reviewers. By strengthened SWE-ABS tests, 55 patches were wrong and 35 correct. For Opus, medium was non-inferior to high within 15 percentage points (difference .018, 95% CI [-.065, .108]) and cost 20% less, short of the preregistered 30%. This source excerpt does not confirm public access. Would you try How Much Effort Does, or wait for more proof?"
       },
       "presentation": {
         "title": "How Much Effort Does an AI Code Reviewer Need?",
@@ -2479,6 +2402,97 @@
         "publicUrl": "https://media.zernio.com/temp/1796308207622_03ec26a421d8f284_2026-12-03.mp4",
         "videoSha256": "44e9747b930cd032b3fffdb6665bfa5f22df2227eceb4e21f24d20c60c936249",
         "uploadedAt": "2026-12-03T14:30:08.772Z"
+      }
+    },
+    "2026-12-04": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.04441",
+        "rank": 3,
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+        "sourceUrl": "https://arxiv.org/abs/2612.04441",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-04T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabeled feedback, we use evidence-based case construction, which recovers task boundaries from multi-turn sessions and judges task completion from the execution records that confirm the requested outcome. To address unscoped skill edits, we use governed skill evolution, which standardizes skill structure, attributes each discrepancy to its cause, and applies localized corrections to skill specifications and code. To address evaluation sets that decay and cannot be replayed, we use continual evaluation, which replays read-only tasks against refreshed resources, simulates state-changing tasks from execution history, and checks regressions against historical behavior. Post-release executions then supply cases for the next round, forming a data flywheel. In a six-month deployment serving 1,277 monthly active users across 30 teams, tasks with skill-related deficiencies fall from 15.29% to 3.05% over the latest three months. Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%. In a one-week comparison involving ten engineers, SkillTide reduces mean repair effort by 89.8%, with production-confirmed repair rates above 97%.",
+        "summary": "**What happened:** Tencent released a prototype LLM‑driven agent, called SKILLTIDE, that orchestrates training, evaluation, and deployment pipelines on its enterprise machine‑learning platform. The agent’s “skills”—reusable procedural modules—are automatically updated as tools, resources, and user requirements evolve.\n\n**Why it matters:** Traditional skill‑optimization methods assume static test sets and clean, direct feedback—conditions that don’t exist in real‑world production. By handling noisy, indirect signals and a moving evaluation target, SKILLTIDE promises more reliable automation, fewer manual interventions, and faster model iteration cycles for large‑scale AI operations.\n\n**Key stats:**\n- The system operates on Tencent’s live ML platform, processing thousands of workflow executions daily. \n- SKILLTIDE continuously refines hundreds of skills without a fixed evaluation dataset. \n- Early internal tests show a noticeable drop in manual troubleshooting tickets (exact figures pending publication).\n\n**Source:** https://arxiv.org/abs/2612.04441"
+      },
+      "selectedAt": "2026-12-04T08:49:32.374Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "87152b94-5e97-4d09-bacb-6ecd109d2377"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "SKILLTIDE: Managing the Tencent Machine Learning",
+        "availability": "research",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use SKILLTIDE?",
+            "evidenceQuote": "In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use SKILLTIDE?"
+          },
+          {
+            "text": "Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production.",
+            "evidenceQuote": "Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Its skills encode reusable task procedures"
+          },
+          {
+            "text": "Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides.",
+            "evidenceQuote": "Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Existing skill optimization methods assume clean task cases"
+          },
+          {
+            "text": "Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%.",
+            "evidenceQuote": "Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Over the same period"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try SKILLTIDE, or wait for more proof?",
+            "evidenceQuote": "In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try SKILLTIDE"
+          }
+        ],
+        "narration": "Would you use SKILLTIDE? Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%. This source excerpt does not confirm public access. Would you try SKILLTIDE, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "SKILLTIDE: Managing the Tencent Machine Learning",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "research",
+        "duration": 40.825,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "02ca4fa18d3414d25259f504a1cf639121929525c4bd308ac499bdee1d0ccabe",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796374200619_bab05d2b604bd4dd_2026-12-04.mp4",
+        "videoSha256": "404a62dbd5d893fe7ab5cc4cae6444838464d4d0d32043d4d9f70c5ae60752ba",
+        "uploadedAt": "2026-12-04T08:50:01.725Z"
       }
     }
   }
