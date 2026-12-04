@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-04",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-04",
+  "content": "Today's AI briefing from The Gradient | 2026-12-04\n\n1. Introducing mid-conversation instructions in the Gemini API\nGoogle announced that the Gemini API can now accept updated system instructions and tool definitions in the middle of a conversation, preserving the existing prompt cache.\n\n2. 3 Gemini holiday trends — and prompts to try\nGemini identified three dominant trends shaping the 2026 holiday market: (1) a surge in AI‑curated gift bundles, (2) travel plans focused on sustainable, off‑the‑grid destinations, and (3) a wave of “smart kitchen” swaps, where AI‑driven appliances replace traditional tools.\n\n3. SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills\nTencent released a prototype LLM‑driven agent, called SKILLTIDE, that orchestrates training, evaluation, and deployment pipelines on its enterprise machine‑learning platform. The agent’s “skills”—reusable procedural modules—are automatically updated as tools, resources, and user requirements evolve.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-04\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "964da40677e8facff6219dfe700cf3715603e207298516ee4c12c461faeb7b47",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "f4e38560-cfa4-43fd-8967-e9419cd8531a",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-04T08:46:20.680Z"
+}
