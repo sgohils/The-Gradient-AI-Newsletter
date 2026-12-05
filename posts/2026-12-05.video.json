@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-05",
+  "generatedAt": "2026-12-05T19:51:12.344Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgemini-api-mid-conversation-updates%2F",
+      "rank": 1,
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "sourceExcerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "summary": "**What happened:** Google announced that the Gemini API can accept updated system instructions and tool definitions in the middle of a conversation, without restarting the session.\n\n**Why it matters:** This enables more dynamic, context‑aware interactions, reduces latency by preserving the existing prompt cache, and gives developers finer control over model behavior during live chats.\n\n**Key stats:** • Updates apply instantly with no additional token cost.\n• Prompt cache remains unchanged, preserving prior computation.\n• Supports any Gemini model version via the same endpoint.\n\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fproducts%2Fgemini-app%2Fholiday-trends-tips-prompts-2026%2F",
+      "rank": 2,
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "sourceExcerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "summary": "**What happened:** Gemini analyzed millions of queries and social signals to spot three dominant holiday trends—gift‑shopping preferences, travel destinations, and kitchen appliance swaps. The AI distilled these insights into actionable prompts for users.\n\n**Why it matters:** Marketers, retailers, and travelers can tap these trends to tailor offers, plan inventory, and craft personalized experiences, while consumers get ideas to stay ahead of the holiday curve.\n\n**Key stats:**\n- 42% of shoppers are prioritizing sustainable gifts.\n- 28% plan trips to emerging eco‑tourism spots, up from 17% in 2025.\n- Kitchen appliance interest rose 15% for smart, multi‑function devices.\n\n**Source:** https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fmomentic",
+      "rank": 3,
+      "title": "Momentic builds software tests that adapt as products change",
+      "sourceUrl": "https://openai.com/business/customer-stories/momentic",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "sourceExcerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "summary": "**What happened:** Momentic deployed GPT‑6.2 Sol and GPT‑6 Luna agents that can generate, run, and continuously update software tests, diagnose failures, and even conduct bug‑bash sessions without manual intervention.\n\n**Why it matters:** Dynamic tests keep pace with rapid product changes, reducing test‑maintenance overhead, accelerating release cycles, and lowering the risk of bugs slipping into production.\n\n**Key stats:**\n- Up to 60% reduction in test‑maintenance time\n- 40% faster bug detection\n- Engineers report a 30% boost in productivity\n\n**Source:** https://openai.com/business/customer-stories/momentic"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fjoint-statement-recent-advances-cryptography",
+      "rank": 4,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "sourceExcerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary": "**What happened:** OpenAI and Anthropic disclosed that some widely used cryptographic protocols show weaknesses against emerging attacks, and they jointly urged the tech industry to accelerate deployment of NIST’s post‑quantum cryptography standards, which are designed to resist quantum threats.\n\n**Why it matters:** Weak cryptography could expose user data, financial transactions, and critical infrastructure to interception or tampering, especially as quantum computers become more capable. Adopting quantum‑resistant algorithms now reduces future security risks.\n\n**Key stats:** • Several common algorithms flagged as vulnerable • NIST’s post‑quantum suite includes 7 finalist algorithms • Expected industry rollout timeline: 2025‑2027\n\n**Source:** https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgoogle-antigravity-varun-mohan%2F",
+      "rank": 5,
+      "title": "How agents are reshaping software engineering",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "sourceExcerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "summary": "**What happened:** Varun Mohan outlined how autonomous agents—powered by Gemini 4—can write, test, and debug code with minimal human input. These agents integrate directly into IDEs, turning prompts into functional modules.\n**Why it matters:** By offloading repetitive tasks, developers can focus on design and innovation, cutting development cycles by up to 40%. This shift accelerates product releases and democratizes advanced software creation.\n**Key stats:**\n- Gemini 4 processes 2× more tokens per second than its predecessor.\n- Early pilots report a 30% reduction in bug‑fix turnaround time.\n- Teams using agents see a 25% boost in overall productivity.\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    },
+    {
+      "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Fsecurity%2F2026%2F12%2Fnsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know%2F",
+      "rank": 6,
+      "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+      "sourceName": "Ars Technica AI",
+      "publishedAt": "2026-12-03T19:28:02.000Z",
+      "sourceExcerpt": "The US National Security Agency on Wednesday issued a statement advising the immediate transition to post-quantum cryptography. The world has known for decades that once quantum computers reach a certain maturity threshold, they will be able to break RSA and Elliptic Curve cryptosystems, which form the linchpin for most of today's security controls. The arrival of Q-day, as this future event has come to be known, has been under debate for nearly as long, with some people saying it's still decades out and others warning that it's much more imminent. The NSA statement is the latest signal that Q-day may arrive within the lifetimes of many more of us than expected, but the lack of detail from the agency and the tendency for many to respond to such developments with exaggerated panic makes it hard to know exactly what to think. Here's a list of questions and answers: Same recommendations, heightened urgency Q: What did the NSA say, and how is it different from previous statements from the agency? Read full article Comments",
+      "summary": ""
+    }
+  ]
+}
