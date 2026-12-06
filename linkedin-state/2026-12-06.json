@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-06",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-06",
+  "content": "Today's AI briefing from The Gradient | 2026-12-06\n\n1. Introducing mid-conversation instructions in the Gemini API\nGoogle introduced the ability to send updated system instructions and tool definitions to a Gemini model in the middle of a dialogue, preserving the existing conversation context.\n\n2. 3 Gemini holiday trends — and prompts to try\nGemini analyzed billions of search queries and shopping signals to identify three dominant 2026 holiday trends – personalized tech gifts, sustainable travel experiences, and smart‑kitchen appliance swaps.\n\n3. Momentic builds software tests that adapt as products change\nMomentic deployed GPT‑6.2 Sol and GPT‑6 Luna agents to automatically generate, run, and update software tests, detect bugs, and diagnose failures in real‑time.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-06\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "ead69f0de4c9cd4e5e2c22b0699a3e37fcea3ef62a6d46f15cfa485657fe94eb",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "3b89746a-086b-453e-9c9b-25d2735bfdfb",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-06T19:52:02.121Z"
+}
