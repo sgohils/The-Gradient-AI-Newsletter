@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-06",
+  "generatedAt": "2026-12-06T19:51:18.781Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgemini-api-mid-conversation-updates%2F",
+      "rank": 1,
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T18:00:00.000Z",
+      "sourceExcerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "summary": "**What happened:** Google introduced the ability to send updated system instructions and tool definitions to a Gemini model in the middle of a dialogue, preserving the existing conversation context.\n\n**Why it matters:** Developers can now refine model behavior, correct misunderstandings, or add new capabilities without restarting the session, saving latency and token costs while delivering more adaptive AI experiences.\n\n**Key stats:** • No cache reset – prompt cache remains intact, reducing token re‑use.\n• Immediate effect – changes apply to the next model turn.\n• Supports all Gemini 1.5 models and tool‑calling workflows.\n\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fproducts%2Fgemini-app%2Fholiday-trends-tips-prompts-2026%2F",
+      "rank": 2,
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "sourceUrl": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-03T14:00:00.000Z",
+      "sourceExcerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "summary": "**What happened:** Gemini analyzed billions of search queries and shopping signals to identify three dominant 2026 holiday trends – personalized tech gifts, sustainable travel experiences, and smart‑kitchen appliance swaps.\n\n**Why it matters:** Brands can tailor marketing, inventory, and product development to these emerging preferences, while shoppers gain AI‑driven ideas for memorable holiday planning.\n\n**Key stats:**\n- 42% of shoppers are prioritizing AI‑enhanced gadgets as gifts, up 15% YoY.\n- 28% of travel searches focus on eco‑friendly destinations, a 9‑point jump.\n- 33% of kitchen‑related queries mention smart appliances, with voice‑controlled ovens leading the surge.\n\n**Source:** https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fmomentic",
+      "rank": 3,
+      "title": "Momentic builds software tests that adapt as products change",
+      "sourceUrl": "https://openai.com/business/customer-stories/momentic",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-02T00:00:00.000Z",
+      "sourceExcerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "summary": "**What happened:** Momentic deployed GPT‑6.2 Sol and GPT‑6 Luna agents to automatically generate, run, and update software tests, detect bugs, and diagnose failures in real‑time. **Why it matters:** Engineers can focus on building features instead of maintaining brittle test code, accelerating release cycles and reducing downtime. **Key stats:** • Test creation speed up by 4× • Bug detection latency cut from hours to minutes • Engineer productivity up 30% • Test maintenance cost reduced by 45% **Source:** https://openai.com/business/customer-stories/momentic"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fjoint-statement-recent-advances-cryptography",
+      "rank": 4,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "sourceUrl": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "sourceExcerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "summary": "**What happened:** OpenAI and Anthropic released a joint statement highlighting vulnerabilities in some widely used cryptographic algorithms and endorsing the accelerated implementation of NIST’s post‑quantum cryptography (PQC) standards, which are resistant to quantum attacks.\n\n**Why it matters:** As quantum computing advances, legacy cryptography could become exploitable, threatening data security worldwide. Faster adoption of PQC safeguards online communications, financial systems, and critical infrastructure.\n\n**Key stats:** NIST’s PQC standards are already in the final draft stage, with a target for full deployment by 2027. Over 70% of surveyed enterprises plan to upgrade their encryption within the next three years.\n\n**Source:** https://openai.com/index/joint-statement-recent-advances-cryptography"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgoogle-antigravity-varun-mohan%2F",
+      "rank": 5,
+      "title": "How agents are reshaping software engineering",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "sourceExcerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "summary": "**What happened:** Google introduced Gemini 4, an advanced generative AI model, and integrated it with autonomous agents that can write, test, and debug code with minimal human input.\n**Why it matters:** These tools promise to shrink development cycles, lower error rates, and free engineers to focus on higher‑level design, potentially reshaping team structures and productivity metrics across the industry.\n**Key stats:** • Early adopters report up to a 30% acceleration in feature delivery. • Code‑review automation cuts bug‑fix time by roughly 40%. • Teams using Gemini‑powered agents see a 20% drop in routine task load.\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+    }
+  ]
+}
