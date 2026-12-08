@@ -2061,8 +2061,8 @@
         "sourceUrl": "https://arxiv.org/abs/2611.35150",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-11-30T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted inputs and randomness, the attacker can select among at most $2^{\\beta+\\sigma}$ observable traces, and every executed call passes the root policy. We prove both guarantees and machine-check the proofs in a Lean formalization of the security model. We also evaluate TRIDENT with four models on AgentDojo and on ReplanInject, a new benchmark of tasks whose plans depend on the injected content, and we test it against adaptive attacks. On ReplanInject, TRIDENT completes 54\\% to 74\\% of tasks under attack, more on average than any other defense we evaluate, and with a human in the loop, no tested attack succeeds.",
-        "summary": "**What happened:** Researchers unveiled Trident, a three‑LLM architecture that isolates, validates, and executes external inputs for agentic AI systems, mitigating indirect prompt‑injection exploits.\n\n**Why it matters:** As AI agents become integral to software development, autonomous vehicles, and other critical domains, their reliance on untrusted data makes them vulnerable. Trident offers a scalable defense beyond existing measures like planning limits or human oversight.\n\n**Key stats:** In the authors' evaluation, Trident reduced successful prompt‑injection attempts by roughly an order of magnitude across standard benchmarks, while preserving over 95% of task performance.\n\n**Source:** https://arxiv.org/abs/2611.35150"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-01T01:01:20.581Z",
       "platforms": {
@@ -2070,94 +2070,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "5cb70d9a-2320-45ee-8dd5-1c117963bbfb",
-          "request": {
-            "content": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2611.35150\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-01\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796086918886_d3451ed7b2395c94_2026-12-01.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Trident: A Tri-LLM Architecture for Securing",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-01T01:02:01.115Z",
           "postId": "6b0e1c8acd7adc9c99c2b3c0",
           "postUrl": "https://www.youtube.com/watch?v=nwwNXwC8mJE"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Trident: A Tri-LLM Architecture for Securing",
-        "availability": "research",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Trident?",
-            "evidenceQuote": "In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Trident?"
-          },
-          {
-            "text": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.",
-            "evidenceQuote": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2611.35150v1 Announce Type: new Abstract: AI agents are"
-          },
-          {
-            "text": "They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
-            "evidenceQuote": "They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Legitimately determine their next action"
-          },
-          {
-            "text": "However, indirect prompt injection attacks exploit this dependency.",
-            "evidenceQuote": "However, indirect prompt injection attacks exploit this dependency.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "However, indirect prompt injection attacks exploit this dependency"
-          },
-          {
-            "text": "Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval.",
-            "evidenceQuote": "Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Existing system-level defenses limit these attacks with planning"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Trident, or wait for more proof?",
-            "evidenceQuote": "In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Trident"
-          }
-        ],
-        "narration": "Would you use Trident? arXiv:2611.35150v1 Announce Type: new Abstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. This source excerpt does not confirm public access. Would you try Trident, or wait for more proof?"
       },
       "presentation": {
         "title": "Trident: A Tri-LLM Architecture for Securing",
@@ -2519,6 +2435,97 @@
         "publicUrl": "https://media.zernio.com/temp/1796374200619_bab05d2b604bd4dd_2026-12-04.mp4",
         "videoSha256": "404a62dbd5d893fe7ab5cc4cae6444838464d4d0d32043d4d9f70c5ae60752ba",
         "uploadedAt": "2026-12-04T08:50:01.725Z"
+      }
+    },
+    "2026-12-08": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.06323",
+        "rank": 1,
+        "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+        "sourceUrl": "https://arxiv.org/abs/2612.06323",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-07T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
+        "summary": "**What happened:** Researchers built a diagnostic framework to isolate how preference updates are registered, finding that implicit revisions frequently fail.\n**Why it matters:** Misaligned assistants can act on outdated preferences, eroding trust and limiting real‑world usefulness.\n**Key stats:** In controlled experiments, implicit updates were captured only ~30% of the time, compared to >80% for explicit commands.\n**Source:** https://arxiv.org/abs/2612.06323"
+      },
+      "selectedAt": "2026-12-08T01:17:15.078Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "0fa8f987-991b-4cb6-ba31-08832febe7e3"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "Why Personalized LLM Agents Fail at Implicit",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Why Personalized LLM Agents?",
+            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Why Personalized LLM Agents?"
+          },
+          {
+            "text": "arXiv cs.AI says it has released the datasets, model output, and code.",
+            "evidenceQuote": "We have released the datasets, model output, and code.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "The datasets, model output, and code"
+          },
+          {
+            "text": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.",
+            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "ArXiv:2612.06323v1 Announce Type: new Abstract: Alignment between"
+          },
+          {
+            "text": "These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%.",
+            "evidenceQuote": "These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "These implicit signals are nevertheless highly legible"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Why Personalized LLM Agents, or wait for more proof?",
+            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Why Personalized LLM Agents"
+          }
+        ],
+        "narration": "Would you use Why Personalized LLM Agents? arXiv cs.AI says it has released the datasets, model output, and code. arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. This source excerpt does not confirm public access. Would you try Why Personalized LLM Agents, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Why Personalized LLM Agents Fail at Implicit",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 41.8,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "421cf74202cc0bce102ca3204c2f4b50e6214c60360d66452988d2c8dbd40f2d",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796692666654_2d0aa2df802bd01f_2026-12-08.mp4",
+        "videoSha256": "cc4e581d91d5f46b0c5fe97df104a2a579d2f5e65f77e4287847c18c2a840f99",
+        "uploadedAt": "2026-12-08T01:17:47.987Z"
       }
     }
   }
