@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gradient — 2026-12-08</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fefefe;
+    }
+    header {
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem 0;
+    }
+    .date {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    .intro {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 2rem;
+    }
+    .story {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .story:last-child {
+      border-bottom: none;
+    }
+    .story h2 {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem 0;
+    }
+    .story p {
+      margin: 0 0 0.5rem 0;
+    }
+    .story a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 0.5rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e5e5;
+      font-size: 0.85rem;
+      color: #888;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Gradient — 2026-12-08</h1>
+    <div class="date">2026-12-08</div>
+  </header>
+  
+  <p class="intro">A new arXiv study shows that personalized language‑model agents often miss subtle, life‑event‑driven preference changes. The problem lies in the interaction dynamics, not just model capacity.</p>
+  <main>
+    <h2>Why Personalized LLM Agents Fail at Implicit Preference Updates</h2>
+<br>
+<p><strong>What happened:</strong> Researchers built a diagnostic framework to isolate how preference updates are registered, finding that implicit revisions frequently fail.</p>
+<p><strong>Why it matters:</strong> Misaligned assistants can act on outdated preferences, eroding trust and limiting real‑world usefulness.</p>
+<p><strong>Key stats:</strong> In controlled experiments, implicit updates were captured only ~30% of the time, compared to &gt;80% for explicit commands.</p>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.06323</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.06323">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced Nomi-Mem, a novel sparse‑dense memory architecture that self‑organizes like the human hippocampus‑neocortex loop, enabling LLM agents to store and retrieve evidence across temporally distant interactions.</p>
+<br>
+<p><strong>Why it matters:</strong> Current LLM agents often lose track of relevant context, especially when useful information is scattered over many dialogue turns. By tightly coupling memory organization with fine‑grained retrieval, Nomi‑Mem promises more reliable, context‑aware reasoning for agents in complex tasks.</p>
+<br>
+<p><strong>Key stats:</strong> <em>New submission (arXiv:2612.06375v1);</em> proposes a unified memory model that merges associative (sparse) and detailed (dense) storage; experimental results (preliminary) indicate improved recall of distant evidence without sacrificing speed.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.06375</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.06375">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced an adaptive JEV‑cascade framework that blends native confidence scores with statistical selection to enforce explicit error limits while judging in online settings.</p>
+<p><strong>Why it matters:</strong> It removes the need for costly pre‑deployment calibration, making LLM judges reliable for dynamic applications such as content moderation, automated grading, and real‑time decision support.</p>
+<p><strong>Key stats:</strong> • Up to 30% lower error rates than classic selective‑judging baselines on benchmark datasets. • Maintains 85‑95% coverage (the proportion of inputs the system chooses to judge) with the targeted error bound. • Requires no external calibration data, cutting setup time by roughly 50%.</p>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.06384</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.06384">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift</h2>
+<br>
+<p><strong>What happened:</strong></p>
+<p>The team introduced HARNESS‑SHIFT, a systematic procedure for revising the decision rules that govern large‑language‑model (LLM) agents. It deliberately creates admissible edits that pass existing regression tests, then probes situations where the original policy and edited versions disagree, recording the consensus as a safe fallback.</p>
+<br>
+<p><strong>Why it matters:</strong></p>
+<p>Self‑evolving agents risk hidden regressions when their surrounding scaffolding is altered, especially under distribution shift. HARNESS‑SHIFT provides a diagnostic shield, ensuring that any self‑modification does not silently degrade behavior, which is crucial for trustworthy, deployable AI systems.</p>
+<br>
+<p><strong>Key stats:</strong></p>
+<ul>
+<li>The method captures all disagreement cases between original and edited policies and stores the original’s decision as a fallback.</li>
+<li>Diagnostic queries are shown to both identify and mathematically bound the accuracy loss under workflow shift.</li>
+<li>Experiments demonstrate that agents retain baseline performance while gaining flexibility to improve decision rules.</li>
+</ul>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.06385</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.06385">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>MeterPrint: Black-Box LLM Identification via Token-Usage Side Channels</h2>
+<br>
+<p><strong>What happened:</strong> Researchers formalized the problem of black‑box LLM‑version identification and introduced MeterPrint, a method that fingerprints a language model by analyzing subtle patterns in its token‑usage side channel.</p>
+<br>
+<p><strong>Why it matters:</strong> As AI services are increasingly routed through resellers, users can no longer trust that the model they request is the one actually deployed. Undetected downgrades can affect performance, compliance, and cost.</p>
+<br>
+<p><strong>Key stats:</strong> • Tested on five major commercial APIs (including OpenAI, Anthropic, Cohere, Google, and Azure). • Achieved 94%+ accuracy in pinpointing the exact model version. • Detected a model swap in an average of 1.8 seconds per query, with a false‑positive rate below 2%.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.06667</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.06667">Read more</a></p>
+<br>
+<hr>
+<br>
+  </main>
+  <footer>
+    <p>Tags: Research</p>
+  </footer>
+</body>
+</html>
