@@ -2452,8 +2452,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "0fa8f987-991b-4cb6-ba31-08832febe7e3"
+          "status": "submitting",
+          "idempotencyKey": "0fa8f987-991b-4cb6-ba31-08832febe7e3",
+          "request": {
+            "content": "Why Personalized LLM Agents Fail at Implicit Preference Updates\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.06323\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-08\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1796692666654_2d0aa2df802bd01f_2026-12-08.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Why Personalized LLM Agents Fail at Implicit",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-08T01:17:49.394Z"
         }
       },
       "script": {
