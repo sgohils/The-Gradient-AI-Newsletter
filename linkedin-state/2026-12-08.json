@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-08",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-08",
+  "content": "Today's AI briefing from The Gradient | 2026-12-08\n\n1. Why Personalized LLM Agents Fail at Implicit Preference Updates\nResearchers built a diagnostic framework to isolate how preference updates are registered, finding that implicit revisions frequently fail.\n\n2. Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents\nResearchers introduced Nomi-Mem, a novel sparse‑dense memory architecture that self‑organizes like the human hippocampus‑neocortex loop, enabling LLM agents to store and retrieve evidence across temporally distant interactions.\n\n3. From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades\nResearchers introduced an adaptive JEV‑cascade framework that blends native confidence scores with statistical selection to enforce explicit error limits while judging in online settings.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-08\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "c0896a98ab5a06a7b668c31be7e951bc342adfc627dfec5a470ea087e24cc870",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "13c20b48-8b00-4266-8536-45db9eba69b3",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-08T01:13:46.698Z"
+}
