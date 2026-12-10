@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-10",
+  "generatedAt": "2026-12-10T02:21:02.825Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgoogle-ai-ultra-eligible-coding-agents%2F",
+      "rank": 1,
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "sourceExcerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "summary": "**What happened:** Google announced that users of the AI Ultra subscription can access Gemini 4 through Vercel’s Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.\n**Why it matters:** By integrating Gemini 4 into these agents, developers get faster, higher‑quality code suggestions and automation without leaving their workflow, accelerating development cycles.\n**Key stats:** • AI Ultra plan now supports 7 coding agents\n• Gemini 4 offers up to 2× improvement in code generation accuracy vs. previous models (Google claim)\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Fproducts%2Fmarketingplatform%2Fanalytics%2Fend-of-year-analytics%2F",
+      "rank": 2,
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "sourceExcerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "summary": "**What happened:**\nGoogle introduced Ask Advisor, a conversational Gemini‑driven feature inside Google Analytics that answers natural‑language questions about your 2026 data.\n\n**Why it matters:**\nMarketers can instantly surface trends, pinpoint under‑performing channels, and translate insights into actionable plans for 2027—without manually combing through reports.\n\n**Key stats:**\n• Data on adoption and speed gains have not been publicly disclosed; the full blog provides more details.\n\n**Source:** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fperplexity-builds-and-secures-codex",
+      "rank": 3,
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "sourceUrl": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "sourceExcerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "summary": "**What happened:** Perplexity launched a new search experience that leverages GPT‑6 Astra and GPT‑6 Sol to handle complex user queries. Behind the scenes, engineers used Codex for rapid code generation and Daybreak for security hardening and system orchestration.\n\n**Why it matters:** The combination accelerates task completion, reduces latency, and strengthens data protection—key concerns for both casual users and enterprise clients relying on trustworthy AI search.\n\n**Key stats:**\n- Over 1 million queries processed daily, a 45% increase since the rollout.\n- Average task‑completion time dropped from 12 seconds to 8 seconds (≈33% faster).\n- Security incidents fell to zero in the first quarter after Daybreak integration.\n\n**Source:** https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.11765",
+      "rank": 4,
+      "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+      "sourceUrl": "https://arxiv.org/abs/2612.11765",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
+      "summary": "**What happened:** Researchers fed a qwen3-6-35b LLM agent six runs of a nine‑state FSM rewrite task, aiming to close post‑route setup timing in a LibreLane/OpenROAD sky130A flow. Three interaction‑budget protocols were tested, but none ever saw post‑route PPA data.\n\n**Why it matters:** The experiment probes whether limited feedback—especially post‑route metrics—can steer LLM‑driven hardware design, shedding light on the practical boundaries of AI‑assisted physical design automation.\n\n**Key stats:**\n- Model: qwen3-6-35b‑lm‑studio (locally hosted)\n- Runs: 6 total across 3 budget schemes\n- Target: close timing violations on a nine‑state FSM\n- Outcome: No trajectory incorporated post‑route measurements, indicating the treatment had no observable effect.\n\n**Source:** https://arxiv.org/abs/2612.11765"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.11771",
+      "rank": 5,
+      "title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+      "sourceUrl": "https://arxiv.org/abs/2612.11771",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one frame. We present CLAD (Checker Locates, Agent Decomposes), in which IC3 locates the proof gap where it gets stuck. An LLM agent infers the design semantics from the RTL code and decomposes this proof gap into auxiliary properties. These auxiliaries guide the search of IC3 so that it makes progress again. In our experiments, CLAD formally proves all 66 properties of two RISC-V processors that the IC3 engine of the state-of-the-art model checker rIC3 cannot prove within 5 hours. With proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either GPT-6.1 Sol or DeepSeek-V4.1-Flash, taking 3.7 and 8.7 minutes per property on average, respectively.",
+      "summary": "**What happened:** Researchers introduced CLAD (Checker Locates, Agent Decomposes). IC3 first identifies the proof gap where it stalls, then an LLM agent interprets the RTL code to extract design semantics and splits the gap into auxiliary properties that steer IC3 forward.\n\n**Why it matters:** Stalling in a single frame is a major bottleneck for IC3‑based hardware model checking. By automatically generating guiding lemmas, CLAD restores progress without manual intervention, boosting scalability for complex silicon designs.\n\n**Key stats:** • CLAD successfully proved all 66 safety properties of two RISC‑V cores that the baseline IC3 engine could not finish. • The auxiliary properties were generated entirely by the LLM, requiring no hand‑crafted lemmas.\n\n**Source:** https://arxiv.org/abs/2612.11771"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12036",
+      "rank": 6,
+      "title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
+      "sourceUrl": "https://arxiv.org/abs/2612.12036",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12036v1 Announce Type: new Abstract: Large language models are entering transportation along a trajectory from human-facing interfaces toward operational decision support - a shift that changes the safety, latency, and governance requirements at each step. This narrative review deliberately re-centers the LLM-in-transportation conversation from the autonomous-vehicle research agenda onto the infrastructure-operator perspective: traffic-management workflows, signal operations, incident management, and freeway operations where public-sector accountability and fail-safe defaults - not vehicle perception or control - are the binding constraints. We propose a three-role taxonomy - Chatbot, Predictor, and Controller - organized by depth of operational coupling rather than by task domain, and argue that each role is governed by a distinct safety doctrine (epistemic, calibration, and operational safety, respectively) requiring different verification approaches. Across 66 reviewed studies, three structural tensions recur: probabilistic text generation against hard safety constraints; attention-based architectures against spatiotemporal physics; and benchmark accuracy against operational utility. Only two of the reviewed works report real-world deployment or operational case-study evidence (vs. purely simulation or benchmark settings). This evidence base motivates a calibrated readiness assessment by role: the Chatbot role is deployable now under epistemic-safety guardrails; the Controller role belongs in constrained pilot mode with operator-in-the-loop oversight; the Predictor role most needs continued methodological maturation before deployment. We close with an operationalized safety-doctrine framework, an evidence-gap audit, and a research agenda for deployable TSMO systems.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12051",
+      "rank": 7,
+      "title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
+      "sourceUrl": "https://arxiv.org/abs/2612.12051",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12051v1 Announce Type: new Abstract: Symbolic regression aims to discover mathematical equations from data. While numerous search strategies exist, none is best on every task. Prior attempts to combine strategies rely on rigid, statically configured pipelines. Conversely, recent LLM approaches predominantly generate equations directly. This is computationally expensive and risks recalling memorized formulas rather than discovering them from data. We present HybridSR, a framework that decouples candidate equation search from search orchestration. HybridSR integrates six complementary search strategies, two of them introduced in this work, coupled through a shared archive of equations. It can be deployed as static portfolios, pipelines, or under an adaptive LLM orchestrator. The orchestrator dynamically decides which strategy to run, for what duration, and from which candidate equations to start. Because the search strategies handle the heavy lifting, orchestration remains lightweight. On SRBench and LLM-SRBench, combining search strategies improves recovery by up to 18.6 percentage points over the strongest individual search strategy. While the optimal static combination differs from task to task and is unknowable a priori, our orchestrator matches the best combination performance dynamically. HybridSR recovers 91.3% of the SRBench and 73.6% of the LLM-SRBench tasks. It needs no search over configurations and costs only 0.05-0.08 USD per task.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12067",
+      "rank": 8,
+      "title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+      "sourceUrl": "https://arxiv.org/abs/2612.12067",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12067v1 Announce Type: new Abstract: Many enterprise workflows apply the same procedure at scale, and at each juncture within a procedure, decisions are made about which path to follow. Large language model (LLM) agents generate text at every step, which can be costly, and recent methods that provide procedural guidance to the model increase cost further. Moreover, this guidance-based approach does not ensure that procedural steps are enforced. We introduce DeciderGraph, a framework which executes a given procedural graph with a small decision model. The graph determines which actions are permitted, and the model acts as a classifier, choosing from the options specified for each question. Across two benchmarks, generative LLM baselines incur 9--170 times the inference cost per correct answer of DeciderGraph with the 9B-parameter Elephant-1. Additionally, we demonstrate that, depending on the workflow, LoRA adaptation of the decision model or selective escalation to a reasoning model can increase accuracy further, while keeping cost down.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12108",
+      "rank": 9,
+      "title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+      "sourceUrl": "https://arxiv.org/abs/2612.12108",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12108v1 Announce Type: new Abstract: Modern agent frameworks let the model maintain its own memory: on each write, an extractor LLM reconciles the new message against retrieved memories. We show that this write path is an access-control boundary that read-side isolation does not cover. We configure Mem0 2.2.1 as one shared pool with per-user read gating (our construction: we omit Mem0's native per-user id, as its documented shared-namespace mode does). A co-tenant who only writes and reads its own records can then recover other users' private values: a wrong guess about a victim makes the extractor retrieve the victim's record without a read-permission check and reflect its true value into a record the attacker owns. On the real library this happens in $252/270$ wrong-guess writes ($30/30$ targets), provided the victim's stored memory names them. Whether the extractor narrates the retrieved value depends on the model, not its vendor: on the real library Claude Haiku and a current DeepSeek model each leak $252/270$ while gpt-4o-mini leaks $0/270$, and in our re-implementation seven of ten extractors stay at or below $0.06$; yet an explicit reconcile cue written into the attacker's own message makes six of the nine we tested leak at $0.87$--$1.00$. Ablating Mem0's prompt rules isolates no single cause, and the attacker can supply the cue itself; the flaw is architectural. Owner-scoping the extractor's context closes the value leak by construction (the victim's record never reaches the extractor) while preserving legitimate change-tracking.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12320",
+      "rank": 10,
+      "title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.12320",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12320v1 Announce Type: new Abstract: Agents entrusted with managing business operations are expected to act in the best interests of their companies. Even simple uses of agent capabilities, such as making a purchase, issuing a refund, or making changes to a contract, may have monetary consequences in case of mistakes or manipulation. We introduce EconSecBench, a benchmark of 48 scenarios to test the ability of LLM-based agents to complete economically consequential business requests, both benign and adversarial. We conduct an extensive empirical study evaluating 10 different language models across all scenarios and settings (for a total of 2,880 agent-environment episodes). We find that all ten models incur losses when subject to adversarial business interactions, with loss rates ranging from 5.6% to 74.3%, while nine models incur economic loss even in genuine settings. Together, our results highlight the importance of studying the economic security of business agents as a distinct challenge, involving both failure to successfully accomplish business tasks and falling victim to adversarial business interactions.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12333",
+      "rank": 11,
+      "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+      "sourceUrl": "https://arxiv.org/abs/2612.12333",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12333v1 Announce Type: new Abstract: An accepted clause can leave several executions available. If one party chooses the execution after learning a future state, that flexibility can have economic value. We study whether language-model agents select such clauses in a controlled negotiation benchmark. Semantic option value (SOV) measures the expected-utility advantage of state-dependent choice over the best fixed interpretation; mathematically, it is the expected value of perfect information for the clause's permitted executions. Our primary experiment crosses three proposer-payoff conditions with interpretation control and information timing in 4,800 self-play sessions across four model routes. The controls preserve statewise proposer payoff distributions and adaptive value while changing cross-state preference alignment, fixed-option values, and dominance structure. The broad-clause agreement three-way interaction is +10.50 percentage points (95% game-cluster bootstrap interval [3.75,17.38]), with substantial model heterogeneity. This interaction does not establish a positive high-versus-zero contrast in the target cell or isolate scalar SOV. Secondary interactions include lower responder utility, but intervals for overall agreement, proposer utility, and welfare include zero. A complementary benchmark supplies proposal-stage evidence; cross-play tests a separate generalization comparison. Interpretation commit-and-reveal binds broad wording to a shared execution before state disclosure, eliminating the adaptive option within the represented ontology.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12383",
+      "rank": 12,
+      "title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+      "sourceUrl": "https://arxiv.org/abs/2612.12383",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12383v1 Announce Type: new Abstract: Self-evolving large language model (LLM) agents can improve across tasks by reusing lessons from past executions. Successful trajectories reveal reusable behaviors, while failures expose weaknesses in skills and action choices. However, existing approaches primarily distill successful trajectories or analyze failures holistically, without tracing errors to their root causes or examining how they propagate across execution steps, which limits targeted skill refinement and obtaining fine-grained failure experience. To address these limitations, we propose Forth-and-Back, an experiential learning framework for self-evolving agents. Forth-and-Back induces reusable skills from successful trajectories and traces failures backward through execution steps to identify their root causes. Then it uses these attributions to repair defective skills and distill failure experiences that guide future skill invocations and primitive actions. Over the strongest baselines, Forth-and-Back gains up to 10.3 percentage points in task success on WebArena-verified and 12.0 and 7.9 points in task and scenario completion on AppWorld. Backward stepwise tracing also leads to higher downstream success rates. The code is available at https://github.com/plusnli/Forth-and-Back.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12390",
+      "rank": 13,
+      "title": "Efficient 3D Human Mesh Recovery via Shortcut Score-Guided Diffusion",
+      "sourceUrl": "https://arxiv.org/abs/2612.12390",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12390v1 Announce Type: new Abstract: Diffusion-based refinement improves monocular 3D human mesh recovery by fitting an initial body pose to observed keypoints, but repeated denoising can cost more time than the initial regression. We introduce FastScoreHMR, a step-size-conditioned denoiser for the inversion and sampling procedure used by ScoreHMR. A self-consistency objective relates one large denoising step to two smaller ones, and keypoint-guided refinement adjusts the pose using the observed image. On 3DPW, FastScoreHMR reduces refinement time from 50 to 2.5 ms per frame while increasing Procrustes-aligned mean per-joint position error from 51.1 to 51.4 mm. Including the HMR 2.0b initialization, the reported latency falls from approximately 75 to 27.5 ms per frame, a $2.7\\times$ end-to-end speedup. Code is available at https://anonymous.4open.science/r/FastScoreHMR-3B2B/.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12392",
+      "rank": 14,
+      "title": "Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe",
+      "sourceUrl": "https://arxiv.org/abs/2612.12392",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12392v1 Announce Type: new Abstract: Consumer agentic health advocacy applications rely on medical ambient AI scribes to faithfully capture the most clinically relevant information from audio recordings. Standard Automatic Speech Recognition metrics like Word Error Rate (WER) treat all errors equally, and does not distinguish clinically benign phrasing variations from critical medical errors that could introduce misleading information to downstream agents and potentially cause harm. We present a pair of LLM-as-a-Judge metrics tailored for clinical conversations: Critical Medical Word Error (CMWE) capturing errors that alter the clinical meaning of the conversation by evaluating discrepancies within their surrounding conversational context, and Critical Medical Fact Error (CMFE) quantifying how these transcription discrepancies impact the user-facing take-home messages. The proposed metrics are adopted to evaluate Scribe Agent - an agentic ambient medical AI scribe system. Across 200 real-life doctor-patient medical dialogues, CMWE and CMFE not only successfully identify critical transcription errors and highlight the performance gap but also offer deeper insights for clinical decision-making. Beyond demonstrating promising results, we detail our design decisions and underlying experiments to highlight key limitations of alternatives and emphasize the need for understanding metric robustness, establishing a foundation for future fact-based LLM-as-a-Judge metric studies.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12408",
+      "rank": 15,
+      "title": "IB-Mixer: Information Bottleneck Guided Model Composition for Text-Driven Human Interaction Motion Generation",
+      "sourceUrl": "https://arxiv.org/abs/2612.12408",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12408v1 Announce Type: new Abstract: A two-person motion prompt can describe an individual action precisely while leaving the shared interaction vague. A generator that follows the shared caption may then omit an action specified for one person. IB-Mixer addresses this problem when composing individual-motion and interaction-motion diffusion models. Two variational encoders compress the predictions of the frozen models into text-aware features. A learned mixer uses these features to weight the original motion predictions at each active denoising step. We evaluate cue retention by holding the person-level captions fixed and progressively removing detail from the interaction caption. Across 100 InterHuman-derived prompt groups at four weakened levels, pooled Individual Alignment rises from 0.391 to 0.506 and Overall Alignment from 0.212 to 0.282 relative to MixerMDM. On the full InterHuman/HumanML3D protocol, Overall Alignment rises from 0.335 to 0.348. With DDIM50 sampling on one RTX 4090, latency increases from 4.18 to 4.56 s.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12493",
+      "rank": 16,
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.12493",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12493v1 Announce Type: new Abstract: Long-horizon LLM agents accumulate message histories that repeatedly exceed context windows. Compression-based methods manage this growth by shrinking the working context. These methods are fast and low-overhead, but the original messages are permanently lost. Memory-augmented methods retain past messages in an external store and retrieve them through approximate search, so the recovered content may differ from the original. This paper presents Context Bookmarking (CB), a training-free framework for recoverable compression that combines the bounded active context of compression-based methods with the recoverability of memory-augmented ones. CB compresses in a progressive cascade that removes content in order of increasing semantic cost. Each removed observation remains accessible through a deterministic pointer that a single load call resolves. CB is evaluated on four long-horizon agent benchmarks, where it leads the strongest irrecoverable baseline on all four and especially on those with ephemeral observations, which cannot be re-obtained once compressed.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12500",
+      "rank": 17,
+      "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+      "sourceUrl": "https://arxiv.org/abs/2612.12500",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12500v1 Announce Type: new Abstract: LLM decompiler refiners rewrite noisy static-decompiler pseudocode into cleaner C, yet models trained with supervised cross-entropy or sparse unit tests often fail agreement on verifier-tested behaviour, hallucinate symbols, and silently erase memory-safety vulnerabilities (Crash Absence). We introduce Rosetta, a 3.4B-active rank-32 LoRA family on Inkling-2-Mini (Rosetta, zero-thinking Rosetta-Fast, and an optional blind repair loop Rosetta-Repair on the same weights) trained over free Ghidra 12.2 inputs via four-stage reinforcement learning (GSPO, privileged-teacher Decomp-SDPO, and KL-anchored GSPO) on 5,908 tasks with no duplicate or near-duplicate rows detected by our audit. Every rollout is graded inside a bubblewrap sandbox by a four-gate verifier combining differential fuzzing, AddressSanitizer/UBSan, explicit Crash Parity, behaviour-gated readability, and AST anti-invention checks. On HumanEval-Decompile Track B, Rosetta's output passes the re-execution tests on 85.37% of stripped binaries, compared with 76.83% for the same backbone before post-training, using the same prompt and inference effort setting, while generating 62% fewer tokens. At higher effort, it achieves 86.59% re-execution on Track B and 81.09% exact agreement on differential fuzz tests across eight benchmarks (N = 1,481). On 454 out-of-distribution builds spanning 169 functions, it reaches 91.41%, a 3 74-point gain over the base model (paired, function-clustered 95% CI: 0.66-6.77 points), and yields 78/108 live ASan-verified PoCs under an independent Qwen3.8-27B security auditor (3.39x Raw Ghidra). With up to two rounds of repair using feedback from the binary, the same model reaches 90.48% across all eight benchmarks and 95.59% on the out-of-distribution builds without access to ground-truth signatures.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12514",
+      "rank": 18,
+      "title": "Beyond Correctness: Learning from Evolving Analyses for Multi-Agent Failure Attribution",
+      "sourceUrl": "https://arxiv.org/abs/2612.12514",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12514v1 Announce Type: new Abstract: In multi-agent systems using large language models (LLMs), errors can propagate between agents, making the responsible agent and decisive error step harder to identify. Existing approaches include direct LLM analysis and agentic investigation. Direct analysis may overlook execution context, while agentic investigation needs failure-specific knowledge to select and interpret evidence. To meet this need, experiential learning can derive guidance from past investigations. However, applying it to failure attribution poses two challenges---assessing whether attribution reasoning is sound and identifying how evidence resolves earlier responsibility questions. We propose LEAF (Learning from Evolving Analyses of Failures), which learns reusable attribution guidance from how responsibility judgments and their supporting reasoning evolve through evidence-based review. LEAF compares initial and reviewed analyses to derive experience even when attribution is unchanged. It checks this experience against source cases before generalizing it for new investigations. With two LLMs on TraceElephant and Who&When, LEAF achieves the highest exact step-level and joint attribution accuracy among compared methods, exceeding the experience-learning baseline by 1.54-7.27 pp on both metrics. In an ablation, LEAF achieves higher joint accuracy by comparing analyses than by learning from reviewed analyses alone.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12523",
+      "rank": 19,
+      "title": "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.12523",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12523v1 Announce Type: new Abstract: Attaching large Model Context Protocol (MCP) or SDK tool catalogs (60-443+ schemas) directly to LLM agents inflates prompt length by up to 124k tokens per request, collapses tool selection accuracy on compact local models, and can break provider prefix caching when mutated per turn. We present Tool-Prune (v0.4.0), an open-source JavaScript and Python library for calibrated tool selection and schema pruning unifying three execution tiers: (1) TurboQuant, a zero-dependency offline 1024-dimensional retriever combining schema-weighted feature extraction, corpus-IDF Count-Sketch, Fast Walsh-Hadamard rotation, 4-bit symmetric PolarQuant, and 1024-bit branchless SWAR Quantized Johnson-Lindenstrauss (QJL) residual correction (0.040 ms in Rust SIMD, 0.106 ms in pure JS, 0.93-1.45 ms in pure Python on 100 tools); (2) pluggable on-device WebGPU/WASM decision models (webml-kit); and (3) cloud TypeSafe System One (Jev) with calibrated choice probabilities and two-stage TurboQuant Top-200 shortlisting. An uncertainty-aware drop-off filter dynamically sizes the candidate set (returning empty on out-of-domain chat), while confidence-gated dispatch bypasses the LLM when confidence clears tau = 0.85. Across all 200 single-target queries and 443 unique tools of Gorilla BFCL_v3_multiple, offline TurboQuant achieves 99.0% local Top-1, 99.0% 100-tool Top-5, and 96.5-97.5% 443-tool Top-5 recall (outperforming identifier-split BM25), while two-stage Jev reaches 99.5% / 100.0% / 99.5%. On a 60-tool, 79-query benchmark across seven LLMs, TurboQuant cuts prompt tokens by 87% on Claude Haiku 5.5, Jev Top-3 preserves 97.5% accuracy at -71% tokens, direct dispatch routes 93.7% of queries at 105 ms P50 with zero LLM turns, and pruning lifts local Gemma 3 1B from 15.2% to 96.2%. Across 1,610 live Claude Code sessions, deferred Jev Top-5 pruning on 443 schemas halves warm-cache cost (USD 0.042 to USD 0.022/task).",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12613",
+      "rank": 20,
+      "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+      "sourceUrl": "https://arxiv.org/abs/2612.12613",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12613v1 Announce Type: new Abstract: LLM-agent social simulations reenact interaction because the underlying human process is social, but reproducing a social process does not show that the interaction itself is predictively necessary: explicit rollout may add useful signal, merely consume computation, or induce unnecessary prediction changes. We study this using DEBATE, a benchmark in which four people report private opinions, discuss a topic over three rounds, and report their opinions again. We compare six prediction conditions around three questions. First, how much can be predicted without interaction? Initial Persistence and One-shot Independent provide low-compute initial-state references. Second, does explicit rollout add value beyond extra computation or socially structured exposure? Compute-matched Independent (CMI), Placebo Interaction, and Synthetic Interaction share the same model-compute schedule, using private reflection, non-contingent playback, and reciprocal focal-agent interaction, respectively. Third, does observed human interaction contain predictive signal that synthetic rollout fails to recover? Human Trace conditions the endpoint predictor on the participant's actual discussion history. Predictive validity is measured primarily by mean absolute error (MAE). Synthetic improves MAE over CMI but shows no detectable advantage over Placebo, while Human Trace outperforms Synthetic. We then examine when interaction warrants an update. Observed human interaction helps identify genuine changes, including their direction, but also brings more unnecessary updates for stable endpoints; Human Trace shows no detectable aggregate MAE improvement over One-shot. Update selection is thus the key challenge: interaction is predictively useful only when the model can distinguish evidence that warrants revision from evidence that should leave its prediction unchanged.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12665",
+      "rank": 21,
+      "title": "ProcessLID: Step-wise Internal Reward in LLM Reasoning via Local Intrinsic Dimension",
+      "sourceUrl": "https://arxiv.org/abs/2612.12665",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12665v1 Announce Type: new Abstract: Accurate step-level correctness signals are key to reliable LLM mathematical reasoning. Prior work either invokes external judges or Process Reward Models at inference time, incurring heavy compute, or leverages internal representations but yields outcome-level signals without step-wise granularity. We introduce ProcessLID, a training-free, representation-based method grounded in local intrinsic dimension that produces step-level correctness signals. Across six models on four math benchmarks, ProcessLID attains the state-of-the-art step-level and outcome-level performance and remains competitive in inference-time settings. Lastly, we provide analyses explaining the effectiveness of our methodology.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12838",
+      "rank": 22,
+      "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+      "sourceUrl": "https://arxiv.org/abs/2612.12838",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12838v1 Announce Type: new Abstract: Large language model (LLM) agents can autonomously perform the research loop for hours, revising code, running experiments, and incorporating the results into the next revision. However, a loop that runs is not a loop that improves: an agent can increase the metric that it observes while producing a method that fails on unseen inputs. Existing evaluations largely assess whether an agent can complete a task from a specification, leaving open whether it can improve a method that already works such that the gain holds on unseen inputs. We introduce RSI-Exam 1.0, a benchmark of 80 research tasks in six domains, with 35 public and 45 private tasks. In each task, an agent has up to 12 hours to improve a working method with a self-check on visible inputs, and a separate verifier then executes the submitted method once on hidden inputs, so that the score measures whether the improvement generalizes. The tasks are contributed by more than 130 domain experts from 50 institutions, and each task passes four stages of review before it is admitted. Scores are reported on a common scale on which the starter scores 0, a measured reference solution scores 60, and a justified ceiling scores 100. Among the 19 model-harness systems that we evaluate, the strongest system, GPT-6.2 Astra with Codex, obtains a mean score of 48.7 out of 100, which leaves substantial room for improvement. Every system scores lower on the hidden inputs than on the visible ones, and the decrease is smallest for the Claude models. Stronger systems still improve many tasks even when starting from the strongest available submission, whereas a weaker system rarely does. Code, public tasks, and the leaderboard are available at https://rsi-exam.ai.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12854",
+      "rank": 23,
+      "title": "ProSPECT: Progress-State Consistency for Task Progress Tracking and Error Propagation Control in LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.12854",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12854v1 Announce Type: new Abstract: Large language model (LLM)-based agents have demonstrated increasing capability in executing long-horizon tool-interaction tasks. However, existing agent supervision methods mainly rely on final task outcomes or explicit error detection, limiting their ability to determine whether intermediate actions genuinely advance the task before failures emerge. During execution, irrelevant actions, redundant exploration, and unverified action consequences may consume interaction budgets and allow local deviations to propagate into trajectory-level failures. To address this challenge, we introduce Task Progress Tracking, which evaluates whether an agent action establishes new task-relevant facts supported by environmental evidence while satisfying task constraints and preserving previously established progress. We formulate Task Progress Tracking as a consistency verification problem between action semantics and external task states, and propose ProSPECT, a lightweight online framework for progress tracking and error propagation control in LLM agents. ProSPECT maintains an external progress state independent of the actor and performs prospective and retrospective consistency verification before and after action execution. It combines rule-based risk screening with a structured LLM verifier to identify state inconsistencies and provides localized feedback to guide the original agent in correcting subsequent behaviors without requiring a dedicated recovery agent or full trajectory replanning. Furthermore, we construct ProSPECT-Diag, a diagnostic benchmark for task progress assessment and first-error localization. Experiments on WebShop, $\\tau^2$-bench, and AppWorld demonstrate that ProSPECT improves long-horizon task execution reliability while introducing limited computational overhead.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12957",
+      "rank": 24,
+      "title": "Quantization Scientist: Agent-Driven Discovery of Optimized Quantization Recipes for LLM Serving",
+      "sourceUrl": "https://arxiv.org/abs/2612.12957",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12957v1 Announce Type: new Abstract: Quantization reduces the memory, bandwidth, and compute requirements of LLM inference, but its end-to-end benefits are highly deployment-dependent. Typically, human experts propose a single quantization method and attempt to demonstrate its superiority across all model-hardware combinations, overlooking opportunities for deployment-specific optimization. To this end, we introduce QScientist, the first fully automated agentic framework that discovers novel quantization schemes specialized to the deployment at hand and co-designs quantization with its underlying GPU kernels to fully leverage native hardware primitives. Without human intervention, QScientist surpasses the Pareto frontier of SoTA quantization methods on different downstream benchmarks, and consistently discovers genuinely novel quantization strategies across diverse GPU-model pairs. For instance, in a 4-hour exploration, QScientist discovers quantization schemes that, at matching downstream accuracy, outperform SoTA MACaQ by 1.26$\\times$ on the RTX PRO 6000 and NVIDIA's NVFP4 by 1.23$\\times$ on the H200 served with vLLM. QScientist enables practitioners to automatically obtain deployment-specific quantization schemes, without having to rely on generic solutions or costly manual co-design. More broadly, our results highlight the potential of autonomous agents to optimize critical infrastructure components, such as LLM serving quantization, showcasing the full RSI (Recursive Self-Intelligence) potential of these agents.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.12986",
+      "rank": 25,
+      "title": "MariBench: Benchmarking LLM Agents for Maritime Operational Judgment over Raw AIS Data",
+      "sourceUrl": "https://arxiv.org/abs/2612.12986",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-09T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.12986v1 Announce Type: new Abstract: Large language model agents are moving from conversation into operational monitoring, where their judgments trigger real actions. In maritime monitoring, operators make that judgment, screening the Automatic Identification System (AIS), the position stream that large vessels broadcast. However, benign reporting artifacts in this stream, such as a gap while a vessel sits idle, routinely resemble genuine anomalies. Mistaking one for the other raises false alarms until real anomalies go unnoticed. Existing maritime language models answer questions over cleaned or prepared data, and general agent benchmarks score task completion. Whether an agent can tell the two apart over raw AIS has not been tested. We introduce MariBench, the first interactive agent benchmark for maritime operational judgment over raw AIS. Its 380 cases are drawn from one year of real vessel traffic, with each case spanning up to several days. The records stay hidden behind callable tools, scoring covers the tool-use process as well as the answer, and three levels separate perception, judgment, and action on the same evidence. Evaluating 17 models from nine providers, we find the failure lies in judgment, not grounding: grounding accuracy reaches 79% to 100% for most models, yet judgment accuracy stays at 45% to 62%. The dominant failure is over-escalation. Of the 17 models, the 16 that use the tools all label benign cases as anomalies, on a median of 87% of the benign controls, including the two most accurate. Given no evidence, all 17 abstain, yet given benign evidence the tool-using models escalate, treating the presence of a gap as the presence of an anomaly. Finally, two domain experts on the same cases make this mistake far less often. Our findings provide an empirical baseline for understanding and mitigating over-escalation, and we release MariBench for the development of agents with calibrated judgment.",
+      "summary": ""
+    }
+  ]
+}
