@@ -2492,7 +2492,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "9dabd963-af95-41a5-ad71-02e2a45e375b",
           "request": {
             "content": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.11765\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-10\nAI-generated narration. #AI #AINews #Shorts",
@@ -2517,7 +2517,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-10T02:25:30.845Z"
+          "firstSubmittedAt": "2026-12-10T02:25:30.845Z",
+          "postId": "6b1a0d9ce3604aef2a74555f",
+          "postUrl": "https://www.youtube.com/watch?v=dUeTiC--qjw"
         }
       },
       "script": {
