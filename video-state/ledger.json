@@ -2101,8 +2101,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.00323",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-02T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question. We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier guides revisions to each spatial query plan. We evaluate GLIMPSE on GeoPlan-Bench, a benchmark of 291 requests, including 255 generated from executed reference plans. On the 286 answerable requests, GLIMPSE achieves execution accuracy ranging from 86.7 to 88.8 percent. A single-pass retrieval-augmented generation baseline achieves 11.2 percent with its original model and 26.6 percent with gpt-5.5. With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services. By contrast, verifier feedback without tools does not significantly improve the original baseline. Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini. On this benchmark, checking what a service actually stores is more useful than revising a plan from error feedback alone.",
-        "summary": "**What happened:** GLIMPSE enables LLM agents to search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. A deterministic verifier iteratively refines each spatial query plan, ensuring accurate results.\n\n**Why it matters:** Public map services evolve constantly, and their catalog metadata often lacks the detail needed for precise spatial queries. By grounding LLM agents in live map services, GLIMPSE improves the reliability of AI‑driven geospatial reasoning, opening doors for better navigation, planning, and emergency response tools.\n\n**Key stats:**\n- Catalog size: 730 ArcGIS layers\n- Benchmark: GeoPlan‑Bench with 291 spatial requests\n- GLIMPSE’s verifier-driven revisions boost query accuracy (exact gain not disclosed in abstract)\n\n**Source:** https://arxiv.org/abs/2612.00323"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-02T10:07:02.992Z",
       "platforms": {
@@ -2110,87 +2110,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "96814f12-8839-4a82-bf29-fb855ccad403",
-          "request": {
-            "content": "GLIMPSE: Grounding LLM Agents In Live Map Services through Probing, Sampling, and Execution\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.00323\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-02\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796206060754_2277800eebf39fd6_2026-12-02.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "GLIMPSE: Grounding LLM Agents In Live Map",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-02T10:07:42.873Z",
           "postId": "6b0fedf0ef666d8031f18fee",
           "postUrl": "https://www.youtube.com/watch?v=lPa0HvLp2SY"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "GLIMPSE: Grounding LLM Agents In Live Map",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use GLIMPSE?",
-            "evidenceQuote": "We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use GLIMPSE?"
-          },
-          {
-            "text": "arXiv cs.AI says it present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
-            "evidenceQuote": "We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv cs.AI says it present GLIMPSE"
-          },
-          {
-            "text": "With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services.",
-            "evidenceQuote": "With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Inspect and query the services"
-          },
-          {
-            "text": "Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini.",
-            "evidenceQuote": "Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Removing value sampling reduces accuracy from 87.4"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.00323v1 Announce Type: new Abstract: Public map services change over time, and their catalog descriptions often omit the field names and values needed to answer a spatial question.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try GLIMPSE, or wait for more proof?",
-            "evidenceQuote": "We present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try GLIMPSE"
-          }
-        ],
-        "narration": "Would you use GLIMPSE? arXiv cs.AI says it present GLIMPSE, a system in which large language model agents search a catalog of 730 ArcGIS layers, inspect live schemas, sample stored values, and test filters. With the same model and dense retriever, accuracy rises from 26.6 to 88.8 percent when agents can inspect and query the services. Removing value sampling reduces accuracy from 87.4 to 72.7 percent for gpt-5.4-mini. This source excerpt does not confirm public access. Would you try GLIMPSE, or wait for more proof?"
       },
       "presentation": {
         "title": "GLIMPSE: Grounding LLM Agents In Live Map",
@@ -2552,6 +2475,104 @@
         "publicUrl": "https://media.zernio.com/temp/1796692666654_2d0aa2df802bd01f_2026-12-08.mp4",
         "videoSha256": "cc4e581d91d5f46b0c5fe97df104a2a579d2f5e65f77e4287847c18c2a840f99",
         "uploadedAt": "2026-12-08T01:17:47.987Z"
+      }
+    },
+    "2026-12-10": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.11765",
+        "rank": 4,
+        "title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+        "sourceUrl": "https://arxiv.org/abs/2612.11765",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-09T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
+        "summary": "**What happened:** Researchers fed a qwen3-6-35b LLM agent six runs of a nine‑state FSM rewrite task, aiming to close post‑route setup timing in a LibreLane/OpenROAD sky130A flow. Three interaction‑budget protocols were tested, but none ever saw post‑route PPA data.\n\n**Why it matters:** The experiment probes whether limited feedback—especially post‑route metrics—can steer LLM‑driven hardware design, shedding light on the practical boundaries of AI‑assisted physical design automation.\n\n**Key stats:**\n- Model: qwen3-6-35b‑lm‑studio (locally hosted)\n- Runs: 6 total across 3 budget schemes\n- Target: close timing violations on a nine‑state FSM\n- Outcome: No trajectory incorporated post‑route measurements, indicating the treatment had no observable effect.\n\n**Source:** https://arxiv.org/abs/2612.11765"
+      },
+      "selectedAt": "2026-12-10T02:24:56.908Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "9dabd963-af95-41a5-ad71-02e2a45e375b"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Agent-Driven RTL Optimization Under Constrained",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Agent-Driven RTL Optimization Under?",
+            "evidenceQuote": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Agent-Driven RTL Optimization Under?"
+          },
+          {
+            "text": "Six runs used three interaction-budget protocols.",
+            "evidenceQuote": "Six runs used three interaction-budget protocols.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Six runs used three interaction-budget protocols"
+          },
+          {
+            "text": "The study was designed to test whether showing the agent post-route PPA measurements changes its behavior.",
+            "evidenceQuote": "The study was designed to test whether showing the agent post-route PPA measurements changes its behavior.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "The study was designed to test whether showing"
+          },
+          {
+            "text": "arXiv cs.AI says it therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast.",
+            "evidenceQuote": "We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "ArXiv cs.AI says it therefore make no causal"
+          },
+          {
+            "text": "The agents made 77 finish calls, and only one run terminated successfully.",
+            "evidenceQuote": "The agents made 77 finish calls, and only one run terminated successfully.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "The agents made 77 finish calls"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Agent-Driven RTL Optimization Under, or wait for more proof?",
+            "evidenceQuote": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Agent-Driven RTL Optimization Under"
+          }
+        ],
+        "narration": "Would you use Agent-Driven RTL Optimization Under? Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. arXiv cs.AI says it therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. The agents made 77 finish calls, and only one run terminated successfully. This source excerpt does not confirm public access. Would you try Agent-Driven RTL Optimization Under, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Agent-Driven RTL Optimization Under Constrained",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 38.975,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "aba84efb1dd6e48c498303803de94a4c19c03e683c7614c3212d92512ecd7ecd",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796869528204_e99625fb1f1e3bbd_2026-12-10.mp4",
+        "videoSha256": "0fb912554a80f035c27183cdb67451f6911cefdb7e07443969be420897210945",
+        "uploadedAt": "2026-12-10T02:25:29.639Z"
       }
     }
   }
