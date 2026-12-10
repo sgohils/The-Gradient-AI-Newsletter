@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-10",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-10",
+  "content": "Today's AI briefing from The Gradient | 2026-12-10\n\n1. Try your Google AI Ultra plan in eligible coding agents\nGoogle announced that users of the AI Ultra subscription can access Gemini 4 through Vercel’s Amp, fx, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.\n\n2. See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.\nGoogle introduced Ask Advisor, a conversational Gemini‑driven feature inside Google Analytics that answers natural‑language questions about your 2026 data.\n\n3. Perplexity builds and secures AI search with Codex and Daybreak\nPerplexity launched a new search experience that leverages GPT‑6 Astra and GPT‑6 Sol to handle complex user queries. Behind the scenes, engineers used Codex for rapid code generation and Daybreak for security hardening and system orchestration.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-10\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "ec569d962bc7f928ece98b14890e8ed30c28cbcd22fc99046d0c006f62bc9604",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "17a9920f-808a-43c9-920e-ec5ccdb049b3",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-10T02:21:49.412Z"
+}
