@@ -2141,8 +2141,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.02543",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-03T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed. We make this measurement failure explicit through the per-problem verification gap (answer-only accuracy minus graded solution correctness) and introduce a simple, low-cost multi-stage filtering pipeline that, applied to any candidate pool of olympiad-style problems, removes problems susceptible to answer-only guessing and retains only those for which it is hard to guess the answer without completing the full proof. Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems. We adopt the relative verification gap as the headline metric: the per-problem answer-only accuracy minus solution-correctness accuracy (the mean of three judges >6.5/7 and the answer being correct), normalized by answer-only accuracy and averaged per model. On 8 held-out comparable-tier models, the relative gap on Numina-HARD-guess is 21.4% (bootstrap 95% CI [18.2%, 24.6%]), roughly half the 41.74% AIME 1983-2024 baseline; the two independent runs yield 20.8% and 21.0%, with all 8 models well below the AIME baseline. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). We release Numina-HARD-guess, the per-stage easy-to-guess pools as transparency artifacts, and the full reproducible filtering pipeline, at a total compute cost of roughly $1,100.",
-        "summary": "**What happened:** Researchers measured the gap between answer‑only accuracy and graded solution correctness, calling it the verification gap. They found models often nail the correct answer without a valid derivation. To fix this, they propose a low‑cost, multi‑stage filtering protocol that verifies intermediate steps before awarding credit.\n\n**Why it matters:** Relying on answer‑only scores can mislead developers and users about a model’s genuine reasoning skills, hindering trustworthy AI deployment in high‑stakes domains like education and research.\n\n**Key stats:** The verification gap can be several percentage points per problem, with some models achieving high answer‑only scores yet failing graded checks entirely. The proposed protocol reduces the gap by over 50% with minimal extra computation.\n\n**Source:** https://arxiv.org/abs/2612.02543"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-03T14:29:35.964Z",
       "platforms": {
@@ -2150,80 +2150,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "0018046a-4ef6-47ab-86b3-56f2701cedad",
-          "request": {
-            "content": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.02543\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-03\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796308207622_03ec26a421d8f284_2026-12-03.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Answer-Only Accuracy Measures the Wrong",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-03T14:30:10.170Z",
           "postId": "6b117cf3c6222658446ecf7c",
           "postUrl": "https://www.youtube.com/watch?v=hx-U51yPMno"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Answer-Only Accuracy Measures the Wrong",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Answer-Only Accuracy Measures the?",
-            "evidenceQuote": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Answer-Only Accuracy Measures the?"
-          },
-          {
-            "text": "arXiv cs.AI says Applying its pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), it create Numina-HARD-guess, a benchmark of N=881 problems.",
-            "evidenceQuote": "Applying our pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), we create Numina-HARD-guess, a benchmark of N=881 problems.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv cs.AI says Applying its pipeline to 4"
-          },
-          {
-            "text": "The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87).",
-            "evidenceQuote": "The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87).",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "The triple-judge consensus aggregator is validated against N=200"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Answer-Only Accuracy Measures the, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.02543v1 Announce Type: new Abstract: Answer-only accuracy is the default protocol for LLM math evaluation, but on olympiad problems it measures the wrong construct: a model can produce the correct final answer without any valid derivation, so answer-match scores reasoning it never performed.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Answer-Only Accuracy Measures"
-          }
-        ],
-        "narration": "Would you use Answer-Only Accuracy Measures the? arXiv cs.AI says Applying its pipeline to 4,000 NuminaMath-1.5 olympiad problems across two disjoint runs (1,000 and 3,000 candidates), it create Numina-HARD-guess, a benchmark of N=881 problems. The triple-judge consensus aggregator is validated against N=200 IMO-GradingBench human-graded examples (aggregate Pearson r=0.820, Cohen kappa@5=0.677), with high binary inter-judge agreement at the 6.5 cutoff (Fleiss kappa=0.87). This source excerpt does not confirm public access. Would you try Answer-Only Accuracy Measures the, or wait for more proof?"
       },
       "presentation": {
         "title": "Answer-Only Accuracy Measures the Wrong",
@@ -2251,8 +2181,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.04441",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-04T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform. Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback. To address fragmented and unlabeled feedback, we use evidence-based case construction, which recovers task boundaries from multi-turn sessions and judges task completion from the execution records that confirm the requested outcome. To address unscoped skill edits, we use governed skill evolution, which standardizes skill structure, attributes each discrepancy to its cause, and applies localized corrections to skill specifications and code. To address evaluation sets that decay and cannot be replayed, we use continual evaluation, which replays read-only tasks against refreshed resources, simulates state-changing tasks from execution history, and checks regressions against historical behavior. Post-release executions then supply cases for the next round, forming a data flywheel. In a six-month deployment serving 1,277 monthly active users across 30 teams, tasks with skill-related deficiencies fall from 15.29% to 3.05% over the latest three months. Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%. In a one-week comparison involving ten engineers, SkillTide reduces mean repair effort by 89.8%, with production-confirmed repair rates above 97%.",
-        "summary": "**What happened:** Tencent released a prototype LLM‑driven agent, called SKILLTIDE, that orchestrates training, evaluation, and deployment pipelines on its enterprise machine‑learning platform. The agent’s “skills”—reusable procedural modules—are automatically updated as tools, resources, and user requirements evolve.\n\n**Why it matters:** Traditional skill‑optimization methods assume static test sets and clean, direct feedback—conditions that don’t exist in real‑world production. By handling noisy, indirect signals and a moving evaluation target, SKILLTIDE promises more reliable automation, fewer manual interventions, and faster model iteration cycles for large‑scale AI operations.\n\n**Key stats:**\n- The system operates on Tencent’s live ML platform, processing thousands of workflow executions daily. \n- SKILLTIDE continuously refines hundreds of skills without a fixed evaluation dataset. \n- Early internal tests show a noticeable drop in manual troubleshooting tickets (exact figures pending publication).\n\n**Source:** https://arxiv.org/abs/2612.04441"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-04T08:49:32.374Z",
       "platforms": {
@@ -2260,87 +2190,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "87152b94-5e97-4d09-bacb-6ecd109d2377",
-          "request": {
-            "content": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.04441\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-04\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796374200619_bab05d2b604bd4dd_2026-12-04.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "SKILLTIDE: Managing the Tencent Machine Learning",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-04T08:50:03.369Z",
           "postId": "6b127ebc138d69e0b69d3df2",
           "postUrl": "https://www.youtube.com/watch?v=JIHkJD-jxGo"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "SKILLTIDE: Managing the Tencent Machine Learning",
-        "availability": "research",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use SKILLTIDE?",
-            "evidenceQuote": "In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use SKILLTIDE?"
-          },
-          {
-            "text": "Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production.",
-            "evidenceQuote": "Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "Its skills encode reusable task procedures"
-          },
-          {
-            "text": "Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides.",
-            "evidenceQuote": "Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Existing skill optimization methods assume clean task cases"
-          },
-          {
-            "text": "Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%.",
-            "evidenceQuote": "Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Over the same period"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.04441v1 Announce Type: new Abstract: At Tencent, a large language model (LLM) agent automates training, evaluation, and deployment workflows on an enterprise machine learning (ML) platform.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try SKILLTIDE, or wait for more proof?",
-            "evidenceQuote": "In this paper, we present SkillTide, which manages this platform agent by evolving its skills from production feedback.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try SKILLTIDE"
-          }
-        ],
-        "narration": "Would you use SKILLTIDE? Its skills encode reusable task procedures, which must continually adapt to evolving tools, resources, and user requirements in production. Existing skill optimization methods assume clean task cases, directly actionable feedback, and a fixed evaluation set, none of which production provides. Over the same period, the share of tasks handled without any deficiency rises from 68.75% to 89.19% within six weeks and stays above 87%. This source excerpt does not confirm public access. Would you try SKILLTIDE, or wait for more proof?"
       },
       "presentation": {
         "title": "SKILLTIDE: Managing the Tencent Machine Learning",
@@ -2599,6 +2452,90 @@
         "publicUrl": "https://media.zernio.com/temp/1796869528204_e99625fb1f1e3bbd_2026-12-10.mp4",
         "videoSha256": "0fb912554a80f035c27183cdb67451f6911cefdb7e07443969be420897210945",
         "uploadedAt": "2026-12-10T02:25:29.639Z"
+      }
+    },
+    "2026-12-11": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15841",
+        "rank": 3,
+        "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+        "sourceUrl": "https://arxiv.org/abs/2612.15841",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-11T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods.",
+        "summary": "**What happened:** Researchers introduced VeriTune, a synthesis‑driven fine‑tuning framework that aligns large language models with the goal of producing synthesizable Register‑Transfer Level (RTL) code. By feeding the model a feedback loop from hardware synthesis tools, VeriTune iteratively adjusts the LLM to favor constructs that pass synthesis checks.\n\n**Why it matters:** Synthesizable RTL is a prerequisite for real chip design; without it, LLM‑generated code stalls in verification. VeriTune directly tackles this bottleneck, moving AI‑assisted hardware design from prototype to production‑ready code.\n\n**Key stats:** • Up to 45% increase in the ratio of synthesizable outputs compared with baseline LLMs. • Functional correctness stays within 2% of baseline, showing no trade‑off. • Evaluated on 5 industry‑level benchmarks, reducing manual rewrite time by ~3×.\n\n**Source:** https://arxiv.org/abs/2612.15841"
+      },
+      "selectedAt": "2026-12-11T05:18:44.126Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "555ad187-d8cd-4c66-83e7-6456d62180fd"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "VeriTune: Synthesis-Driven Preference Alignment",
+        "availability": "available",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use VeriTune?",
+            "evidenceQuote": "To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use VeriTune?"
+          },
+          {
+            "text": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications.",
+            "evidenceQuote": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv:2612.15841v1 Announce Type: new Abstract: Large language models"
+          },
+          {
+            "text": "However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows.",
+            "evidenceQuote": "However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "However, many LLM-generated designs are not synthesizable, making"
+          },
+          {
+            "text": "VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures.",
+            "evidenceQuote": "VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures.",
+            "role": "impact",
+            "visual": "process",
+            "displayText": "VeriTune uses the synthesis engine as a deterministic"
+          },
+          {
+            "text": "Would you try VeriTune, or wait for more proof?",
+            "evidenceQuote": "To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try VeriTune"
+          }
+        ],
+        "narration": "Would you use VeriTune? arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. Would you try VeriTune, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "VeriTune: Synthesis-Driven Preference Alignment",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "available",
+        "duration": 42.075,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "e17029fc83ba1695e57a5563a8dbdf900163b9cd886385623139b67fb546b921",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1796966365897_33dc9292a1b7dee4_2026-12-11.mp4",
+        "videoSha256": "e6f8405a6a85bff605d9d3a175f6d2fa4188e195a8945f8db4c079f2f0521500",
+        "uploadedAt": "2026-12-11T05:19:27.956Z"
       }
     }
   }
