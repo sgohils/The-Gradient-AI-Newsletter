@@ -2469,8 +2469,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "555ad187-d8cd-4c66-83e7-6456d62180fd"
+          "status": "submitting",
+          "idempotencyKey": "555ad187-d8cd-4c66-83e7-6456d62180fd",
+          "request": {
+            "content": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.15841\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-11\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1796966365897_33dc9292a1b7dee4_2026-12-11.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "VeriTune: Synthesis-Driven Preference Alignment",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-11T05:19:29.271Z"
         }
       },
       "script": {
