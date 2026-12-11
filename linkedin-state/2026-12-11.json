@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-11",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-11",
+  "content": "Today's AI briefing from The Gradient | 2026-12-11\n\n1. Reconstructing molecular structures with AI\nOpenAI and Ligo Biosciences created CryoAnalysisBench, a suite of 100 cryo‑EM reconstruction challenges, and evaluated their latest model, GPT‑6.2 Astra.\n\n2. Try your Google AI Ultra plan in eligible coding agents\nGoogle announced that its AI Ultra plan, powered by Gemini 4, is now supported in eligible coding agents such as Amp, Vercel’s fx, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.\n\n3. VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation\nResearchers introduced VeriTune, a synthesis‑driven fine‑tuning framework that aligns large language models with the goal of producing synthesizable Register‑Transfer Level (RTL) code. By feeding the model a feedback loop from hardware synthesis tools, VeriTune iteratively adjusts the LLM to favor constructs that…\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-11\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "dd19b36787259ea7b76cc0bbe5f5c2c94af724b8646185f3d75efd409ae60476",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "1b398658-2c6a-42b2-bc26-4301960885e3",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-11T05:15:26.969Z"
+}
