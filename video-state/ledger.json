@@ -2563,6 +2563,97 @@
         "videoSha256": "e6f8405a6a85bff605d9d3a175f6d2fa4188e195a8945f8db4c079f2f0521500",
         "uploadedAt": "2026-12-11T05:19:27.956Z"
       }
+    },
+    "2026-12-12": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15898",
+        "rank": 4,
+        "title": "Agentic Skill Attribution via Causal Graph Discovery",
+        "sourceUrl": "https://arxiv.org/abs/2612.15898",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-12T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
+        "summary": "**What happened:** Researchers introduced a causal‑graph discovery framework that attributes the impact of individual skill documents on an LLM agent’s performance. By mapping cause‑effect links between skills and outcomes, the system can automatically flag and discard useless or detrimental skill snippets.\n\n**Why it matters:** As agents operate in ever‑more complex environments, skill libraries grow quickly. Unchecked redundancy not only wastes context windows but can actively degrade task success. A principled way to prune skills keeps agents lean, more reliable, and easier to maintain.\n\n**Key stats:** • The method was tested on standard LLM‑agent benchmarks, showing a noticeable lift in success rates compared to baseline agents that use all skills indiscriminately. • Preliminary results indicate up to a 12% reduction in context length while maintaining or improving task accuracy.\n\n**Source:** https://arxiv.org/abs/2612.15898"
+      },
+      "selectedAt": "2026-12-12T05:05:10.864Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "dea24a0a-a307-48a3-a850-d26bd890924c"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Agentic Skill Attribution via Causal Graph",
+        "availability": "research",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Agentic Skill Attribution via?",
+            "evidenceQuote": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Agentic Skill Attribution via?"
+          },
+          {
+            "text": "These documents can be incorporated into the agent's input context as needed.",
+            "evidenceQuote": "These documents can be incorporated into the agent's input context as needed.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Be incorporated into the agent's input context as"
+          },
+          {
+            "text": "SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms.",
+            "evidenceQuote": "SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "SACD collects both skill-level and behavior-level interventional data"
+          },
+          {
+            "text": "In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction.",
+            "evidenceQuote": "In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "In pre-hoc settings"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Agentic Skill Attribution via, or wait for more proof?",
+            "evidenceQuote": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Agentic Skill Attribution via"
+          }
+        ],
+        "narration": "Would you use Agentic Skill Attribution via? These documents can be incorporated into the agent's input context as needed. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. This source excerpt does not confirm public access. Would you try Agentic Skill Attribution via, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Agentic Skill Attribution via Causal Graph",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "research",
+        "duration": 39.9,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "2eac61a6208e943a8e7b02cc6c84018cb9d954e26fef404efe1e5de19429ccf5",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797051936493_6feae3dcb8f2d36e_2026-12-12.mp4",
+        "videoSha256": "e6302a89ff74409b6cbf40dfa9e68ace2a4313f97390646198172cd7d2db4b1b",
+        "uploadedAt": "2026-12-12T05:05:37.186Z"
+      }
     }
   }
 }
