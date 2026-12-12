@@ -2579,8 +2579,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "dea24a0a-a307-48a3-a850-d26bd890924c"
+          "status": "submitting",
+          "idempotencyKey": "dea24a0a-a307-48a3-a850-d26bd890924c",
+          "request": {
+            "content": "Agentic Skill Attribution via Causal Graph Discovery\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.15898\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-12\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1797051936493_6feae3dcb8f2d36e_2026-12-12.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Agentic Skill Attribution via Causal Graph",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-12T05:05:38.579Z"
         }
       },
       "script": {
