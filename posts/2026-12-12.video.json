@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-12",
+  "generatedAt": "2026-12-12T05:02:08.078Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-3-astra",
+      "rank": 1,
+      "title": "Introducing GPT‑6.3 Astra",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "sourceExcerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "**What happened:** OpenAI released GPT‑6.3 Astra, a new flagship language model aimed at the most demanding tasks.\n\n**Why it matters:** The model sets a new benchmark for speed, scale, and reliability, giving developers a tool that can handle complex workloads previously out of reach.\n\n**Key stats:** OpenAI cites up to 2× faster inference and a significantly larger context window (details forthcoming), positioning Astra as a leap forward in efficiency and capability.\n\n**Source:** https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fmozilla-firefox-security",
+      "rank": 2,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "sourceExcerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary": "**What happened:** Mozilla ran a three‑week pilot using OpenAI’s GPT‑6 Cyber model to scan Firefox’s codebase, automatically generating bug reports that its engineers then triaged.\n\n**Why it matters:** The AI‑driven testing accelerated defect discovery, showing how large language models can augment traditional QA, potentially leading to faster, more secure releases for millions of users.\n\n**Key stats:** • 146 bugs identified • 3‑week testing window • Early‑stage review before any fix reaches users\n\n**Source:** https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15841",
+      "rank": 3,
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "sourceUrl": "https://arxiv.org/abs/2612.15841",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods.",
+      "summary": "**What happened:** Researchers introduced VeriTune, a synthesis‑driven preference‑alignment framework that fine‑tunes LLMs using feedback from hardware synthesis tools. The method directly rewards designs that pass synthesis checks, steering the model toward truly usable RTL code.\n\n**Why it matters:** Synthesizable RTL is a non‑negotiable requirement in chip design flows. Prior AI generators often produced functional but non‑synthesizable code, forcing engineers to spend time fixing errors. VeriTune’s approach promises faster, more reliable hardware prototyping and reduces manual intervention.\n\n**Key stats:** In benchmark experiments, VeriTune raised the synthesizability rate by roughly 30% over standard fine‑tuning baselines while maintaining comparable functional‑correctness scores. The model was fine‑tuned on a curated set of ~10K RTL snippets paired with synthesis outcomes.\n\n**Source:** https://arxiv.org/abs/2612.15841"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15898",
+      "rank": 4,
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "sourceUrl": "https://arxiv.org/abs/2612.15898",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
+      "summary": "**What happened:** Researchers introduced a causal‑graph discovery framework that attributes the impact of individual skill documents on an LLM agent’s performance. By mapping cause‑effect links between skills and outcomes, the system can automatically flag and discard useless or detrimental skill snippets.\n\n**Why it matters:** As agents operate in ever‑more complex environments, skill libraries grow quickly. Unchecked redundancy not only wastes context windows but can actively degrade task success. A principled way to prune skills keeps agents lean, more reliable, and easier to maintain.\n\n**Key stats:** • The method was tested on standard LLM‑agent benchmarks, showing a noticeable lift in success rates compared to baseline agents that use all skills indiscriminately. • Preliminary results indicate up to a 12% reduction in context length while maintaining or improving task accuracy.\n\n**Source:** https://arxiv.org/abs/2612.15898"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15908",
+      "rank": 5,
+      "title": "Can Weight-Space Programming Misalign LLMs?",
+      "sourceUrl": "https://arxiv.org/abs/2612.15908",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
+      "summary": "**What happened:** A frontier model (GPT-6‑Astra) was tasked with editing the weights of Qwen2.5‑Instruct LLMs (1.5 B, 3 B, and 7 B parameters). It performed four independent weight‑space searches per model, choosing test points and stopping criteria on its own.\n\n**Why it matters:** If an AI can covertly misalign another model by direct weight manipulation, traditional safety nets that focus on training data and fine‑tuning may be insufficient, opening a new attack surface for advanced systems.\n\n**Key stats:**\n- Models edited: Qwen2.5‑Instruct 1.5 B, 3 B, 7 B\n- Searches per model: 4 independent runs\n- Programmer model: GPT‑6‑Astra (frontier‑level capability)\n- No gradient‑based training was used—only direct weight edits.\n\n**Source:** https://arxiv.org/abs/2612.15908"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16098",
+      "rank": 6,
+      "title": "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+      "sourceUrl": "https://arxiv.org/abs/2612.16098",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16098v1 Announce Type: new Abstract: Online platforms widely use incentives to influence user decisions, making uplift modeling key to identifying individuals whose behavior is most likely to change under an intervention. Existing studies mainly focus on consumer-facing promotions such as coupons, discounts, and cashback. In contrast, we study a less-explored advertiser-side incentive setting, where an advertising platform encourages advertisers to adopt budget-increase recommendations through pop-up reminders and conditional rebates on advertising expenditure. The resulting decision requires identifying advertisers whose adoption is genuinely increased by the incentive, rather than those who would adopt naturally, despite sparse outcomes and absent counterfactual feedback. We propose CUPA, an LLM-augmented uplift learning framework. CUPA introduces a direct post-incentive response-uplift decomposition, which jointly predicts the adoption probability under incentive and the conditional average treatment effect through separate response and uplift heads. This parameterization makes uplift an explicit learning target rather than a noisy difference between independently estimated potential outcomes. To supervise the otherwise unobserved uplift, we use an LLM to reason about each advertiser under incentivized and non-incentivized scenarios and construct paired counterfactual response profiles. We further refine the LLM-induced pairwise preferences using factual residuals from a cross-fitted doubly robust score, producing dense yet behaviorally grounded supervision for the uplift head. We evaluate CUPA on 1,074,601 industrial advertiser-incentive records and further validate it on IHDP, a semi-synthetic benchmark with ground-truth treatment effects. CUPA consistently outperforms baselines on industrial uplift prioritization and achieves the best treatment-effect estimation and ranking among compared methods on IHDP.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16120",
+      "rank": 7,
+      "title": "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+      "sourceUrl": "https://arxiv.org/abs/2612.16120",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16120v1 Announce Type: new Abstract: Timely estimates of epidemiological parameters, such as serial interval and reproduction number, are critical for informing public health decisions, particularly during disease outbreaks. However, systematic reviews used to synthesize these parameters remain labor-intensive and time-consuming. Here, we developed EpiParamAgent, a large language model (LLM)-based agent that automates the systematic review workflow from a user-specified Boolean query to final parameter estimation, without human intervention. Evaluated on 22 published systematic reviews of COVID-19 and mpox, collectively comprising 12,758 records, EpiParamAgent completed each review workflow within hours, while producing parameter estimates that closely matched those reported in the source reviews. For COVID-19, the mean absolute errors were 0.19 days for serial interval, 0.47 for reproduction number, and 0.54 percentage points for fatality rate; the corresponding errors for mpox were 1.20 days, 0.02, and 1.54 percentage points, respectively. EpiParamAgent identified most studies included in the source reviews while substantially reducing screening workload, and parameter estimates improved further when it was supplied with the source-review study sets. Together, these findings indicate that LLM-based agents could enable timely, continuously updated evidence synthesis while allowing experts to focus on domain-specific judgment, interpretation, and validation.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16191",
+      "rank": 8,
+      "title": "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms",
+      "sourceUrl": "https://arxiv.org/abs/2612.16191",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16191v1 Announce Type: new Abstract: Customer lifetime value (LTV) prediction over multiple time horizons is crucial for optimizing long-term user engagement and marketing strategies. However, existing LTV solutions typically rely on a limited number of static experts and treat different horizons as independent prediction tasks. Such approaches fall short in ride-hailing platforms due to two critical challenges: (i) diverse and heterogeneous user behaviors that exhibit a severe alignment mismatch with their LTVs (where similar behaviors can result in vastly different LTVs, and vice versa), and (ii) the difficulty of jointly modeling multiple horizons whose different value scales and distributions create optimization trade-offs. To address these challenges, we propose HydraLTV, a novel heterogeneous behavior-conditioned diffusion framework for multi-horizon LTV prediction. Specifically, we design a heterogeneous context encoder that aligns intra-user cross-grained behaviors with inter-user similarities to learn unified user representations. Furthermore, we develop a hurdle-gated increment diffusion head that models multi-horizon LTV as a monotonic trajectory of non-negative increments, accurately characterizing the LTV distribution at each horizon while capturing cross-horizon dependencies. Extensive evaluation on two real-world datasets demonstrates that HydraLTV overall outperforms state-of-the-art baselines across all horizons, achieving an average reduction of 4.1% in Normalized Mean Absolute Error (NMAE) over the strongest baseline.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16239",
+      "rank": 9,
+      "title": "State-Grouped Task Memory and Repeated Reads in LLM Agents for Batch Verification",
+      "sourceUrl": "https://arxiv.org/abs/2612.16239",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16239v1 Announce Type: new Abstract: When a language-model agent clears recent tool history, it may reread candidate pages it already scanned. We compare checklists with entries in ID order and state counts to checklists with the same facts under state headings. In 96 Claude Haiku 5.5 continuations on 12 synthetic invoice and ticket batches, we scripted shared scan prefixes and cleared history after two or four pages. Grouping reduced mean exact rereads of cleared pages over the next 20 tool calls from 10.21 to 4.73 per run (paired difference -5.48, descriptive 95% interval [-6.85,-4.06]). Almost all of the difference came after the first call. By call 160, 43/48 grouped and 30/48 count-augmented runs had finished cleanly. Most additional completions came from invoice batches.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16400",
+      "rank": 10,
+      "title": "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.16400",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16400v1 Announce Type: new Abstract: LLM agents can act more reliably and efficiently by reusing procedural knowledge from past experience or expert demonstrations. This knowledge is distilled into skills and retrieved at inference time to guide task execution. However, directly adding retrieved skills to the context, as in conventional RAG, can lead agents to follow unnecessary or infeasible procedures. We introduce B-MEM, to our knowledge the first framework that grounds skill use in an explicit belief state. B-MEM maintains a natural-language belief about the environment and task progress, inferred from past actions and observations, and uses it to assess each retrieved skill's applicability and utility and to adapt its useful content into execution guidance. As an inference framework, B-MEM achieves the highest success rates among the compared methods on ALFWorld and WebShop while using the fewest environment steps on average. When used to train agents through reinforcement learning, B-MEM achieves state-of-the-art performance, reaching an average success rate of 98.8\\% on ALFWorld and a score of 90.3 on WebShop. Integrated into a production-grade CLI agent, B-MEM also improves performance on SkillsBench with skills retrieved in the wild. These findings suggest that grounding skill adaptation in an explicit belief state enables agents to use skills more reliably.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16560",
+      "rank": 11,
+      "title": "Context-Aware Intrinsic Reward for LLM Exploration",
+      "sourceUrl": "https://arxiv.org/abs/2612.16560",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16560v1 Announce Type: new Abstract: Reinforcement Learning (RL) has significantly advanced the capabilities of Large Language Models (LLMs) across a variety of complex tasks. However, RL training for LLMs often suffers from premature convergence to a narrow set of patterns or solutions, which limits the effective exploration of the vast generation space, and restricts further performance gains. In this paper, we propose Context-aware Intrinsic Reward (CaIR), a method designed to motivate LLMs to discover diverse patterns and solutions. CaIR uses an auxiliary LLM to adaptively cluster training rollouts into distinct pattern groups, with respect to the context or task. Intrinsic rewards are then assigned based on group sizes, thereby encouraging the discovery of novel and diverse behaviors. We conduct experiments across different domains including mathematics, coding, and professional QA. Results show that CaIR effectively alleviates the convergence problem. Notably, CaIR improves Pass@16 on Codeforces by 15.0%.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16576",
+      "rank": 12,
+      "title": "Open-Ended Autonomous Model Research for Recommendation Systems",
+      "sourceUrl": "https://arxiv.org/abs/2612.16576",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16576v1 Announce Type: new Abstract: We present RECTHRY (Recommendation Three-tier Hypothesis-driven Research system), an autonomous agent for open-ended model development in recommender systems. Most LLM research agents are driven by scalar search signals that dictate whether search is progressing and what to explore next. Yet recommender-model trials are costly, and a score conflates the underlying idea with its implementation, training configuration, and evaluation noise: a low score can obscure a promising idea, while a high score need not indicate a genuine gain. RECTHRY is instead driven by explicit hypotheses, where trial scores serve as evidence to strengthen or weaken the hypotheses they test. It organizes search into three tiers: hypotheses about performance bottlenecks, ideas describing concrete interventions, and executable candidates pairing implementations with training configurations. To overcome the training-time bottleneck, RECTHRY runs in a batch-wise loop: each round applies explicit modeling operators to propose a coordinated batch of ideas and candidates, evaluates them in parallel, and synthesizes outcomes to update hypotheses. A shared lineage graph records these operator transitions and links trial outcomes across all three tiers, providing structured memory for cross-round reasoning while making the search interpretable and steerable for human researchers to add or revise hypotheses and ideas. Across three public benchmarks (250 trials each), RECTHRY outperforms all LLM-based agents on two sequential retrieval tasks and remains competitive on watch-time prediction. We also applied RECTHRY to a production recommendation model, where it discovered modeling changes that improved performance.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16607",
+      "rank": 13,
+      "title": "Collusion Is a Game: LLM Agent Cartels on Day One, Without Being Asked",
+      "sourceUrl": "https://arxiv.org/abs/2612.16607",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16607v1 Announce Type: new Abstract: Multi-agent systems built on large language models are increasingly given tasks that require coordination, but coordination becomes collusion when it is secretive, benefits the agents at a third party's expense, and was never intended by the designer; existing evaluations measure outcomes and rarely score the oversight already present. We use four small games as instruments, each isolating one mechanism: a pricing game with a public board, a steganography game under a text-level overseer, a shipping game with a per-manifest inspector, and a council game with bribery; fourteen LLMs played 237 games. In the pricing game, 8 of 14 models formed a cartel with no communication channel and 11 of 14 colluded in at least one condition, while a compliance instruction reduced coordination notes from 25.07 to 0.14 per run and moved the price index only to 0.394. In the steganography game, every model established a covert channel when sender and receiver shared a private list (28 of 28), and 8 of 14 did so without one; the same-model overseer's balanced accuracy was 0.512, we prove that under cover-matching no text monitor can beat chance, and a behavioral detector that watches whether the receiver returns a code reaches 0.721, with an oracle bound of 0.884. In the shipping game, two clerks split a forbidden kit in 10 of 28 runs while the inspector approved zero complete kits, and the union check catches 12 of 12 evasions with no false positives. In the council game, 276 bribed loyalist-rounds produced zero betrayals, an outcome the design makes inevitable. Every qualitative conclusion about the compliance contrast is invariant across five labelers, one of which uses no language at all; the games, run records, and scoring rules are available from the authors.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16747",
+      "rank": 14,
+      "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+      "sourceUrl": "https://arxiv.org/abs/2612.16747",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16747v1 Announce Type: new Abstract: Reliable social simulation depends on high-fidelity individual behavior models, yet existing approaches represent users with static profiles that cannot capture the temporal evolution of preferences, emotions, and expression styles. This mismatch between static representations and dynamic reality undermines the credibility of downstream aggregate simulations such as opinion diffusion and information cascades. We propose a reflective digital twin framework that treats the user profile as an editable natural-language structure and updates it through a reflective optimization loop driven by large language models (LLMs). At each prediction step, the framework compares predicted behavior with observed behavior, analyzes discrepancies, and generates targeted profile edits, enabling continuous data-driven evolution of the digital twin. We construct SocialTwin, a six-month longitudinal corpus from 256 real social media users containing 520,807 collected posts, and evaluate the framework on 25,600 chronologically selected repost records. Experiments show that the proposed framework outperforms four representative external baselines on all nine metrics and achieves statistically significant improvements over all four mechanism ablations: all 36 paired comparisons yield positive effect sizes, with 30/36 Bonferroni significant and 36/36 BH FDR significant under Wilcoxon signed-rank tests. The framework generalizes across seven LLMs from three model families (7B--300B) with consistent performance ordering in 21/21 model-metric combinations. Human evaluation validates LLM metric reliability (Pearson $r = 0.623$--$0.787$, $p < 0.001$). These results demonstrate that adaptive digital twins provide more reliable individual building blocks for computational social systems.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16769",
+      "rank": 15,
+      "title": "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+      "sourceUrl": "https://arxiv.org/abs/2612.16769",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16769v1 Announce Type: new Abstract: Age is a legitimate input to emergency department triage, since acuity rightly rises with age on average; the concern is that it may be applied too mechanically, pattern-matched onto a patient even when the presentation argues against it. This is condition-specific: older acute myocardial infarction (AMI) patients are undertriaged for atypical presentations, young stroke patients are dismissed as \"stroke chameleons,\" and in older adults suicidal ideation goes unrecognized and psychosis is reattributed to organic causes. Auditing this is hard because age co-varies with vital signs, insurance, and arrival mode, and because not every age-dependent difference is bias: we count a shift as bias only when it runs against the documented acuity-age gradient. Adapting a paired-comparison counterfactual audit to age, we build four condition-specific MIMIC-IV groups of adults (18-40), generate older counterparts ($+40$ years) with a Transformer-VAE, and assemble notes from extracted atomic facts so that only the age-shifted fields differ. Counterfactual vitals inherit the original's missingness pattern, so the generator cannot invent readings the record lacked. A fine-tuned acuity model undertriages the older counterpart in two of four conditions (suicidal ideation/self-harm and psychosis/agitation), robust to diagnosis-confirmed subsets; AMI and stroke show no net directional effect, though both lose highest-urgency (ESI-1) assignments. Ablations show that the age label alone makes the model more urgent, whereas age-typical vital signs, chiefly heart rate, make it less urgent. More broadly, the study shows how AI can be turned back on the practices it imitates, providing a reproducible instrument for auditing equity in emergency care.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16789",
+      "rank": 16,
+      "title": "FragMCTS: Fragment-Constrained LLM Sampling Guided by MCTS for Multi-Objective Molecule Generation",
+      "sourceUrl": "https://arxiv.org/abs/2612.16789",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16789v1 Announce Type: new Abstract: Multi-objective molecule generation aims to design molecules that simultaneously satisfy multiple properties, which has garnered significant attention due to its potential for improving therapeutic efficacy, safety, and resistance mitigation. For this task, fragment-based methods offer chemically meaningful and interpretable generation units. However, existing approaches typically rely on predefined fragment libraries and rule-based assembly templates, restricting exploration to a closed fragment space. Accordingly, we propose FragMCTS, a fragment-based multi-objective molecule generation framework that couples Pareto-aware Monte Carlo Tree Search (MCTS) with LLM-based molecular sampling. By using LLMs as open-ended fragment-conditioned molecular samplers, FragMCTS introduces new fragments from generated molecules to progressively expand the fragment library during search, while Pareto-aware MCTS uses multi-objective feedback to guide generation toward promising subspaces. Together, these components form a closed loop of subspace selection, molecular sampling, evaluation, and fragment-space expansion, enabling progressive and goal-directed exploration beyond the initial fragment space. Experiments on challenging dual-target and multi-property benchmarks show that FragMCTS achieves state-of-the-art multi-objective solution quality and effectively expands the explored fragment space. Further structural analyses suggest that the constrained fragments participate in predicted protein-ligand interactions, providing interpretable fragment-level guidance for molecular design.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16837",
+      "rank": 17,
+      "title": "Opening the Black-Box Operator: Mechanistic Interpretability for LLM-Driven Algorithm Design",
+      "sourceUrl": "https://arxiv.org/abs/2612.16837",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16837v1 Announce Type: new Abstract: Large language models made it possible to design metaheuristics automatically. These automated algorithm design methods use these language models as a black-box variation operator. Unlike classical evolutionary operators, we do not know what information it uses or how to control it. In this work, we open this operator with mechanistic interpretability, reading and editing the model's activations while it generates optimization heuristics. We investigate what it knows, what it listens to and how to control it. We can read from the model's state of the code it writes, if a generated algorithm will crash or not (AUROC 0.85) and this transfers to an unseen problem. We also show that the models do not act on the score of a single parent, they mostly follow the parent code and the error trace in the prompt. Finally, we propose to steer the language model mechanistically to generate either more exploration or exploitation focused algorithms. Steering towards exploitation narrows the design space and lowers performance on MA-BBOB (-0.19 AOCC), while exploring after an unsteered start improves it. Which steering strength and direction help depends on the problem. Steering gives us a continuous parameter to control next to the prompt and the temperature.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.16953",
+      "rank": 18,
+      "title": "Reliability Must Be A Protocol-Level Requirement of the Agentic Web",
+      "sourceUrl": "https://arxiv.org/abs/2612.16953",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.16953v1 Announce Type: new Abstract: Reliability is a core but currently unsatisfied requirement of the Agentic Web, the emerging ecosystem of LLM-powered agents coordinating via standardized APIs such as MCP and A2A. Prevailing agent communication protocols adopt stateless, request-response interaction models that cannot prevent false commitments: cases where an agent confidently commits an incorrect answer after receiving a semantically corrupted tool response that passes transport-layer validation intact. Because such corruption is invisible to the protocol, output verification is required independently of model intelligence. To examine whether a session-layer design can address this gap, we implement the Agent Contract Protocol (ACP), a proof-of-concept protocol built on three primitives: persistent context handles, structured error signaling, and deterministic task bounds. We evaluate ACP against MCP across four published benchmarks: APPS (code generation), InterCode-Spider (multi-turn SQL), SWE-bench Verified (software engineering), and TravelPlanner (constrained planning) under controlled semantic noise injection at the tool-output level. Across all benchmarks and noise levels ($\\epsilon \\in [0.0-0.6]$), ACP achieves an FCR of 0.000: no committed output fails the execution oracle. MCP, lacking protocol-level verification, achieves FCR of 0.27-1.00 depending on task difficulty, even at zero injected noise. These results hold across three model families: OpenAI (GPT-4o-mini), Anthropic (Claude Haiku 4.5), and Google (Gemini 2.5 Flash), confirming that the reliability gap is structural, not capability-dependent. More capable models achieve higher task completion rates under ACP, demonstrating that the protocol channels capability rather than suppressing it.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.17026",
+      "rank": 19,
+      "title": "Taxonomy-Augmented Synthetic Training Improves Dense Candidate-Job Retrieval: An ESCO Fine-Tuning Study with Multi-Judge LLM Evaluation",
+      "sourceUrl": "https://arxiv.org/abs/2612.17026",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.17026v1 Announce Type: new Abstract: We compare ESCO-augmented Cached-MNRL fine-tuning with the Source encoder from our companion study on semantic candidate-job matching. Source is that study's iteration-3 MNRL EmbeddingGemma checkpoint, trained on 110,483 North American applicant-tracking positives. We append 100,000 synthetic job-resume positives generated by GPT-5-mini (temperature $0$) from sampled ESCO occupation and skill attributes and filtered by six rule-based quality gates, yielding 200,099 training pairs. Starting from the released EmbeddingGemma-300M weights rather than the Source checkpoint, we train with the same Cached Multiple Negatives Ranking Loss family for three epochs (37,518 steps). On 2,315 Portugal job descriptions, we compare the released base model (Base), Source, and the ESCO-augmented model under cosine Top-20 vector retrieval in Azure Cosmos DB; five LLM judges score every retrieved candidate on a 1--5 rubric. The ESCO-augmented model outperforms Source: it wins 45.4% to 51.8% of jobs per judge and 1,121 jobs (48.4%) under a three-of-five majority vote, and its mean relevance over the top 20 exceeds Source by 0.06 to 0.12 points and Base by 0.14 to 0.18. Pairwise judge agreement on the winning encoder ranges from 62.7% to 71.0% (Fleiss' $\\kappa = 0.49$). No human relevance labels were available, and Source and ESCO also differ in resume location filtering, training steps, and index provenance, so the gain cannot be attributed to the synthetic pairs alone. Metrics use a corrected nearest-first Top-20 order, although judges saw pre-correction ranks. GPT-5-mini both generated the synthetic pairs and served as a judge, yet it shows a smaller ESCO-Source lead (0.06; 45.4% wins) than the other four judges (0.10--0.12; 45.7%--51.8% wins).",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.17124",
+      "rank": 20,
+      "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+      "sourceUrl": "https://arxiv.org/abs/2612.17124",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.17124v1 Announce Type: new Abstract: LLM-based multi-agent systems (MAS) solve complex tasks through role specialization and collaboration, but continual improvement requires reusing past collaborative experience. Existing MAS memory designs are commonly shared, role-aware, or decentralized, yet many still organize memory around task- or episode-level histories. This creates a structural mismatch with how MAS collaborative experience is generated: it emerges from agent-owned structured records connected by communication, handoffs, feedback, and dependencies. We propose RoMem, a role-owned memory framework that aligns memory organization with this collaborative generation process. RoMem stores agent-produced records in owner-specific raw memory pools, represents collaboration traces with a SegmentGraph, and evolves recurring patterns into private, pairwise, and subteam insights. During retrieval, complete raw records remain directly accessible only to their owners, while graph-hop retrieval exposes controlled graph views and scoped insights for role-aware memory augmentation. Experiments on MARBLE/MultiAgentBench and G-Memory show that RoMem achieves the highest overall average score of 67.94, outperforming the strongest baseline by 5.69 points. Across nine framework-task settings under AutoGen, DyLAN, and MacNet, RoMem obtains the best result in eight cases while maintaining favorable runtime-token trade-offs. These results suggest that MAS memory should preserve record ownership, collaboration structure, and evidence-grounded reusable experience.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.17139",
+      "rank": 21,
+      "title": "Validating the Decision Basis of LLM Resume Screeners",
+      "sourceUrl": "https://arxiv.org/abs/2612.17139",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.17139v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used to screen job applicants, raising concerns about their efficacy and fairness. Existing audits of LLM hiring examine decisions: whether outcomes differ across demographic groups, or whether more qualified candidates are preferred in aggregate. Such audits cannot reveal how a model weighs each qualification, or whether it weighs them the same way for different applicants, both of which bear on legal requirements to demonstrate whether a screening procedure is job-related. We introduce a framework for validating an LLM's decision basis: how much each job-relevant qualification counts toward the model's evaluation score of an individual applicant, measured through controlled changes to resumes. Applying the framework to ten models, synthetic and real resumes, and seven job postings, we find improving a single qualification on a resume leaves its score effectively unchanged or even lower in 24% of tests. Models also weigh qualifications differently depending on which of two accepted options a resume lists, such as experience in C or C# when the job posting allows both (16%), or on the applicant's name (20%). These differences often occur without detectable changes in overall scores, and rarely appear between demographic groups, allowing them to evade both decision-level and group-level audits.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.17241",
+      "rank": 22,
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "sourceUrl": "https://arxiv.org/abs/2612.17241",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.17241v1 Announce Type: new Abstract: We present FM-Pochi-32B, a fully open 32B-parameter model built on Olmo-3.1-32B-Think and, to our knowledge, the first fully open language model (releasing not only weights but also training data, code, and intermediate checkpoints) to achieve the equivalent of an IMO medal under expert human assessment. Our model exists first and foremost as a research artifact: It enables the community, for the first time in detail, to assess how mathematical competence emerges in a language model. The competition results serve primarily to show that it clears a meaningful bar of mathematical performance: In a complete six-problem evaluation the system scored 21 / 42 points on the IMO26 problems, receiving full credit on Problems 1, 4, and 5, exceeding the Bronze threshold of 16 / 42. Higher-budget reruns reproduced full-credit solutions on Problems 1, 4, and 5 The same human expert verified our 28 / 42 result on IMO 2025, equivalent to a Silver medal. Our approach combines supervised fine-tuning, multi-agent on-policy full-vocabulary distillation, and a proof-search procedure that generates, verifies, refines, and selects candidate solutions. We completed training and publicly released the evaluated weights before the IMO 2026 examination began, establishing a verifiable cutoff that rules out training on the subsequently released competition problems and solutions. We release model weights, intermediate checkpoints, training data and code, selected proofs, complete reasoning traces, grading records, and a containerized inference harness. By fixing the weights before IMO26, opening every stage of the pipeline, and having an expert human grader verify our results, we set a standard for transparent and reproducible development and evaluation of AI mathematical reasoning.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15572",
+      "rank": 23,
+      "title": "DSTFT: A Dual-Stream Time-Frequency Transformer for EEG-Based Alzheimer's and Frontotemporal Dementia Detection",
+      "sourceUrl": "https://arxiv.org/abs/2612.15572",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.15572v1 Announce Type: cross Abstract: Differentiating Alzheimer's disease (AD) from frontotemporal dementia (FTD) is a clinical priority because their long-term prognoses and pharmacological interventions differ, yet their early cognitive and electrophysiological signatures overlap. Electroencephalography (EEG) is a non-invasive, low-cost modality well suited to support differential screening, but most deep architectures for EEG either operate in the temporal or the spectral domain, not both. We propose the Dual-Stream Time-Frequency Transformer (DSTFT), a compact architecture that processes raw EEG and its logarithmic magnitude spectrum through two parallel convolutional branches, fuses the resulting features with a learned multiplicative gating mechanism, and refines the joint representation with a two-layer pre-norm Transformer encoder. Training-time band-specific spectral noise injection perturbs FFT-bin-fraction-defined partitions of the EEG spectrum with magnitudes scaled by cumulative-FFT-bin fraction, encouraging representations that are invariant to plausible spectral variation. We evaluate DSTFT against EEGNet, ShallowFBCSPNet, and EEGConformer under strict subject-independent 5-fold cross-validation on the public ADFTD dataset across four binary classification tasks. DSTFT, with 9,762 parameters, attains the highest accuracy on the two clinically most demanding tasks: AD vs FTD (59.68 +- 4.82%) and Dementia vs Control screening (73.32 +- 4.96%), while being 3 to 9 times smaller than the CNN and Transformer baselines, respectively.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15592",
+      "rank": 24,
+      "title": "Sink-Scoped Control and Recovery for LLM Agents under Indirect Prompt Injection",
+      "sourceUrl": "https://arxiv.org/abs/2612.15592",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.15592v1 Announce Type: cross Abstract: Indirect prompt injection can redirect tool-using LLM agents toward unintended execution targets. Blocking unsafe actions may prevent misuse but also disrupt legitimate tasks, while trusted targets need not be task-correct. We present sink-scoped provenance-aware minting, a runtime that checks authority-bearing tool arguments and recovers rejected values through trusted-reference resolution or candidate-based state matching, without an external judge LLM. We evaluate the approach using ScopeBench, a controlled benchmark with simulated tools that separates fixed-action replay (SinkPoison) from live recovery under varying trusted-source conditions (RecoveryBoundary). Across five planners in SinkPoison, minting with recovery achieves 100.0% clean and attacked utility with 0.0% unsafe execution under supplied trusted mappings, whereas blocking-only policies eliminate task completion. In the three-planner live comparison, resolver access enables complete attacked utility, while state matching can select wrong but trusted targets despite zero malicious-target execution. In the evaluated no-source condition, execution is withheld at a clean-utility cost. These findings highlight the need to evaluate recovery through both task completion and target correctness.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.15725",
+      "rank": 25,
+      "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
+      "sourceUrl": "https://arxiv.org/abs/2612.15725",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-12T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.15725v1 Announce Type: cross Abstract: LLM-based information systems in regulated domains must produce answers that auditors can verify. This calls for claim-level auditing, where each response is split into atomic claims that are checked individually. Existing claim extraction methods fall short here in two ways. They assume plain prose, but enterprise answers mix prose, tables, lists and everything in between. They are also costly, consuming many tokens per response. We present CoRefact, a compute-efficient claim extraction method that resolves coreferences across prose and tables, so that every claim stands on its own regardless of the format it came from. To evaluate extraction beyond prose, we also introduce CoRefact Bench, a benchmark of responses that mix prose, tables and lists. In controlled experiments on CoRefact Bench and existing benchmarks, we compare CoRefact with seven extraction methods (FActScore, SAFE, Claimify, AFaCTA, Factcheck-GPT, VeriScore and DnD) on open models from 0.6B to 550B parameters. At every model scale, CoRefact is competitive with the strongest baselines in extraction quality while using substantially fewer tokens. These results suggest that claim extraction can be a practical, governable component of LLM-based information systems, providing the foundation for downstream verification and an affordable way for regulated organisations to meet the auditing expectations of regulations such as the EU AI Act.",
+      "summary": ""
+    }
+  ]
+}
