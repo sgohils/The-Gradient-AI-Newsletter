@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-13",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-13",
+  "content": "Today's AI briefing from The Gradient | 2026-12-13\n\n1. Introducing GPT‑6.3 Astra\nOpenAI announced the release of GPT‑6.3 Astra, a new flagship language model aimed at handling the most demanding workloads.\n\n2. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\nMozilla ran a three‑week testing campaign using OpenAI’s GPT‑6 Cyber, an advanced code‑analysis model, to scan Firefox’s codebase. The AI flagged 146 distinct bugs, which engineers are now evaluating and fixing before release.\n\n3. VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation\nResearchers introduced VeriTune, a synthesis‑driven preference alignment technique that fine‑tunes LLMs specifically for generating Register‑Transfer Level (RTL) code that passes hardware synthesis checks.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-13\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "220dfb1aba1929f50c204094479e9f0dc2e37e1c18fc48b60639dcf1ce9d4e75",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "ae52f669-9a58-4cab-a434-cd84390c8aae",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-13T03:54:29.018Z"
+}
