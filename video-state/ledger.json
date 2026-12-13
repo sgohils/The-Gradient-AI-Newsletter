@@ -2696,7 +2696,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "9a53c9cb-6b20-4c96-9ae3-6677f19249bb",
           "request": {
             "content": "Can Weight-Space Programming Misalign LLMs?\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.15908\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-13\nAI-generated narration. #AI #AINews #Shorts",
@@ -2721,7 +2721,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-13T03:57:55.894Z"
+          "firstSubmittedAt": "2026-12-13T03:57:55.894Z",
+          "postId": "6b1e17c5f931be099c19199f",
+          "postUrl": "https://www.youtube.com/watch?v=XzpsQ1xmGwc"
         }
       },
       "script": {
