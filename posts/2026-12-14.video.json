@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-14",
+  "generatedAt": "2026-12-14T03:11:09.220Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-6-3-astra",
+      "rank": 1,
+      "title": "Introducing GPT‑6.3 Astra",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-11T19:00:00.000Z",
+      "sourceExcerpt": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "summary": "**What happened:** OpenAI announced the release of GPT‑6.3 Astra, positioning it as the company’s newest flagship model.\n**Why it matters:** The model promises to tackle more complex workloads, pushing the limits of generative AI for enterprises and developers.\n**Key stats:** Details on parameters, performance benchmarks, and pricing are forthcoming.\n**Source:** https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fmozilla-firefox-security",
+      "rank": 2,
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "sourceUrl": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-11T00:00:00.000Z",
+      "sourceExcerpt": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "summary": "**What happened:**\nMozilla ran a focused three‑week testing campaign using OpenAI’s GPT‑6 Cyber. The AI model identified 146 distinct bugs in the Firefox browser, which engineers then evaluated and began fixing.\n\n**Why it matters:**\nHarnessing advanced AI for quality assurance speeds up vulnerability discovery, reduces manual effort, and bolsters user safety. Mozilla’s success shows how generative AI can become a frontline defender in software security.\n\n**Key stats:**\n- Bugs uncovered: 146\n- Testing duration: ~3 weeks\n- Collaboration: Mozilla browser engineers + OpenAI GPT‑6 Cyber\n\n**Source:** https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Freconstructing-molecular-structures-with-ai",
+      "rank": 3,
+      "title": "Reconstructing molecular structures with AI",
+      "sourceUrl": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "sourceExcerpt": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "summary": "**What happened:** OpenAI and Ligo Biosciences built CryoAnalysisBench, a suite of 100 cryo‑EM reconstruction tasks, and tested their latest model, GPT‑6.2 Astra. The AI matched expert results on several simpler molecular structures.\n\n**Why it matters:** Reliable AI‑driven reconstruction can speed up drug discovery, lower costs, and reduce dependence on scarce human expertise in structural biology.\n\n**Key stats:** • 100 cryo‑EM tasks in the benchmark\n• GPT‑6.2 Astra achieved expert‑level performance on a subset of simpler structures\n• Benchmark provides a standardized way to evaluate AI in molecular imaging\n\n**Source:** https://openai.com/index/reconstructing-molecular-structures-with-ai"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fdevelopers-tools%2Fgoogle-ai-ultra-eligible-coding-agents%2F",
+      "rank": 4,
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "sourceExcerpt": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "summary": "**What happened:** Google announced that its AI Ultra subscription now works with Gemini 4 in agents such as Amp, Vercel’s fx, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.\n\n**Why it matters:** This integration gives developers access to higher‑tier AI capabilities directly within their preferred coding environments, boosting productivity and reducing context switches.\n\n**Key stats:** – AI Ultra plan includes Gemini 4 model access.\n– Integration covers 7 coding agents.\n– Available to eligible users immediately.\n\n**Source:** https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Fproducts%2Fmarketingplatform%2Fanalytics%2Fend-of-year-analytics%2F",
+      "rank": 5,
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "sourceUrl": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "sourceExcerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "summary": "**What happened:** Google introduced Ask Advisor, a chat‑based interface that uses Gemini AI to surface performance insights from your 2026 data within Google Analytics.\n\n**Why it matters:** Marketers can now ask natural‑language questions—like “Which campaigns drove the most conversions?”—and receive instant, data‑driven answers, speeding up year‑end reviews and informing 2027 strategy.\n\n**Key stats:** No specific usage statistics were disclosed in the announcement.\n\n**Source:** https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
+    },
+    {
+      "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Finformation-technology%2F2026%2F12%2Fvmware-now-requires-entitlement-verified-logins-to-access-support-articles%2F",
+      "rank": 6,
+      "title": "VMware now requires “entitlement-verified logins” to access support articles",
+      "sourceUrl": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+      "sourceName": "Ars Technica AI",
+      "publishedAt": "2026-12-11T21:21:37.000Z",
+      "sourceExcerpt": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
+      "summary": ""
+    }
+  ]
+}
