@@ -2804,6 +2804,97 @@
         "videoSha256": "58dc943c9045155c2619298bce0e15a9a34275d56b5989c5369ecac337cda575",
         "uploadedAt": "2026-12-13T03:57:54.823Z"
       }
+    },
+    "2026-12-14": {
+      "story": {
+        "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Finformation-technology%2F2026%2F12%2Fvmware-now-requires-entitlement-verified-logins-to-access-support-articles%2F",
+        "rank": 6,
+        "title": "VMware now requires “entitlement-verified logins” to access support articles",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
+        "sourceName": "Ars Technica AI",
+        "publishedAt": "2026-12-11T21:21:37.000Z",
+        "sourceExcerpt": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
+        "summary": ""
+      },
+      "selectedAt": "2026-12-14T03:14:47.724Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "78701e00-69e3-4b5d-ac17-1aa4654923e3"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "VMware now requires “entitlement-verified logins”",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use VMware now requires “entitlement-verified?",
+            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use VMware now requires “entitlement-verified?"
+          },
+          {
+            "text": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support.",
+            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Broadcom is limiting access to VMware Knowledge Base"
+          },
+          {
+            "text": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions.",
+            "evidenceQuote": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "This week, some people online reported being unable"
+          },
+          {
+            "text": "Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB.",
+            "evidenceQuote": "Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Some users said they are only able"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try VMware now requires “entitlement-verified, or wait for more proof?",
+            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try VMware now requires “entitlement-verified"
+          }
+        ],
+        "narration": "Would you use VMware now requires “entitlement-verified? Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. This source excerpt does not confirm public access. Would you try VMware now requires “entitlement-verified, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "VMware now requires “entitlement-verified logins”",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 38.9,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "Fresh AI news with original evidence; no clearer video angle found.",
+      "contentHash": "d9ec75997fdc6f92d6dab6fd9dc4a179bbaab28219566f4e2510d625e6c9d206",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797218118513_ea788bda0ee97a4d_2026-12-14.mp4",
+        "videoSha256": "1998984722e71bec045f98229e6e945e6fc28505c662c859b0fbef9c43971274",
+        "uploadedAt": "2026-12-14T03:15:19.184Z"
+      }
     }
   }
 }
