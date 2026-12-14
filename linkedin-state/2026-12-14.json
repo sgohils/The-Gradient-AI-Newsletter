@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-14",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-14",
+  "content": "Today's AI briefing from The Gradient | 2026-12-14\n\n1. Introducing GPT‑6.3 Astra\nOpenAI announced the release of GPT‑6.3 Astra, positioning it as the company’s newest flagship model.\n\n2. How Mozilla used GPT-6 Cyber to find 146 Firefox bugs\nMozilla ran a focused three‑week testing campaign using OpenAI’s GPT‑6 Cyber. The AI model identified 146 distinct bugs in the Firefox browser, which engineers then evaluated and began fixing.\n\n3. Reconstructing molecular structures with AI\nOpenAI and Ligo Biosciences built CryoAnalysisBench, a suite of 100 cryo‑EM reconstruction tasks, and tested their latest model, GPT‑6.2 Astra. The AI matched expert results on several simpler molecular structures.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-14\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "4cc9f3952ab0354a04df83b314354c644a7a20f2f330f4f32216baf9cd1a2427",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "7c577e0b-7c25-42f9-97ca-96fe56dc85b5",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-14T03:12:10.852Z"
+}
