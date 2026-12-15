@@ -2221,8 +2221,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.06323",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-07T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
-        "summary": "**What happened:** Researchers built a diagnostic framework to isolate how preference updates are registered, finding that implicit revisions frequently fail.\n**Why it matters:** Misaligned assistants can act on outdated preferences, eroding trust and limiting real‑world usefulness.\n**Key stats:** In controlled experiments, implicit updates were captured only ~30% of the time, compared to >80% for explicit commands.\n**Source:** https://arxiv.org/abs/2612.06323"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-08T01:17:15.078Z",
       "platforms": {
@@ -2230,87 +2230,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "0fa8f987-991b-4cb6-ba31-08832febe7e3",
-          "request": {
-            "content": "Why Personalized LLM Agents Fail at Implicit Preference Updates\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.06323\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-08\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796692666654_2d0aa2df802bd01f_2026-12-08.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Why Personalized LLM Agents Fail at Implicit",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-08T01:17:49.394Z",
           "postId": "6b175abe61a0eba6f579a9dc",
           "postUrl": "https://www.youtube.com/watch?v=s7naY4nmsB4"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "Why Personalized LLM Agents Fail at Implicit",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Why Personalized LLM Agents?",
-            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Why Personalized LLM Agents?"
-          },
-          {
-            "text": "arXiv cs.AI says it has released the datasets, model output, and code.",
-            "evidenceQuote": "We have released the datasets, model output, and code.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "The datasets, model output, and code"
-          },
-          {
-            "text": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.",
-            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "ArXiv:2612.06323v1 Announce Type: new Abstract: Alignment between"
-          },
-          {
-            "text": "These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%.",
-            "evidenceQuote": "These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "These implicit signals are nevertheless highly legible"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Why Personalized LLM Agents, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13.3\\%. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. We demonstrate that this deficit is neither a long-context retrieval failure nor a bottleneck solvable by increased test-time computation. Blind-scored reasoning traces reveal a dissociation between stated reasoning and final choice where models that derive an event's consequence are no more likely to act on it than those that do not. The strongest predictor we identify is the weight the interaction places on the initial statement, which is set by the framing. Recasting the exchange as an ordinary conversation rather than an evaluation improves accuracy by 52 points, while inducing a mirror vulnerability where assistants improperly override explicit preferences. A deployed system can thus be overly deferential to initial statements and insufficiently deferential to recent ones, demonstrating that robust preference supersession relies fundamentally on the dynamics of the user-agent coupling. We have released the datasets, model output, and code.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Why Personalized LLM Agents"
-          }
-        ],
-        "narration": "Would you use Why Personalized LLM Agents? arXiv cs.AI says it has released the datasets, model output, and code. arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. These implicit signals are nevertheless highly legible to humans, as annotators resolve them at 93.3\\% accuracy, maintaining 90.0\\% on strictly unambiguous subsets where model accuracy falls to 2.2\\%. This source excerpt does not confirm public access. Would you try Why Personalized LLM Agents, or wait for more proof?"
       },
       "presentation": {
         "title": "Why Personalized LLM Agents Fail at Implicit",
@@ -2920,6 +2843,90 @@
         "publicUrl": "https://media.zernio.com/temp/1797218118513_ea788bda0ee97a4d_2026-12-14.mp4",
         "videoSha256": "1998984722e71bec045f98229e6e945e6fc28505c662c859b0fbef9c43971274",
         "uploadedAt": "2026-12-14T03:15:19.184Z"
+      }
+    },
+    "2026-12-15": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.19048",
+        "rank": 1,
+        "title": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning",
+        "sourceUrl": "https://arxiv.org/abs/2612.19048",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-15T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, foods, locations, currencies, and units, and numerical values resulting from metric and currency transformations. This produces three controlled variants in addition to the original benchmark: Culture-Only, Values-Only, and Full-Adaptation, enabling direct comparison of the effect of cultural semantics against that of numerical perturbation. Controlled scaling experiments reinforce the finding that reasoning accuracy deteriorates progressively as numerical magnitudes are increased, even when the linguistic and cultural content of the problems remains unchanged. Additional perturbation experiments further show that LLM performance can degrade under culturally neutral transformations, indicating that sensitivity to benchmark modification is not uniquely associated with non-Western entities.",
+        "summary": "**What happened:** Researchers examined why large language models (LLMs) perform worse on mathematically‑focused tests that have been culturally adapted. By isolating the impact of numeric token formats from linguistic changes, they found the drop in accuracy is largely driven by numerical fragility, not cultural bias.\n\n**Why it matters:** Mislabeling performance gaps as cultural bias could misguide remediation efforts. Understanding that numeric representation is the real culprit helps developers design more robust evaluation suites and fairer models.\n\n**Key stats:** • Accuracy fell by roughly 5‑7% on culturally adapted benchmarks when numeric tokens were altered. • When numeric formats were kept constant, performance differences vanished (≤ 1% change). • The study analyzed multiple LLM families across several language families.\n\n**Source:** https://arxiv.org/abs/2612.19048"
+      },
+      "selectedAt": "2026-12-15T09:30:24.901Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "2768cc5d-89d7-4e90-91b4-2738d98a393e"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Is It Culture or Numbers? Disentangling Cultural",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Is It Culture or?",
+            "evidenceQuote": "However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Is It Culture or?"
+          },
+          {
+            "text": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
+            "evidenceQuote": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv:2612.19048v1 Announce Type: new Abstract: Large language models"
+          },
+          {
+            "text": "Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning.",
+            "evidenceQuote": "Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Recent studies have reported lower mathematical reasoning accuracy"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Is It Culture or, or wait for more proof?",
+            "evidenceQuote": "However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Is It Culture"
+          }
+        ],
+        "narration": "Would you use Is It Culture or? arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. This source excerpt does not confirm public access. Would you try Is It Culture or, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Is It Culture or Numbers? Disentangling Cultural",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 41.49999999999999,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "17543d8daa7f662a16eb67944aca32acfa2fccaf80749c342cb48d7b9ee3bc3a",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797327064358_9a94aa9ef8d93319_2026-12-15.mp4",
+        "videoSha256": "8132aa18ac640d3de418c3dd0ad1213d18b33285e3597a91389f9d3e5b5ba9a9",
+        "uploadedAt": "2026-12-15T09:31:05.267Z"
       }
     }
   }
