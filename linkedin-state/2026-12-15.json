@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-15",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-15",
+  "content": "Today's AI briefing from The Gradient | 2026-12-15\n\n1. Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning\nResearchers examined why large language models (LLMs) perform worse on mathematically‑focused tests that have been culturally adapted. By isolating the impact of numeric token formats from linguistic changes, they found the drop in accuracy is largely driven by numerical fragility, not cultural bias.\n\n2. ProSGS: Spatiotemporal Turbulence Generation via Probabilistic Subgrid-Scale Closure\nResearchers introduced ProSGS, a physics‑guided diffusion model that treats subgrid‑scale closure as a generative process, using hierarchical conditioning to inject realistic fine‑scale detail into resolved turbulent flows.\n\n3. Development and Empirical Evaluation of an LLM-Based Review Support System for University Mathematics Entrance Examinations\nA team built EXAMCHECKER, a review‑support platform that breaks down mathematics entrance‑exam questions into sequential stages, limiting the information each stage can see and logging every input, output, and execution condition for auditability.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-15\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "4f2806933c630abd76a0f97625ddce00d3c362a6ff232c4cba1b6788f6a47036",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "e4eaa9f2-e064-48b5-9a0b-0c80801ab4b3",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-15T09:27:11.900Z"
+}
