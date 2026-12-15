@@ -2860,8 +2860,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "2768cc5d-89d7-4e90-91b4-2738d98a393e"
+          "status": "submitting",
+          "idempotencyKey": "2768cc5d-89d7-4e90-91b4-2738d98a393e",
+          "request": {
+            "content": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.19048\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-15\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1797327064358_9a94aa9ef8d93319_2026-12-15.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Is It Culture or Numbers? Disentangling Cultural",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-15T09:31:06.756Z"
         }
       },
       "script": {
