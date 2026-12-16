@@ -2886,8 +2886,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "c8e77194-5ada-4a25-a087-e9e724a9664e"
+          "status": "submitting",
+          "idempotencyKey": "c8e77194-5ada-4a25-a087-e9e724a9664e",
+          "request": {
+            "content": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.22966\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-16\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1797399448575_4840b608c311784a_2026-12-16.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Evidence-Constrained Multi-Agent Framework Driven",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-16T05:37:30.988Z"
         }
       },
       "script": {
