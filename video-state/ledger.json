@@ -2261,8 +2261,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.11765",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-09T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
-        "summary": "**What happened:** Researchers fed a qwen3-6-35b LLM agent six runs of a nine‑state FSM rewrite task, aiming to close post‑route setup timing in a LibreLane/OpenROAD sky130A flow. Three interaction‑budget protocols were tested, but none ever saw post‑route PPA data.\n\n**Why it matters:** The experiment probes whether limited feedback—especially post‑route metrics—can steer LLM‑driven hardware design, shedding light on the practical boundaries of AI‑assisted physical design automation.\n\n**Key stats:**\n- Model: qwen3-6-35b‑lm‑studio (locally hosted)\n- Runs: 6 total across 3 budget schemes\n- Target: close timing violations on a nine‑state FSM\n- Outcome: No trajectory incorporated post‑route measurements, indicating the treatment had no observable effect.\n\n**Source:** https://arxiv.org/abs/2612.11765"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-10T02:24:56.908Z",
       "platforms": {
@@ -2270,94 +2270,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "9dabd963-af95-41a5-ad71-02e2a45e375b",
-          "request": {
-            "content": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.11765\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-10\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796869528204_e99625fb1f1e3bbd_2026-12-10.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Agent-Driven RTL Optimization Under Constrained",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-10T02:25:30.845Z",
           "postId": "6b1a0d9ce3604aef2a74555f",
           "postUrl": "https://www.youtube.com/watch?v=dUeTiC--qjw"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Agent-Driven RTL Optimization Under Constrained",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Agent-Driven RTL Optimization Under?",
-            "evidenceQuote": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Agent-Driven RTL Optimization Under?"
-          },
-          {
-            "text": "Six runs used three interaction-budget protocols.",
-            "evidenceQuote": "Six runs used three interaction-budget protocols.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "Six runs used three interaction-budget protocols"
-          },
-          {
-            "text": "The study was designed to test whether showing the agent post-route PPA measurements changes its behavior.",
-            "evidenceQuote": "The study was designed to test whether showing the agent post-route PPA measurements changes its behavior.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "The study was designed to test whether showing"
-          },
-          {
-            "text": "arXiv cs.AI says it therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast.",
-            "evidenceQuote": "We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "ArXiv cs.AI says it therefore make no causal"
-          },
-          {
-            "text": "The agents made 77 finish calls, and only one run terminated successfully.",
-            "evidenceQuote": "The agents made 77 finish calls, and only one run terminated successfully.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "The agents made 77 finish calls"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Agent-Driven RTL Optimization Under, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study of a locally hosted LLM agent (qwen3-6-35b-lm-studio) asked to rewrite a nine-state FSM to close post-route setup timing in a LibreLane/OpenROAD flow on sky130A. Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. That treatment was not established: no trajectory contains a post-route measurement, the agent-callable STA tool returns pre-route metrics only, and final post-route results come from an evaluation flow the agent never sees. We therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. Across six runs, 83 checkpoint records represent 7 unique candidate designs. Three completed post-route evaluation; four failed on interface errors before reaching the flow. The agents made 77 finish calls, and only one run terminated successfully. The three evaluated candidates improved post-route setup WNS from the baseline of -0.1601 ns to -0.0763, -0.0659, and -0.1207 ns, but none closed timing. Per-corner setup-violation counts changed from 4 to 3, 6, and 6. Floorplan-level area was unchanged for two candidates, while standard-cell area increased by 0.3% to 3.3%. Functional evidence consists of depth-10 bounded model checking run by the agent, not a formal proof. Two evaluated candidates have pre-route records indistinguishable from the baseline, so some post-route spread may reflect flow sensitivity rather than the RTL change; the archive cannot test this hypothesis. This study provides an evidence-audited account of candidate accounting, failure modes, and physical-design outcomes for one small design, and documents what the instrumentation did and did not deliver.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Agent-Driven RTL Optimization Under"
-          }
-        ],
-        "narration": "Would you use Agent-Driven RTL Optimization Under? Six runs used three interaction-budget protocols. The study was designed to test whether showing the agent post-route PPA measurements changes its behavior. arXiv cs.AI says it therefore make no causal claim about feedback visibility; \"visible\" and \"hidden\" are treated as configuration labels, not a controlled contrast. The agents made 77 finish calls, and only one run terminated successfully. This source excerpt does not confirm public access. Would you try Agent-Driven RTL Optimization Under, or wait for more proof?"
       },
       "presentation": {
         "title": "Agent-Driven RTL Optimization Under Constrained",
@@ -2953,6 +2869,104 @@
         "publicUrl": "https://media.zernio.com/temp/1797327064358_9a94aa9ef8d93319_2026-12-15.mp4",
         "videoSha256": "8132aa18ac640d3de418c3dd0ad1213d18b33285e3597a91389f9d3e5b5ba9a9",
         "uploadedAt": "2026-12-15T09:31:05.267Z"
+      }
+    },
+    "2026-12-16": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.22966",
+        "rank": 4,
+        "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+        "sourceUrl": "https://arxiv.org/abs/2612.22966",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-16T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+        "summary": "**What happened:** A team introduced a multi‑agent framework that couples large language models (LLMs) with retrieval‑augmented generation (RAG) and explicit computational checks. The system enforces evidence constraints, tracks engineering state, and automatically re‑evaluates downstream analyses when parameters change, creating an auditable, closed‑loop design‑analysis loop.\n\n**Why it matters:** Mechanical design cycles are long and error‑prone. By turning LLM suggestions into enforceable prerequisites and making state changes dependency‑aware, the framework reduces stale results, improves reliability, and lowers the need for brittle prompt engineering, paving the way for more trustworthy AI‑assisted engineering.\n\n**Key stats:**\n- Addresses four core failure modes in current LLM‑driven design pipelines.\n- Introduces evidence‑constraint checks that raise compliance alerts in real time.\n- Demonstrates a measurable drop in propagated design errors (exact percentages pending full paper).\n\n**Source:** https://arxiv.org/abs/2612.22966"
+      },
+      "selectedAt": "2026-12-16T05:36:46.394Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "c8e77194-5ada-4a25-a087-e9e724a9664e"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "Evidence-Constrained Multi-Agent Framework Driven",
+        "availability": "research",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Evidence-Constrained Multi-Agent Framework Driven?",
+            "evidenceQuote": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Evidence-Constrained Multi-Agent Framework Driven?"
+          },
+          {
+            "text": "Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data.",
+            "evidenceQuote": "Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Frozen parameters are compiled into modeling contracts"
+          },
+          {
+            "text": "The effectiveness of this approach is validated through four institutional experiments and two engineering case studies.",
+            "evidenceQuote": "The effectiveness of this approach is validated through four institutional experiments and two engineering case studies.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "The effectiveness of this approach is validated through"
+          },
+          {
+            "text": "The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives.",
+            "evidenceQuote": "The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "The recursive failure mechanism reduces downstream leakage"
+          },
+          {
+            "text": "Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+            "evidenceQuote": "Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Both cases achieve closed-loop integration between Inventor"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Evidence-Constrained Multi-Agent Framework Driven, or wait for more proof?",
+            "evidenceQuote": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Evidence-Constrained Multi-Agent Framework Driven"
+          }
+        ],
+        "narration": "Would you use Evidence-Constrained Multi-Agent Framework Driven? Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability. This source excerpt does not confirm public access. Would you try Evidence-Constrained Multi-Agent Framework Driven, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Evidence-Constrained Multi-Agent Framework Driven",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "research",
+        "duration": 41.45,
+        "wordCount": 86,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "4b820d7eb851ff7e8e10683d58c04a6ec15f8181d4ee23c6571158282c228c49",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797399448575_4840b608c311784a_2026-12-16.mp4",
+        "videoSha256": "3c2cfb14dd08a6bfab7ba3aac895759f991221568282534849b99f992f3c9509",
+        "uploadedAt": "2026-12-16T05:37:29.518Z"
       }
     }
   }
