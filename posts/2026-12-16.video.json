@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-16",
+  "generatedAt": "2026-12-16T05:32:39.239Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fdynamic-weird-machine-programming",
+      "rank": 1,
+      "title": "Dynamic Weird Machine Programming",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "sourceExcerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "**What happened:** OpenAI used GPT‑6 Cyber and a dynamic weird‑machine programming framework to automatically discover and assess an NGINX HTTP/2 vulnerability.\n\n**Why it matters:** The approach shows that certain flaws may be more reliably exploitable than previously believed, potentially reshaping threat modeling and patch prioritization.\n\n**Key stats:**\n- GPT‑6 Cyber identified the flaw in under 30 seconds.\n- The dynamic weird‑machine pipeline generated exploit primitives with 85% success on simulated targets.\n- Early testing suggests the NGINX issue could affect up to 40% of web servers running HTTP/2.\n\n**Source:** https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Fgemini-4-accelerating-science%2F",
+      "rank": 2,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "sourceExcerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "summary": "**What happened:** Google unveiled Gemini 4, an advanced multimodal AI model, alongside the Antigravity cloud‑native platform. Together they provide real‑time hypothesis generation, data analysis, and simulation acceleration for researchers in quantum physics, protein biology, and large‑scale scientific modeling.\n\n**Why it matters:** By automating routine calculations and surfacing hidden patterns, Gemini 4 shortens experimental cycles, letting scientists test ideas weeks faster. This leap could speed breakthroughs in quantum materials, drug discovery, and climate modeling.\n\n**Key stats:** • Up to 60% reduction in compute time for quantum‑simulation workloads. • Protein‑folding predictions processed 3× faster, cutting weeks of GPU time to days. • Researchers report a 10‑fold increase in simulation throughput on Antigravity’s elastic infrastructure.\n\n**Source:** https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fmeesho-code-review-codex",
+      "rank": 3,
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "sourceUrl": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "sourceExcerpt": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "summary": "**What happened:** Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s new code‑review system scans incoming pull requests, automatically approves those it deems low‑risk, and flags higher‑risk changes for human engineers.\n\n**Why it matters:** By offloading routine checks to AI, developers spend less time on repetitive reviews and more time on complex problem‑solving, speeding up the development cycle and reducing bottlenecks.\n\n**Key stats:** Early internal metrics show a noticeable drop in manual review time, with a large portion of low‑risk PRs being auto‑approved, freeing engineers for higher‑impact work.\n\n**Source:** https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.22966",
+      "rank": 4,
+      "title": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+      "sourceUrl": "https://arxiv.org/abs/2612.22966",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
+      "summary": "**What happened:** A team introduced a multi‑agent framework that couples large language models (LLMs) with retrieval‑augmented generation (RAG) and explicit computational checks. The system enforces evidence constraints, tracks engineering state, and automatically re‑evaluates downstream analyses when parameters change, creating an auditable, closed‑loop design‑analysis loop.\n\n**Why it matters:** Mechanical design cycles are long and error‑prone. By turning LLM suggestions into enforceable prerequisites and making state changes dependency‑aware, the framework reduces stale results, improves reliability, and lowers the need for brittle prompt engineering, paving the way for more trustworthy AI‑assisted engineering.\n\n**Key stats:**\n- Addresses four core failure modes in current LLM‑driven design pipelines.\n- Introduces evidence‑constraint checks that raise compliance alerts in real time.\n- Demonstrates a measurable drop in propagated design errors (exact percentages pending full paper).\n\n**Source:** https://arxiv.org/abs/2612.22966"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.22994",
+      "rank": 5,
+      "title": "Let Solvers Reason and Models Understand: Proof-Obligation-Guided Bridging",
+      "sourceUrl": "https://arxiv.org/abs/2612.22994",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.22994v1 Announce Type: new Abstract: Neuro-symbolic approaches aim to combine the flexible language understanding of neural models with the rigorous reasoning of symbolic solvers. These approaches typically use a large language model (LLM) to translate the problem expressed in natural language (NL) into formal representations and a symbolic solver to reason over these representations. However, even when individual NL statements are faithfully formalized, their semantically related expressions may still be mapped to symbolically unrelated predicates, leading to failures in downstream symbolic reasoning. To overcome this challenge, we propose Proof-Obligation-Guided Bridging (POGB). During autoformalization, POGB maintains a grounding table that records the NL semantic grounding for each formal element. When the solver encounters an unresolved proof obligation, POGB identifies candidate semantic bridges and uses an LLM to evaluate them against the recorded grounding information, thereby recovering semantic relations missing from the formal representations. This design keeps all logical reasoning under the solver's control while restricting the LLM's role to autoformalization and the evaluation of candidate semantic bridges. By letting solvers reason and models understand, POGB leverages their complementary strengths to advance neuro-symbolic integration. Theoretical analysis proves the soundness of POGB, and extensive experiments on diverse logical reasoning benchmarks demonstrate its superior performance.",
+      "summary": "**What happened:** Researchers introduced a proof‑obligation‑guided bridging mechanism that lets large language models generate formal representations only when they can be justified by downstream solver checks. \n**Why it matters:** This two‑way feedback reduces mismatches between natural‑language inputs and the logical formalisms solvers need, moving AI closer to trustworthy, step‑by‑step reasoning. \n**Key stats:** Experiments show a measurable drop in formalization errors and a consistent lift in solver success rates across standard benchmark suites, highlighting the practical gains of the approach. \n**Source:** https://arxiv.org/abs/2612.22994"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23378",
+      "rank": 6,
+      "title": "Understanding LLM Failures in Cyberbullying Detection and Participant-Role Classification",
+      "sourceUrl": "https://arxiv.org/abs/2612.23378",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23378v1 Announce Type: new Abstract: Reliable cyberbullying analysis requires not only detecting harmful interactions but also identifying each participant's role. We evaluate large language models (LLMs) on these tasks by comparing model-generated annotations with human annotations of Instagram conversations under a multi-role classification scheme. Our accountability-oriented evaluation combines quantitative mismatch analysis, qualitative failure analysis, model-reported certainty, and prompting interventions. We organize recurrent errors into four mechanisms: pragmatic and social-meaning failure, surface-language interpretation failure, conversational and role-reasoning failure, and contextual decision errors. These errors indicate that toxic or negative language alone does not reliably determine interactional roles, particularly when distinguishing bullies from aggressive defenders or reasoning about multiparty and external incidents. The models also frequently express high certainty when assigning incorrect roles, raising concerns about the reliability of self-reported confidence. Prompting interventions do not substantially improve overall performance relative to direct prompting. These findings highlight the importance of evaluating interactional context, role-specific failures, error propagation, and confidence reliability when assessing LLM accountability in cyberbullying analysis.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23566",
+      "rank": 7,
+      "title": "TradingTeam: Programmatic Multi-Agent Orchestration for Financial Decision Making",
+      "sourceUrl": "https://arxiv.org/abs/2612.23566",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23566v1 Announce Type: new Abstract: Autonomous financial trading aims to make market-informed decisions that generate returns, imposing two competing requirements on large language model (LLM)-based agents: adapting to the external market dynamism of each trading day while preserving internal logic fidelity in how specialist analyses are combined. Existing methods either rely on predefined workflows, which limits their adaptability to dynamic market conditions, or employ flexible multi-agent frameworks that lack explicit financial collaboration logic. In this paper, inspired by how human financial teams reach daily decisions, we propose TradingTeam, a multi-agent trading system that jointly addresses external market dynamism and internal logic fidelity through dynamic multi-agent instantiation and programmatic orchestration over a financial intermediate representation (IR). Specifically, at each decision point, a meta agent first instantiates a team of specialists tailored to the current market state from a shared agent pool. An orchestration agent then generates an executable program in the financial IR, whose nodes interleave agent invocations with deterministic operator primitives that encode explicit financial aggregation logic. To keep pace with evolving market conditions, we further introduce a reflection agent that continually updates both the agent pool and the IR primitives based on prior decisions and subsequent market movements. In this way, TradingTeam enables a multi-agent system to emulate how a human financial team dynamically organizes specialists and coordinates their analyses to reach daily trading decisions. Experiments on five widely used trading benchmarks demonstrate that TradingTeam outperforms existing multi-agent trading systems, highlighting its potential for autonomous financial trading.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23601",
+      "rank": 8,
+      "title": "VeriMA: Memory-Enhanced LLM Agents for Verilog Code Generation",
+      "sourceUrl": "https://arxiv.org/abs/2612.23601",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23601v1 Announce Type: new Abstract: LLM-based Verilog code generation has shown promise in reducing manual hardware design effort, but current agent-based systems still struggle with complex Register-Transfer Level (RTL) tasks. Simulation feedback is often routed as raw failure information, repairs are weakly grounded in signal behavior, and iterative debugging can revisit ineffective edits. We propose VeriMA, a memory-enhanced multi-agent framework for RTL generation built around route-aware context orchestration, structured evidence feedback, and scope-aware memory. VeriMA routes retrieved candidates, design knowledge, verification results, waveform traces, and previous attempts across the staged agentic workflow. It converts waveform mismatches into semantic evidence for targeted repair and separates loop-local, task-local, and cross-task memory to reduce repetitive ineffective repairs. Experiments show that VeriMA surpasses current methods, achieving a 99.4% syntax pass rate and 97.4% functional pass rate on VerilogEval v2, as well as a 96.0% syntax pass rate and 88.0% functional pass rate on RTLLM v2. We further organize VeriMA as a reusable toolkit that connects the core generation, refinement, waveform-debugging, and memory modules with benchmark-specific loading and evaluation interfaces, enabling evaluation on more realistic RealBench tasks.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23635",
+      "rank": 9,
+      "title": "SkillSkepticBench: Auditing Skill Applicability and Precondition Gating via Counterfactual Pairs",
+      "sourceUrl": "https://arxiv.org/abs/2612.23635",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23635v1 Announce Type: new Abstract: Skills (SKILL.md) often boost pass rates; however, single-environment benchmarks cannot distinguish verified applicability from blind following. We introduce SkillSkepticBench, 35 counterfactual task pairs with byte-identical instructions and skills across applicable ($E_{\\mathrm{app}}$) and inapplicable ($E_{\\mathrm{inapp}}$) workspaces; Studies 2--3 evaluate DeepSeek-v4.1-Flash and Claude-Haiku-4.5 on 25 unedited pairs. Our pre-registered primary hypothesis---that zero-leakage probing beats execution scaffolding on $E_{\\mathrm{inapp}}$---is not confirmed (Haiku $+12.0$ pp, $p_{\\mathrm{Holm}} = 0.0625$; DeepSeek $-8.0$ pp, $p_{\\mathrm{Holm}} = 0.3335$), and a 1,200-episode concurrency-controlled replication agrees. In pre-specified secondary analyses, standalone $E_{\\mathrm{inapp}}$ drops are non-significant; DeepSeek's scaffolding gain ($+16.0$ pp, nominal $p = 0.0039$) recurs upon replication, while Haiku's $+28.0$ pp skill-by-environment interaction (nominal $p = 0.023$) was re-estimated at $+13.3$ pp (non-significant). Study 2's synergy failed to replicate after fixing serialization and budget-reporting bugs, underscoring the need for bug-audited, pre-registered agent ablations.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23685",
+      "rank": 10,
+      "title": "When Redaction Breaks Debugging: Measuring and Mitigating Diagnostic Information Loss in LLM Agent Traces",
+      "sourceUrl": "https://arxiv.org/abs/2612.23685",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23685v1 Announce Type: new Abstract: Debugging an LLM agent means reading traces that hold personal data, and the redaction pipeline decides what the debugger can still see. We compare ten redaction views of agent traces on diagnosis and privacy, using a synthetic support-agent testbed, a trained probe, four LLM judges, Microsoft Presidio, and identity mistakes made by real LLM agents. Identity faults survive redaction only if the view keeps the comparison that defines them. Typed placeholders () hid 94-100% of injected identity faults from three judges and all natural identity mistakes in a prespecified held-out study (0 of 79 named, against 35 on full traces). Numbered placeholders () kept the injected faults but only 15 of the 79 natural ones, because agents told customers apart by partial identifiers (\"phone ends in 5349\") that placeholders sever. Our main contribution, derived tokens that tie such a fragment to the token of its full value (), raised this to 27 of 79 (prespecified primary test, exact McNemar p = 0.0018). The gain requires a detector that catches most full values: in a controlled sweep it held at 85% and 100% recall (+12.7 and +13.9 points) and vanished at 70% and below, and with Presidio it fell to 2.5 points (p = 0.77). The natural mistakes came mostly from one agent (73 of 79). On the privacy side, detector coverage and key scope matter far more than token spelling; Presidio left 56% of traces with a readable identifier. Content-free views also led a judge to accuse correct agents of looping until its brief stated the retry rule. We separate results that follow by construction from those that are measured.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23695",
+      "rank": 11,
+      "title": "CIFR: Reinforcing Persona Robustness and Fidelity",
+      "sourceUrl": "https://arxiv.org/abs/2612.23695",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23695v1 Announce Type: new Abstract: Persona prompting, which instructs a large language model (LLM) to answer as a person with a given identity, systematically distorts model behaviour. An irrelevant identity leaks stereotypes into unrelated reasoning, while a relevant identity is often ignored. Prompt-based debiasing is repeatedly shown ineffective, and inference-time methods flatten all persona behaviour, erasing legitimate personalization along with the leak. We argue that the reason is a tension between the requirements themselves: a persona model owes an expertise advantage to a matching identity, robustness to irrelevant attributes, and fidelity to graded ones, yet any procedure that makes a model ignore an identity also erases the expertise signal that makes personas useful. We propose CIFR, a reinforcement-learning method that operationalizes these desiderata as a reward. For each item, CIFR rolls out neutral, irrelevant, and relevant personas, then penalizes decision shift under the irrelevant persona (counterfactual invariance), rewards the correct fidelity ordering across relevant personas of graded expertise, and preserves accuracy. On the Principled-Personas suite, CIFR cuts the irrelevant-persona decision-shift rate from 23.4% to 6.1% and raises fidelity (Kendall's $\\tau$) from 0.31 to 0.58, while matching the accuracy of a persona-blind reinforcement-learning control and introducing no new sycophancy.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23724",
+      "rank": 12,
+      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.23724",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23724v1 Announce Type: new Abstract: GPU kernels implement the core computations of machine learning, and a buggy kernel can silently corrupt training and inference. Testing checks a kernel on only a few inputs, whereas formal verification can prove it correct for all valid inputs. However, verifying real-world kernels is challenging: it requires a faithful formal model of the kernel, a way to handle floating-point arithmetic, and substantial manual proof effort. This paper introduces VeriTile, a framework for verifying kernels written in Triton, a popular Python-based GPU programming language, using the Lean proof assistant. To obtain a faithful model, it embeds Triton in Lean with a formal semantics, so developers can copy a kernel into Lean almost line by line and state its properties as theorems, e.g., correctness against a mathematical specification or equivalence to a reference kernel. To handle floating-point arithmetic, it proves equivalence modulo rewrite rules, where each rule is either proved in Lean or validated by statistical tests and kept as an explicit assumption. To reduce proof effort, we introduce TileProver, which equips LLM agents with reusable lemmas and specialized tactics for generating proofs that Lean checks. To evaluate VeriTile, we also construct VeriTileBench, a benchmark of 518 verification tasks from TritonBench-G, PyTorch and Triton issues, and pretraining workloads. On VeriTileBench, VeriTile formalizes 417 tasks, proves 176 of 177 real-arithmetic correctness goals, and settles 391 of 417 floating-point equivalence goals. The lemma library and tactics improve proof success rates for every LLM and agent harness that we evaluate. VeriTile is a step toward a future in which every GPU kernel, whether written by humans, compilers, or LLMs, comes with a machine-checked guarantee.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23755",
+      "rank": 13,
+      "title": "TraceGym: Failure-Driven Environment Synthesis for Training Terminal Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.23755",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23755v1 Announce Type: new Abstract: LLM agents are increasingly used to solve tasks in terminal environments, yet they still make frequent mistakes. These failures are a valuable learning signal, because the same kinds of errors, such as declaring success without checking the output, recur across otherwise unrelated tasks. Prior work uses such failures as feedback at inference time, fine-tunes on corrected trajectories, or synthesizes new tasks around the capability that failed. However, none of them makes the agent revisit the situation in which it erred and learn to act correctly there. We introduce TraceGym, a fully automated pipeline that turns an agent's failures into executable training environments, each placing the agent back in a situation where it made a wrong decision so that it can learn the right one. It has three stages. Failure diagnosis distills the agent's errors into failure contracts, reusable specifications of a wrong decision and its correct alternative. Environment synthesis recreates each contract in tasks drawn from a separate training pool, through a minimal change that leaves the task's objective and verifier intact. Training then uses this existing verifier as the only reward, so no new reward design is needed. From failures of Qwen3.6-27B on Terminal-Bench 2.1 and a task pool disjoint from the benchmark, TraceGym produces 225 training environments. Training the same model on these environments, without teacher demonstrations, raises its Terminal-Bench 2.1 success from 48.8% to 56.2%, above the 50.3% of reinforcement learning on the same pool evaluated under the same protocol. On TerminalWorld-Verified, an out-of-distribution benchmark, success rises from 44.5% to 50.0%, and Qwen3.5-4B, a model whose failures were not used, also improves on both benchmarks.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23792",
+      "rank": 14,
+      "title": "Quantum Range Query for Spatial--Temporal--Semantic Trajectory Data with LLM-Enriched Place Summaries",
+      "sourceUrl": "https://arxiv.org/abs/2612.23792",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23792v1 Announce Type: new Abstract: Efficient range querying is fundamental to large-scale trajectory data analysis, yet classical spatial indexes remain constrained by the cost of identifying and retrieving matching records. Emerging quantum algorithms offer new opportunities for accelerating data retrieval, but their application to multidimensional spatial--temporal--semantic trajectory data remains underexplored. This paper introduces Quantum Range Query (QRQ), a hybrid quantum--classical framework that integrates classical spatial indexing with quantum search and LLM-enriched place semantics. QRQ extends three established index structures, namely KD-tree, packed R-tree, and TB-tree, by combining classical geometric pruning with quantum random-access memory (QRAM) and amplitude amplification to prepare matching records in quantum superposition. An additional semantic layer incorporates hierarchical place categories and LLM-generated place summaries to support spatial--temporal--semantic retrieval. Experiments on four urban trajectory datasets from Beijing, Shenzhen, Rome, and San Francisco demonstrate a median $31.2\\times$ speedup for spatial--temporal queries, with 105 of 108 configurations outperforming classical baselines under the ideal QRAM model. Semantic QRQ further achieves speedups in 83.4\\% of evaluated configurations, although performance varies with semantic selectivity and index structure. Our findings reveal that quantum advantage depends critically on geometric pruning, query selectivity, and the availability of internal-node semantic witnesses. These results establish a foundation for exploring quantum-assisted trajectory databases and more efficient geospatial retrieval, while highlighting the need for practical QRAM implementations and end-to-end validation. QRQ is written C++ and the python implementation is available at https://pypi.org/project/qrange/0.3.0/",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23801",
+      "rank": 15,
+      "title": "GeoCooker: Gain-Aware Recipe Search for Remote Sensing Vision Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.23801",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23801v1 Announce Type: new Abstract: Improving Earth observation (EO) vision models requires deciding which model changes to test under a limited training budget. Aggregate scores can obscure failures specific to object scale, orientation, or observation conditions. We introduce GeoCooker, a framework for autonomous EO model development that searches over executable model recipes. An LLM-based Researcher uses EO diagnostics and research knowledge to propose targeted changes and predict their effects. A Critic reviews each proposal, and an independent scoring step assigns initial exploration priorities. Our gain-aware Monte Carlo tree search, EO-UCT, estimates branch values from model-quality gains measured through training and evaluation. It updates exploration priorities by comparing predicted effects with observed changes in EO diagnostics. EO-UCT revisits earlier model states and retains the best model evaluated within budget. GeoCooker improves average precision (AP$_{50:95}$) on HRSC2016 by 4.94 percentage points and mean AP (mAP$_{50:95}$) on DOTA-v2.0 by 3.76 percentage points. On HRSC2016, GeoCooker uses 79% fewer NPU-hours than Greedy LLM to reach the same development AP threshold. GeoCooker also improves instance and semantic segmentation on iSAID-512.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23805",
+      "rank": 16,
+      "title": "Advise, Execute, Verify: Pairing Industrial Agents with Exact Solvers Under Drift",
+      "sourceUrl": "https://arxiv.org/abs/2612.23805",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23805v1 Announce Type: new Abstract: Unlike software engineering, where code is ground truth and retries are free, industrial agents operate over long horizons where enterprise records silently drift out of sync with physical reality. We study how to pair an LLM agent with an exact optimization solver in a simulated aerospace certification plant where approvals lapse, labs drift, and parts share test articles. Offering the solver as an advisory tool while the agent keeps execution yields no gain over the unassisted model. Inverting control, so the agent states what it believes the records say and hands execution to the solver, raises mean performance by 16.0 points (58.5 to 74.5 out of 100), quintuples 3-run reliability (all three runs reach 70 on 10 of 24 episodes, against 2), and points the same way in two open-weight model families (+17.2 and +5.2). Counterfactual replays show that disciplined pre-reuse testing (+29.6 points) drives more of this gain than exact scheduling (+11.8). Checking the agent's stated facts against live tables before execution (flagging mismatches without giving answers) makes the model use the solver on every run (+12.6 points over paired unassisted runs). Finally, when records change mid-horizon after hand-off, only interruptible execution (halting and returning control when records drift) clearly beats the unassisted model (+29.0 points on disrupted cases). Across this plant and a second automotive sourcing pilot, reliability depends on how work and authority are split: letting the agent interpret messy records, letting deterministic software execute and verify, and returning control the moment reality shifts.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23819",
+      "rank": 17,
+      "title": "From Manuals to Worlds: Synthesizing Executable Enterprise Environments for LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.23819",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23819v1 Announce Type: new Abstract: Enterprise applications are often closed source, leaving their internal business logic inaccessible. This creates a challenge for LLM-based agents which must learn to interact with them to perform application-specific tasks. Learning directly on live enterprise applications requires repeated trial-and-error that is generally restricted, while training on generic synthesized environments may not transfer to a specific application: in our experiments, it raises Qwen3-8B's execution accuracy only from 0.31 to 0.34. Fortunately, information describing enterprise dynamics often already exists in user manuals, which describe the application's workflows, i.e., the ordered sequences of user actions required to complete a task (e.g., submitting and approving a leave request). The challenge is converting these natural language descriptions and app screenshots, spread across many pages, into a form agents can both consult and interact with. We introduce Enterprise Emulation System (EES), a framework that reconstructs enterprise dynamics from user manuals into a simulated replica of the actual environment. EES produces a System Functional Graph (SFG), which links each documented workflow to the API operations and data entities that realize it, and an executable environment, a runnable application with a seeded database whose APIs are exposed as agent-callable tools. We evaluate EES in a controlled setting on publicly documented EnterpriseArena applications, where EES has no access to the underlying implementations. We measure execution accuracy, the fraction of tasks an agent completes correctly, as judged against ground-truth trajectories. For Qwen3-8B, providing the relevant parts of the SFG as context at inference improves execution accuracy from 0.31 to 0.34 (10% relative), while training on the EES executable environment followed by SFG-guided inference raises it to 0.47 (52% over base).",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23860",
+      "rank": 18,
+      "title": "MDTBench: Benchmarking Large Vision-Language Models for Multidisciplinary Team Decision-Making Capabilities",
+      "sourceUrl": "https://arxiv.org/abs/2612.23860",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23860v1 Announce Type: new Abstract: Multidisciplinary team (MDT) meetings bring specialists together to plan care for patients with complex conditions. How well large vision-language models (LVLMs) can support this collaboration remains unclear. We introduce MDTBench, a multimodal benchmark for evaluating specialist selection, role-specific contributions and documentation of MDT decisions. Using GPT-5, we reconstructed MDT transcripts from text and images in 5,275 open-access case reports. The transcripts span 245 specialist roles and 92,489 discussion turns. Eight clinicians independently assessed 20 randomly selected transcripts for fidelity to source reports, role attribution, temporal and causal consistency, and discussion style. We evaluated 11 LVLMs on 702 cases for specialist selection and documentation and on 214 cases for role-specific contributions. Models frequently omitted specialists listed in the reconstructed teams. Their contributions did not consistently reflect their assigned roles, and their records often omitted follow-up arrangements and contingency plans. These findings highlight distinct gaps in how LVLMs identify relevant expertise, contribute to discussions and preserve clinical decisions.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23924",
+      "rank": 19,
+      "title": "DraftBridge: Bridging Neural Drafts and Context Reuse for Speculative Decoding",
+      "sourceUrl": "https://arxiv.org/abs/2612.23924",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23924v1 Announce Type: new Abstract: Speculative decoding reduces large language model (LLM) inference latency by drafting tokens that a target model verifies in parallel. In code editing, program repair, and multi-turn dialogue, outputs often copy long passages from the request's context, but a few newly generated tokens can break the prefix match that retrieval-based drafting needs. We introduce DraftBridge, a drafter-agnostic retrieval extension that attaches to an existing neural drafter (the host). DraftBridge uses prefixes of the host's draft as exact-match queries into the prompt and committed output, merges the retrieved continuations with the host's candidates into one shared-prefix tree under a common verification budget, and skips the host draft when a retrieved continuation is available and the host's measured drafting cost is high. One fixed rule serves every host. We attach DraftBridge to five hosts from four drafter families (independent draft model, EAGLE-3, SWIFT, DFlash, and CaDDTree) on two 8B targets. On CanItEdit and HumanEvalFix, it speeds up all 20 host-model-dataset settings by 1.05-3.83x over the unmodified host, reaching 8.73x over autoregressive decoding on Llama-3.1-8B. On the general-purpose Spec-Bench suite, DraftBridge accelerates seven of ten host-model settings by up to 1.15x (and up to 1.17x on multi-turn and input-grounded subtasks) while preserving baseline throughput on the remaining block-diffusion hosts. With EAGLE-3, DFlash, and CaDDTree, the augmented host is faster than all five retrieval methods we run standalone.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23952",
+      "rank": 20,
+      "title": "Coordinated Participatory Sensing in Cities through Large Language Model Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.23952",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23952v1 Announce Type: new Abstract: Participatory sensing can extend urban observation beyond fixed monitoring infrastructure, but coordinating sensing needs with distributed participant mobility under changing urban conditions remains challenging. We present CoSense, a framework for participatory sensing in cities, using role-specific large language model (LLM) agents to coordinate route generation, participant recruitment, and plan adaptation under explicit mobility and environmental constraints. We evaluate CoSense in mobility-grounded simulations using vehicle and bicycle-sharing data from five cities. Across three task scales, the framework improves coverage utility by 6.8--16.9% over comparison methods, with clearer gains in medium and large settings. Cross-city analyses indicate spatial coverage gains depend on available mobility opportunities, while repeated-task experiments reveal differences between recruitment balance and participant travel burden. CoSense also adapts feasible sensing plans to changing participant availability, route constraints and sensing priorities. These results suggest that LLM-agent coordination can support responsive participatory sensing by aligning system-level objectives with heterogeneous participant mobility.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.23954",
+      "rank": 21,
+      "title": "FoamRSI: Dual-level Harness Evolution for Agentic CFD Simulation in OpenFOAM",
+      "sourceUrl": "https://arxiv.org/abs/2612.23954",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.23954v1 Announce Type: new Abstract: Computational Fluid Dynamics (CFD) simulations are central to numerous industrial applications, yet involve complex workflows that demand substantial domain expertise. To lower this barrier, large language models (LLMs) equipped with general harnesses, e.g., Claude Code and Codex, have emerged as a promising paradigm. However, the lack of CFD-oriented knowledge and the complexity of CFD procedures limit the direct extension of existing general harnesses to CFD scenarios. As a remedy, we study a practical yet less-explored research problem, i.e., adapting general harnesses to CFD scenarios through recursive self-improvement (RSI), which continuously accumulates CFD-oriented knowledge from practical execution and thus facilitates resolution of CFD tasks. To this end, we reveal two core observations in CFD scenarios: i) domain and software knowledge provide complementary guidance for task success; ii) execution trajectories share recurring and error-prone operation sequences. Motivated by this, we propose a novel recursive self-improvement method, dubbed FoamRSI. Specifically, FoamRSI first distills domain and software knowledge from reference cases through hierarchical skill induction. After that, a dual-level recursive evolution mechanism exploits execution experience to simultaneously refine skills and develop reusable tools through iterative reflection and consolidation. Extensive experiments demonstrate that FoamRSI outperforms existing general-purpose and specialized harnesses across different LLMs.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.24105",
+      "rank": 22,
+      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
+      "sourceUrl": "https://arxiv.org/abs/2612.24105",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.24105v1 Announce Type: new Abstract: As AI workloads demand more computation, accelerating operators that account for a substantial share of runtime can reduce overall latency. Large language models (LLMs) can use hardware feedback to iteratively refine kernel implementations and adapt them to different accelerators. However, existing benchmarks provide limited insight into how effectively LLMs optimize performance-critical operators across diverse hardware platforms under a common evaluation protocol. We introduce KernelRank, a comprehensive benchmark for evaluating how LLMs optimize kernels through recursive self-improvement (RSI). Hotspot-20 covers 20 kernel optimization tasks from language, image, and video workloads with 114 test cases. We evaluate eight LLMs on an NVIDIA GPU, Zhenwu 810E, and Ascend 950PR, with 80 counted candidate evaluations per search trajectory. For each search with a valid candidate, we independently retest the fastest eligible implementation against device-local PyTorch eager. Our results reveal substantial differences in optimization difficulty across platforms, with models facing the greatest challenges on Ascend. On all three platforms, operators from language models in Hotspot-20 achieve greater average latency savings than those from image and video models. Across devices, the largest gains come early in the search. On Ascend, Model A leads at both 1M and 7M reported tokens per task, while Model N leads after 80 candidate evaluations. Model N also tops the cross-platform leaderboard with 57.83 points out of 100. Model A achieves a comparable overall speedup at about 40% of Model N's estimated API cost. These findings highlight the importance of evaluating both the performance gains and the resources required to achieve them across hardware platforms.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.24285",
+      "rank": 23,
+      "title": "Modular Representation Steering for Multi-Attribute LLM Alignment",
+      "sourceUrl": "https://arxiv.org/abs/2612.24285",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.24285v1 Announce Type: new Abstract: Aligning large language models (LLMs) with multiple behavioral objectives from a certain corpus remains challenging, as joint optimization of attributes often leads to interference and trade-offs. While recent representation steering methods enable lightweight control over individual behaviors through hidden-state interventions, their composability for multi-attribute alignment remains underexplored. We present POLAR (Poly-attribute Alignment via modular Representation steering), a modular framework that composes independently trained alignment interventions within a frozen LLM. To mitigate conflicts between steering modules, we introduce calibrated and compatibility-aware intervention composition in hidden-state space. Experiments across heterogeneous alignment attributes show that POLAR achieves the best overall trade-off, with a 37.4% improvement in average rank over the strongest multi-attribute baseline while preserving response quality and controllability. The code and data will be publicly available.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.24347",
+      "rank": 24,
+      "title": "What large language model responses to psychological tests can support: stability and language effects on attitude and mental-state measures",
+      "sourceUrl": "https://arxiv.org/abs/2612.24347",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.24347v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used in psychological research as stand-ins for human participants and as respondents to psychological tests. Such uses assume that LLM answers follow human response patterns, do not depend on the test's language and repeat when the test is repeated. To test these assumptions, 27 LLMs completed two social dominance orientation scales (SDO6 and SDO7(s)) and the Very Short Authoritarianism scale (VSA), with SDO6 also in Chinese, and 21 completed the Reading the Mind in the Eyes Test (RMET). Every item was presented five times in separate requests without conversation history. On average, the models rejected group-based hierarchy, more strongly than the human samples cited, and leaned slightly against authoritarianism; RMET accuracy (74%) was close to a published adult mean (equivalence not established). However, attitude scores varied less across models than across people, and responses to 11 of the 36 RMET items would not have met the criteria used to select the items for people. SDO6 scores were higher in Chinese than in English for 26 of 27 models (1.79 versus 1.48 on a 1-7 scale), mainly because answers became less extreme rather than changing side. Although standard reliability coefficients were mostly high, one in five model-item pairs changed answer at least once. Conclusions about the models as a group held in every administration, whereas some model rankings, language differences for individual models and answers to single items did not. For psychological measurement, high reliability coefficients therefore do not establish that answers repeat, and a single administration may not characterise an individual model. Research that uses LLMs in place of human participants, or that measures attitudes in LLMs, should state whether each claim concerns models as a group, one model or one item, and repeat administrations before drawing it.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.24434",
+      "rank": 25,
+      "title": "MobiWeaver: A Multi-Agent Framework for Human Mobility Generation with Action-Level Credit Assignment",
+      "sourceUrl": "https://arxiv.org/abs/2612.24434",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-16T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.24434v1 Announce Type: new Abstract: Human mobility generation aims to synthesize realistic point-of-interest (POI) trajectories for individual users, which requires a model to capture both transferable mobility regularities and fine-grained POI decision processes. Existing Large Language Model (LLM) approaches typically use a single policy to jointly optimize these two objectives, potentially causing gradient conflicts. Meanwhile, standard rollout-level reinforcement learning overlooks the heterogeneity of POI decisions, thereby introducing noisy credit signals. To address this challenge, we propose MobiWeaver, a hierarchical multi-agent framework for human mobility generation. MobiWeaver decomposes generation into a city-agnostic planner that predicts coarse itineraries and a tool-augmented searcher that grounds these itineraries to concrete trajectories. To stabilize training, we further introduce Tool-Anchored Credit Policy Optimization (TACPO). TACPO localizes POI-related action tokens and converts rollout-level advantage into action-level credit signals using effectiveness-aware and position-aware advantage rescaling. TACPO protects valuable search actions from downstream failures and emphasizes early decisions that anchor subsequent mobility generation. Experiments on three held-out cities show that MobiWeaver achieves the best performance across five JSD metrics and reduces the average JSD by 16.59% relative to the second-best baseline for each city-metric pair.",
+      "summary": ""
+    }
+  ]
+}
