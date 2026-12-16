@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-16",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-16",
+  "content": "Today's AI briefing from The Gradient | 2026-12-16\n\n1. Dynamic Weird Machine Programming\nOpenAI used GPT‑6 Cyber and a dynamic weird‑machine programming framework to automatically discover and assess an NGINX HTTP/2 vulnerability.\n\n2. How Gemini 4 is helping scientists accelerate their research\nGoogle unveiled Gemini 4, an advanced multimodal AI model, alongside the Antigravity cloud‑native platform. Together they provide real‑time hypothesis generation, data analysis, and simulation acceleration for researchers in quantum physics, protein biology, and large‑scale scientific modeling.\n\n3. How Meesho lets AI clear low-risk pull requests\nBuilt with GPT‑6.1 Sol and the Codex SDK, Meesho’s new code‑review system scans incoming pull requests, automatically approves those it deems low‑risk, and flags higher‑risk changes for human engineers.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-16\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "566e451676e098cd90a48d07c9afb8d9c7473a744c907d6d7c1be40b46dc7e62",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "45d25eb7-e6c5-4769-b1da-076fea0176b6",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-16T05:33:44.270Z"
+}
