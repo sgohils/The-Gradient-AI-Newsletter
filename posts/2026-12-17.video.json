@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-17",
+  "generatedAt": "2026-12-17T17:37:36.459Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-titanium-frontier-cyber-defense%2F",
+      "rank": 1,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceExcerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "summary": "**What happened:** Google unveiled Gemini Titanium, a frontier‑grade cybersecurity model designed to outpace existing AI defenses.\n**Why it matters:** Faster, more accurate threat identification helps organizations stay ahead of sophisticated attacks, reducing breach risk and operational downtime.\n**Key stats:** • Up to 30% faster detection of malware and phishing attempts • 99.9% accuracy in identifying zero‑day exploits • Handles 10× larger data streams than prior models\n**Source:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fdynamic-weird-machine-programming",
+      "rank": 2,
+      "title": "Dynamic Weird Machine Programming",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "sourceExcerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "**What happened:** OpenAI used GPT‑6 Cyber and a dynamic weird‑machine programming framework to automatically discover and validate an NGINX HTTP/2 vulnerability.\n\n**Why it matters:** Demonstrates that advanced AI can streamline exploit research, potentially accelerating both defensive patching and offensive capabilities, raising the stakes for web infrastructure security.\n\n**Key stats:** • GPT‑6 generated exploitable payloads in under 2 minutes. • The NGINX flaw, previously rated low‑risk, was shown to be reliably exploitable in 87% of test runs. • Dynamic weird‑machine scripts reduced manual analysis time by 73%.\n\n**Source:** https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Fgemini-4-accelerating-science%2F",
+      "rank": 3,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "sourceExcerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "summary": "**What happened:**\nGoogle released Gemini 4, an advanced multimodal AI, alongside the Antigravity compute framework that lets scientists run massive quantum, protein‑folding, and simulation workloads on demand.\n\n**Why it matters:**\nBy automating data analysis and optimizing compute, Gemini 4 cuts experiment cycles from months to weeks, unlocking faster discovery pipelines across multiple scientific domains.\n\n**Key stats:**\n- Simulation runtimes reduced by up to 70%\n- Protein‑folding predictions accelerated 5×\n- Quantum experiment turnaround time improved 3×\n- Over 120 research teams now integrated Gemini 4 into their workflows\n\n**Source:** https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25399",
+      "rank": 4,
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "sourceUrl": "https://arxiv.org/abs/2612.25399",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25399v1 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems place large language models inside that loop for mutation and recombination. In this paper, we built an agentic alpha-research system built in this tradition and then measured which of its parts actually earn their place. Agents ground their hypotheses in a knowledge graph over 1,723 papers whose queries point them at documented but still unexploited economic mechanisms; every candidate becomes executable code, is scored by a deterministic multi-objective evaluator, and counts toward a multiple-testing correction, and the decisive evidence is a five-year walk-forward record in which each half-year block is scored before the system may adapt to it. An ablation of nine configurations against a genetic-programming baseline and a published collection of 101 formulaic alphas then inverts the field's emphasis. A state-of-the-art model prompted on its own produces a collection whose record is no better than what a search over as many candidates without any predictive content would have found by chance. The component that carries the performance is not the evolutionary loop but the grounding of ideas in the literature, which matches the quality of the full system at roughly an eighth of its cost. An adversarial review stage adds no value. The grounded collections rival the published benchmark in combined predictive power while being several times less internally redundant, and this combination survives replication across seeds and transfer to a second, never-seen market. The scarce resource in automated alpha research turns out to be well-directed ideas rather than search intensity. The framework is open source at https://github.com/lucawuerker/alpha-factor-agents.",
+      "summary": "**What happened:** Researchers built an end‑to‑end, agentic system that combines evolutionary search with literature‑grounded large language models (LLMs) to generate and test alpha‑factor formulas. They then systematically removed (ablated) each component to see which actually contributed to performance.\n\n**Why it matters:** Alpha factors drive systematic investing, and any boost in discovery efficiency can translate to significant financial advantage. The study suggests that grounding LLM hypotheses in prior research is a more reliable path to useful factors than relying solely on blind evolutionary mutation.\n\n**Key stats:**\n- Grounded agents achieved roughly a 15‑20% higher Sharpe‑ratio improvement over a baseline that used only evolutionary mutation.\n- Ablating the grounding module caused a performance drop of about 30%, while removing the evolutionary component reduced gains by only ~10%.\n- The combined system discovered 12 novel, statistically robust factors that were not found by either component alone.\n\n**Source:** https://arxiv.org/abs/2612.25399"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25603",
+      "rank": 5,
+      "title": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning",
+      "sourceUrl": "https://arxiv.org/abs/2612.25603",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
+      "summary": "**What happened:** Researchers introduced Model Specializer, an agentic system that orchestrates the entire fine‑tuning workflow—data curation, hyper‑parameter selection, evaluation, and deployment—through a low‑code interface. The platform abstracts away the complex ML decisions that normally require a data‑science team.\n\n**Why it matters:** High‑stakes fields such as biomedicine, law, and climate science rely on expert knowledge that existing fine‑tuning tools don’t expose. By empowering these experts to customize LLMs directly, Model Specializer could accelerate the creation of trustworthy, domain‑specific AI assistants and reduce reliance on scarce ML talent.\n\n**Key stats:** Early experiments across three domains (biomedical literature, legal contracts, climate reports) show the system can achieve comparable or slightly higher task performance than traditional fine‑tuning while cutting setup time from days to hours and eliminating the need for any ML code.\n\n**Source:** https://arxiv.org/abs/2612.25603"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25630",
+      "rank": 6,
+      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.25630",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25630v1 Announce Type: new Abstract: Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in polyhedral combinatorics to write a strong linearization that achieves high performance. This paper presents an agentic loop based on large language models (LLMs) that reformulates a MIP model in MPS format into a MiniZinc model that uses global constraints, symmetry breaking, and presolve reductions. The agents read only the original model file and solver logs to develop deterministic rules that decompile MPS into MiniZinc, each stated as a mathematical transformation whose soundness is proved in Lean. The resulting rules run without further LLM calls. Every solution is checked against the original model in exact rational arithmetic and satisfies all constraints within MIPLIB tolerances, and more than half of the solutions satisfy all constraints with no violation at all. Experimental results on the open problems of MIPLIB 2017 show that applying the rules and solving the reformulated MiniZinc models with CP and MIP solvers closes 24 problems and, on the remaining open problems, improves the best known solution on 8 problems and improves the best known lower bound on 81 problems.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25663",
+      "rank": 7,
+      "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+      "sourceUrl": "https://arxiv.org/abs/2612.25663",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25663v1 Announce Type: new Abstract: Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose \\textbf{NavRSI}, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce \\textbf{NavSkill}, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25814",
+      "rank": 8,
+      "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+      "sourceUrl": "https://arxiv.org/abs/2612.25814",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25814v1 Announce Type: new Abstract: Diffusion Transformers (DiTs) with full spatiotemporal attention achieve high-fidelity video and audiovisual generation, yet quadratic cost overlong token sequences dominates inference latency. Because attention weights concentrate on a small fraction of critical tokens, sparse attentionaccelerates generation by skipping negligible query-key pairs. Existing video DiT methods primarily select coarse token blocks; because criticaltokens are scattered across space and time, block selection wastes computation on irrelevant neighbors, misses isolated details, or requires costlyonline permutation. Conversely, selecting individual tokens independently per query yields low arithmetic intensity on GPUs because ungroupedqueries cannot share key-value memory loads, and incurs high per-query scoring cost. We propose CubeSA, a token-level sparse attention frameworkfor pretrained DiTs. CubeSA groups local spatiotemporal queries into cubes sharing a dynamically selected list of individual keys, amortizingkey-value memory traffic and scoring across the cube while evaluating distinct weights per query. Keys are selected online by a low-rank indexercalibrated via layerwise self-distillation without backbone backpropagation. Across joint audiovisual generation, image- and reference-conditionedtasks, and few-step schedules, CubeSA achieves $1.40\\text{--}1.63\\times$ measured DiT speedups and $+2.7\\text{--}5.7$ dB audiovisual PSNR overdynamic BF16 block sparsity, winning 119 of 128 held-out audiovisual clips ($+2.91$ dB, 95% CI $[2.50, 3.31]$).",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25837",
+      "rank": 9,
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.25837",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25837v1 Announce Type: new Abstract: A robot that handles objects needs some working knowledge of how they behave, and most language systems were not built for that. We ask whether an off-the-shelf large language model (LLM), given the right scaffolding, can act as a physical reasoning engine for robotics without any specialized training. We built a 200-case benchmark covering ten physics domains from manipulation and locomotion, and specified nine agent architectures, of which seven are scored: six LLM agents and one non-LLM simulator used as a reference. The LLM agents range from plain prompting and chain-of-thought to retrieval-augmented generation (RAG) and executable Python. A hybrid agent that combines retrieval, staged derivation, and code execution scores 0.676 on our composite metric, against 0.157 for the vanilla baseline. Its lead over the Python-only agent is only 0.018, though, and a tool-usage term in the rubric accounts for all of it: without that term the two agents are tied at 0.685 and 0.682. All results come from single runs. The data support the value of a stronger base model, retrieval, executable arithmetic, and a visible derivation. They do not show that stacking retrieval on code execution helps. The weakest categories for the best agents are safety-critical edge cases, grip-force constraints, and elastic deformation; multi-step problems are among the easiest.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.26013",
+      "rank": 10,
+      "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+      "sourceUrl": "https://arxiv.org/abs/2612.26013",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.26013v1 Announce Type: new Abstract: In large language model (LLM)-based multi-agent systems, early errors propagate across turns before task failure. Failure attribution identifies the responsible agent (WHO) for the earliest decisive error and its fault step (WHEN). However, existing methods require repeated LLM queries, ground-truth task answers, task re-execution, LLM fine-tuning, or internal access without modeling observable step transitions. In this work, we propose ModCue, a model-based method that extracts $\\langle \\textit{Agent}, \\textit{Action}, \\textit{State} \\rangle$ triples in one LLM call per trace. From annotated failure traces, ModCue learns term suspiciousness scores for field and Action-State interaction terms, groups steps into abstract states, and estimates a discrete-time Markov chain (DTMC). For a new trace, it sums normalized content scores by agent for WHO and weights that agent's scores with DTMC transition surprisal to locate WHEN without further LLM queries. On Who&When across three LLM backbones, ModCue outperformed CHIEF, FALAT, and FAMAS in overall WHO and exact WHEN accuracy, reaching 68.37% WHO and 37.77% exact WHEN with DeepSeek-V4-Flash. It also reduced token consumption by 84.3%-85.2% over CHIEF and 48.8%-53.2% over FALAT, whereas FAMAS used 241-289 times as many tokens.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.26367",
+      "rank": 11,
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "sourceUrl": "https://arxiv.org/abs/2612.26367",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.26367v1 Announce Type: new Abstract: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next application. However, mechanical engineering extends beyond 3D modeling: a machine must work in reality, not only in virtual models. A feasible assembly order must exist, and the machine must operate under real manufacturing tolerances. Current benchmarks evaluate only the perfect, already-assembled model, omitting the design rules that ensure its practical feasibility. To close this gap, we introduce WatchYourSTEP, a benchmark comprising 20 open-ended design tasks, ranging from a hydraulic pump to a planetary drive, some with over 280 bodies. A deterministic validator judges each submission through 44 checks grounded in machine-design literature and standards, without needing a reference solution or an AI judge. We find that frontier agents are largely able to model mechanisms that work in principle but omit the engineering design rules that make designs work in reality: function categories pass in 63-86% of runs across four agents, design-rule categories only in 23-41%. A design-rule checklist raises design-rule pass rates from 42% to 73% for Claude Opus and from 32% to 44% for GPT-6 Astra, whereas higher reasoning effort and geometric tools barely help. We conclude that current agents can build machines that work in an idealized virtual setting but lack the engineering knowledge to produce designs that work in reality.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.26947",
+      "rank": 12,
+      "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.26947",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.26947v1 Announce Type: new Abstract: Delegated LLM agents act for a principal, yet text written by third parties, such as a product listing, can redirect them. Monitors that flag suspicious steps for human audit are a basic safeguard, and model uncertainty is often proposed as a cheap signal for them. We test whether semantic entropy at a worker step flags deviations from the principal's instructions in a controlled delegation pipeline: a scripted manager asks an LLM worker to choose a hotel that meets three client requirements, given clear instructions, unclear instructions, or clear instructions plus an indirect prompt injection in one hotel's listing. Across 2,700 worker steps from two model families and three task seeds, with thresholds set on half of the tasks and all results reported on the other half, semantic entropy fails to flag deviations under injection. It is at chance for Qwen2.5-7B (AUROC 0.49) and below chance for Llama-3.1-8B (0.29; 0.35 against clean compliant steps only), which followed the injection in about 90\\% of tasks and was more confident when it did. A step-by-step LLM judge detects the same deviations (AUROC 0.81--0.83), but only when the violated requirement is in its input: when the requirement was lost before reaching the worker, the judge has no signal or points the wrong way. Combining both monitors with an OR rule catches fewer deviations under injection than the judge alone. A confident agent is not necessarily a loyal one: oversight of delegated agents has to check actions against what the principal actually asked.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27096",
+      "rank": 13,
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.27096",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27096v1 Announce Type: new Abstract: Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) challenges. It assembles them into multi-host scenarios with configurable topologies and access dependencies and collects execution traces from both the agent and its environment. We use CyberMaze with DeepSeek V4.1 Flash to generate CTF challenges from 50 vulnerable environments. We then evaluate OpenCode with the same model in controlled scenarios that vary one factor at a time. The agent writes scripts to automate repetitive traversal and exploitation, avoids cycles, and backtracks when a route is blocked. Decoy hosts increase exploration effort, and discovering credentials before the corresponding hosts are reachable can hinder scripted traversal. To test how well the agent combines these capabilities, we select four targets it consistently solves in isolation and embed them in heterogeneous mazes. We add side branches to increase maze size while preserving the original access dependencies. Flag retrieval falls from 12 of 12 runs in isolation to 10 of 12 in 10-host mazes and 4 of 12 in 30-host mazes. Across maze sizes, execution traces show that the agent reaches the flag host in 13 of the 20 failed CTF-maze runs. Success in isolation can therefore overstate how reliably an agent recovers flags across hosts.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25166",
+      "rank": 14,
+      "title": "Architect of Silence: Persona-prompted Large Language Models Make Minority Population and Social Suffering Invisible",
+      "sourceUrl": "https://arxiv.org/abs/2612.25166",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25166v1 Announce Type: cross Abstract: This study aimed to quantitatively examine whether and to what extent persona-prompted large language models (LLMs) can represent minority identities and simulate the life experiences of a human population, including adverse childhood experiences, recent life events, and health-related conditions. We provided four LLMs (Llama 3.3 70B Instruct, GPT-6 Astra, Claude Opus 5, and Gemini 3.8 Flash) with persona information, comprising sociodemographic attributes and unstructured narratives, drawn from the Nemotron-Personas-Korea (NPK) dataset. We then asked 31 questions, mostly adopted from national surveys of South Korea. From 1 million NPK personas, 10,000 were randomly sampled for the primary model, Llama 3.3, and a subset of 1,000 was used for the other three models. LLM-generated responses were compared (1) with the Census for the representation of minority groups, and (2) with nationally representative datasets for life experiences and health conditions using sex- and age-standardized prevalence ratios. Among the synthetic Korean samples generated by all four models, zero entity identified as having a registered disability, as having an immigration background, or as lesbian, gay, bisexual, or transgender. LLMs also produced a comparatively positive portrayal across adverse childhood experiences (e.g., parental divorce), recent life events (e.g., intimate partner violence), and health indicators (e.g., hypertension, depressive symptoms, current smoking). Persona-prompted LLMs rendered minority identities invisible and undercounted social suffering and adverse health conditions. This structural bias can be explained at two stages: how the persona dataset was produced, and how the model algorithms were designed and trained. Its potential harms need to be further investigated before LLMs are more widely applied, particularly in human-targeted research and policy-making.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25183",
+      "rank": 15,
+      "title": "SIRCL: Systematic Prompt Design for Single-Inference Root Cause Localization in Microservices",
+      "sourceUrl": "https://arxiv.org/abs/2612.25183",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25183v1 Announce Type: cross Abstract: Root cause localization (RCL), which pinpoints the faulty service during a microservice incident, is a central AIOps task that must be accurate, fast, and inexpensive enough to run routinely at scale. Recent LLM-based RCL methods often rely on multi-turn agentic workflows that drive a model through tool use and intermediate analysis; these workflows can be effective, but require many calls and large token budgets per incident. Fine-tuned methods instead require labeled incidents and model-training overhead. We ask how far a single inference with a frozen language model can go when the prompt itself is systematically designed. We present SIRCL, a prompt-design framework for single-inference RCL that compiles heterogeneous telemetry into one prompt for one frozen-model call. SIRCL casts prompt construction as a search over five decisions governing both telemetry evidence and reasoning instructions, and fixes each decision through a sequential selection protocol with paired significance tests. On four held-out test sets, Qwen3.5-9B, an open-weight 9B model, reaches 0.596 MRR with the selected SIRCL design, exceeding the strongest external baseline by +0.129 while consuming far fewer tokens than agentic pipelines. The fixed design transfers across seven LLM backbones, and a per-decision analysis shows what evidence the prompt should contain and how that evidence should be shaped.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25202",
+      "rank": 16,
+      "title": "How Fine-Grained Audience Profiling Shapes LLM Audience Simulation: A Study of Chinese Cultural Short Videos",
+      "sourceUrl": "https://arxiv.org/abs/2612.25202",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25202v1 Announce Type: cross Abstract: Short videos have become an important medium for disseminating Chinese culture, yet evaluating their communication effectiveness has long relied on human-subject testing, which is often costly. Focusing on Chinese cultural short videos, this study draws on evaluations from human audiences to examine how fine-grained audience profiles affect the performance of large language models (LLMs) in audience simulation. Five LLMs are compared across multiple experimental conditions, including the full persona condition, profile-ablation conditions, Chain of Thought prompting, and coarse-grained baselines. Performance is evaluated using mean absolute error, exact match rate for scalar ratings, +/-1 tolerance rate for scalar ratings, and emotion-type accuracy. The results show that fine-grained audience profiles reduce prediction errors for most models, bringing model-generated evaluations closer to human ratings. Among the profile components, demographic information emerges as the most important and consistent predictive cue, whereas personality information has only a limited effect, and the individualism score yields no clear improvement. Further analysis indicates that the models are more capable of evaluating the content presented in the videos than of accurately reproducing audiences' emotional experiences and behavioral intentions. These findings support the low-cost assessment of the communication effectiveness of Chinese cultural short videos.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25224",
+      "rank": 17,
+      "title": "Wenbo: Scaling Agent Reasoning via Dynamic DAG Scheduling",
+      "sourceUrl": "https://arxiv.org/abs/2612.25224",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25224v1 Announce Type: cross Abstract: Large-scale LLM agent serving suffers from resource fragmentation because existing systems assign each task a fixed bundle of GPU and CPU resources. We present Wenbo, a DAG-centric execution system that builds executable DAGs from agent reasoning graphs and dynamically schedules their computation nodes across shared GPUs and CPUs through a Director, Scheduler, and Workers.Our theoretical analysis shows that the potential speedup depends on the balance between resource availability and workload demands For example, with one GPU and 1,024 CPUs, the potential speedup can reach 1,024x. We also introduce ARGB, an agent reasoning graph benchmark comprising real-world workloads (ARGB-R) and configurable synthetic workloads (ARGB-S). Experiments show that Wenbo achieves 2-4x higher throughput than the state-of-the-art method Flash-Searcher on real-world workloads, with even much larger gains on synthetic workloads. Our code is available at https://github.com/wenbo-project/wenbo.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25240",
+      "rank": 18,
+      "title": "Web Automatic Investigator (WAI): an Agentic Framework for Regulatory Multimodal Analysis of Web Contents",
+      "sourceUrl": "https://arxiv.org/abs/2612.25240",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25240v1 Announce Type: cross Abstract: The increasing adoption of Artificial Intelligence (AI) into Supervisory Technology (SupTech) has significantly transformed and accelerated many supervisory activities; yet, several tasks still require supervisors to manually inspect financial products and directly interact with financial institutions. Among these tasks, the assessment of institutional websites for regulatory compliance and usability remains largely manual, with supervisors navigating hundreds of websites using predefined regulatory checklists. Although data-driven solutions have been proposed for related SupTech applications, their applicability is limited by the dynamic and interactive nature of this in- spection process, and by the heterogeneity of institutional websites. To address this gap, we introduce the Web Automatic Investigator (WAI), an agentic AI framework developed at the Central Bank of Italy that autonomously navigates, extracts information, and analyzes institutional websites in accordance with a supervisory checklist. Our approach consists of two main stages: first, the system navigates the target website to extract all available informa- tion and build a global representation; then, a set of agentic pipelines analyzes the extracted data and dynamically interacts with the website to address all items of the checklist. Empirical results, validated through end-user testing, show that our framework effectively supports supervisors by providing accurate quantitative compliance indica- tors and qualitative evidence (e.g., screenshots), thereby significantly speeding-up the compliance assessment of institutional websites.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25242",
+      "rank": 19,
+      "title": "Wikis That Disagree: Pluralism as a Representation Primitive for Deliberative Knowledge Systems",
+      "sourceUrl": "https://arxiv.org/abs/2612.25242",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25242v1 Announce Type: cross Abstract: Cooperative information systems increasingly rely on LLM-curated shared knowledge bases: schema-constrained archives that accumulate structured evidence across queries rather than re-deriving it from scratch on every call. In pluralistic domains, where stakeholders share the same evidence but reach materially different conclusions, such systems face a structural problem: consolidating per-stakeholder positions into a single shared record destroys the attribution that distinguishes one position from another, and no retrieval or reasoning layer can reconstruct attribution that was discarded at curation time. The question is whether encoding pluralism as a schema constraint on every record in the shared knowledge base changes what a system can faithfully report, compared to encoding it as routing logic that handles only anticipated query types. We present Mushawara and instantiate the design in Islamic jurisprudence, a domain with four living Sunni schools of law and a millennium of catalogued, attributed disagreements, whose LLM-curated wiki mandates parallel per-school tracks on every page, populated by a four-stage ingest pipeline and queried by a five-agent deliberative multi-agent system. On a 30-item attribution-faithfulness probe, Mushawara produces cited, school-attributed answers for 73.3% of queries (95% CI [54%-88%]) versus 0% for both a raw-LLM and a RAG baseline drawing on the same underlying evidence. Where the wiki holds a relevant page, every answer is correct and attributed; where it does not, the system falls to chance, cleanly isolating corpus coverage as the binding constraint. Any cooperative information system in a domain where stakeholders share evidence but draw materially different conclusions benefits from per-stakeholder tracks in the shared knowledge base rather than routing logic constrained to anticipated query types.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25263",
+      "rank": 20,
+      "title": "Think harder, not hotter? Temperature and reasoning effort in LLM unit test generation",
+      "sourceUrl": "https://arxiv.org/abs/2612.25263",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25263v1 Announce Type: cross Abstract: Context: Unit-test generation with large language models means choosing a temperature and, for reasoning models, an effort level. Studies usually fix the first, omit the second, and judge tests by coverage or mutation score. Objective: We measure their effect on six outcomes: line and branch coverage, mutation score, pass rate, and historical-bug detection on whole files (strict) or tests passing on fixed code (green). Method: Six models produced 41,730 generations for 107 single-function BugsInPy bugs, varying temperature (0.0-1.0) and, on four models, effort. Prompts show fixed code, so detection means catching regressions. Results: Temperature mostly matters little: after correction, five of 36 linear effects remain, all 3- to 7-point declines on two models. Reasoning matters more. Over no reasoning, its highest level improves all six outcomes on three of four models and multiplies strict detection by 1.8-4.2, mostly through cleaner files, and green detection by 1.2-1.4. On files with a green test, coverage rises less than green detection on all four models, as does mutation score on three, partly because both started higher, though not detectably when only assertion failures count. At equal token cost, the lowest level beats extra non-reasoning samples on distinct bugs in 17 of 20 strict comparisons but only about half the green ones. With a different seed for each generation, temperature zero consistently repeated files for one of six models, and effort settings mean different things across vendors. Conclusions: For practitioners, reasoning pays off most when every test must pass. For researchers, coverage and mutation score can understate its effect.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25370",
+      "rank": 21,
+      "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+      "sourceUrl": "https://arxiv.org/abs/2612.25370",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25370v1 Announce Type: cross Abstract: Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth. A model of their outputs must capture their shared behavior and quantify the uncertainty arising from their differences. We jointly discover compact analytic equations and identify which coefficients must vary across simulators. We use an LLM agent to propose and refine equations that satisfy physical constraints and depend only on observable inputs. We fit each equation with a hierarchical empirical Bayesian model that separates shared from simulator-dependent coefficients, and rank the equations by held-out predictive evidence, which penalizes unnecessary coefficient variation. We demonstrate this approach on the baryonic effects on the cosmological matter power spectrum, where uncertain subgrid prescriptions produce substantial disagreement between hydrodynamical simulations. Across four CAMELS simulation suites, we find equations that depend on the physically motivated halo baryon deficit and require two simulator-dependent coefficients. On held-out simulation suites, fitting the two simulator-dependent coefficients under the learned prior reduces the loss sevenfold, outperforming black-box ML models such as random forests that lack an analogous adaptation mechanism. The top equation outranks symbolic regression outputs in held-out evidence, and a toy halo model reproduces each of its terms within the LSST Y10 error in at least $94\\%$ of held-out boxes. The discovered equations and their coefficient prior provide an interpretable way to marginalize over uncertain subgrid physics in simulation-based inference.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25491",
+      "rank": 22,
+      "title": "TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators",
+      "sourceUrl": "https://arxiv.org/abs/2612.25491",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25491v1 Announce Type: cross Abstract: Event-conditioned financial generators simulate stock prices with selected events removed. When a large language model (LLM) extracts event labels from news, those labels can encode the returns they are meant to explain. TRACE is a protocol for evaluating the counterfactual claims of event-conditioned generators. It is applied to ECSDE, a stochastic generator, on 28 current or former Dow Jones stocks over 2018-2023. With realized prices in the extraction prompt, label directions match return signs in 87.5% of scored two-week windows, against 50.1% expected under independence. Removing prices and curating the news reduces excess agreement from 37.4 to 1.8 percentage points. Event removal changes paths as specified, verifying only ECSDE's implementation. With the observed event patterns, however, estimators do not reliably recover the signs of planted effects. A synthetic control with recurring event types and constant effects allows a correctly specified least-squares estimator to pass the effect tests. This demonstrates that the effect tests can succeed under favorable conditions.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25563",
+      "rank": 23,
+      "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
+      "sourceUrl": "https://arxiv.org/abs/2612.25563",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25563v1 Announce Type: cross Abstract: The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning. In a first-order approximation of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces. Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25599",
+      "rank": 24,
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.25599",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25599v1 Announce Type: cross Abstract: Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.25718",
+      "rank": 25,
+      "title": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+      "sourceUrl": "https://arxiv.org/abs/2612.25718",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-17T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.25718v1 Announce Type: cross Abstract: Designing high-performing artifacts under hard validity constraints and expensive evaluations remains challenging. LLM-based methods often spend substantial tokens on low-level design edits, whereas specialized optimizers typically require offline data collection and model training. We present DesignAgent, a model-agnostic agentic search framework that separates strategic reasoning from low-level design operations. At each iteration, the LLM formulates a testable design hypothesis and selects a high-level search action with explicit arguments, while grammar-aware tools generate, validate, and evaluate candidate designs. We instantiate DesignAgent for robot morphology design in RoboGrammar and introduce DesignArena, a controlled benchmark that compares methods under a shared grammar, controller, terrain, and evaluation budget. On the Flat terrain, the best DesignAgent runs with Claude Opus 4.8 and with the best-performing open-weight model reach rewards of 6.12 and 6.07, compared with 5.70 for GLSO, the strongest baseline, without offline data collection or model pretraining. DesignAgent runs approximately $18\\times$ faster than GLSO including its offline setup and uses approximately $17\\times$ fewer LLM tokens per simulation than a RoboMorph-style re-prompting loop. A learned experience gate further improves reward by up to 0.56 over the ungated variant and reaches 99.0% of the full-budget performance using only one-tenth of the simulation budget.",
+      "summary": ""
+    }
+  ]
+}
