@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-17",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-17",
+  "content": "Today's AI briefing from The Gradient | 2026-12-17\n\n1. Advancing frontier cyber defense with Gemini Titanium\nGoogle unveiled Gemini Titanium, a frontier‑grade cybersecurity model designed to outpace existing AI defenses.\n\n2. Dynamic Weird Machine Programming\nOpenAI used GPT‑6 Cyber and a dynamic weird‑machine programming framework to automatically discover and validate an NGINX HTTP/2 vulnerability.\n\n3. How Gemini 4 is helping scientists accelerate their research\nGoogle released Gemini 4, an advanced multimodal AI, alongside the Antigravity compute framework that lets scientists run massive quantum, protein‑folding, and simulation workloads on demand.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-17\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "11284a32c415f575ac7755956ac229a1d231ed06a560715b5bdd0e8cd19a9e06",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "448b1d6e-bcb2-4ae4-85ac-9e9be1171a78",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-17T17:38:41.828Z"
+}
