@@ -3010,8 +3010,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "33115616-2edb-471c-a34b-4d87cb159321"
+          "status": "submitting",
+          "idempotencyKey": "33115616-2edb-471c-a34b-4d87cb159321",
+          "request": {
+            "content": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.25603\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-17\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1797529373509_46fc243d38b4a212_2026-12-17.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Model Specializer: An Agentic System to",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-17T17:42:55.589Z"
         }
       },
       "script": {
