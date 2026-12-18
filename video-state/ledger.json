@@ -3057,8 +3057,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "f8202bc2-0c08-478b-b4f6-43ac82701379"
+          "status": "submitting",
+          "idempotencyKey": "f8202bc2-0c08-478b-b4f6-43ac82701379",
+          "request": {
+            "content": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.27408\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-18\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1797614771776_af2a78a350b82868_2026-12-18.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Experience Is Not Evidence: Toward",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-18T17:26:14.367Z"
         }
       },
       "script": {
