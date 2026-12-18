@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-18",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-18",
+  "content": "Today's AI briefing from The Gradient | 2026-12-18\n\n1. Introducing GPT-Live-1.2 with full-duplex video\nOpenAI launched GPT‑Live‑1.2, a new model that supports full‑duplex video interaction. Users can stream video to the model while it processes audio and visual input in real time, responding instantly.\n\n2. Advancing frontier cyber defense with Gemini Titanium\nGoogle unveiled Gemini Titanium, a frontier‑level cybersecurity model designed to detect and mitigate threats faster than previous AI defenses.\n\n3. Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents\nA team introduced EviMem (Empirically Informed Experience Memory), a design that separates raw encounter data from validated clinical evidence for self‑evolving LLM medical agents.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-18\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "47d99423fb7da607ae9050ae104fd048edb4e282482a24dc520fdeb95e3ffabb",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "921f74fd-5eac-499d-8488-48eeb4e2d972",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-18T17:22:44.910Z"
+}
