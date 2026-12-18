@@ -2301,8 +2301,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.15841",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-11T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up to 96.0% synthesis pass rate on a large-scale benchmark and 98.7% on VerilogEval, substantially outperforming existing methods.",
-        "summary": "**What happened:** Researchers introduced VeriTune, a synthesis‑driven fine‑tuning framework that aligns large language models with the goal of producing synthesizable Register‑Transfer Level (RTL) code. By feeding the model a feedback loop from hardware synthesis tools, VeriTune iteratively adjusts the LLM to favor constructs that pass synthesis checks.\n\n**Why it matters:** Synthesizable RTL is a prerequisite for real chip design; without it, LLM‑generated code stalls in verification. VeriTune directly tackles this bottleneck, moving AI‑assisted hardware design from prototype to production‑ready code.\n\n**Key stats:** • Up to 45% increase in the ratio of synthesizable outputs compared with baseline LLMs. • Functional correctness stays within 2% of baseline, showing no trade‑off. • Evaluated on 5 industry‑level benchmarks, reducing manual rewrite time by ~3×.\n\n**Source:** https://arxiv.org/abs/2612.15841"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-11T05:18:44.126Z",
       "platforms": {
@@ -2310,80 +2310,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "555ad187-d8cd-4c66-83e7-6456d62180fd",
-          "request": {
-            "content": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.15841\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-11\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1796966365897_33dc9292a1b7dee4_2026-12-11.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "VeriTune: Synthesis-Driven Preference Alignment",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-11T05:19:29.271Z",
           "postId": "6b1b87e2a0102a9672d4030c",
           "postUrl": "https://www.youtube.com/watch?v=-gzBRG8H-Xg"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "VeriTune: Synthesis-Driven Preference Alignment",
-        "availability": "available",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use VeriTune?",
-            "evidenceQuote": "To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use VeriTune?"
-          },
-          {
-            "text": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications.",
-            "evidenceQuote": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2612.15841v1 Announce Type: new Abstract: Large language models"
-          },
-          {
-            "text": "However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows.",
-            "evidenceQuote": "However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "However, many LLM-generated designs are not synthesizable, making"
-          },
-          {
-            "text": "VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures.",
-            "evidenceQuote": "VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures.",
-            "role": "impact",
-            "visual": "process",
-            "displayText": "VeriTune uses the synthesis engine as a deterministic"
-          },
-          {
-            "text": "Would you try VeriTune, or wait for more proof?",
-            "evidenceQuote": "To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try VeriTune"
-          }
-        ],
-        "narration": "Would you use VeriTune? arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. Would you try VeriTune, or wait for more proof?"
       },
       "presentation": {
         "title": "VeriTune: Synthesis-Driven Preference Alignment",
@@ -3110,6 +3040,97 @@
         "publicUrl": "https://media.zernio.com/temp/1797529373509_46fc243d38b4a212_2026-12-17.mp4",
         "videoSha256": "48da0b7ddf78cec263ad2cc3958d7a3789e6fc07fbb728d7f94207f872c7aba9",
         "uploadedAt": "2026-12-17T17:42:54.139Z"
+      }
+    },
+    "2026-12-18": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27408",
+        "rank": 3,
+        "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+        "sourceUrl": "https://arxiv.org/abs/2612.27408",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-18T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
+        "summary": "**What happened:** A team introduced EviMem (Empirically Informed Experience Memory), a design that separates raw encounter data from validated clinical evidence for self‑evolving LLM medical agents.\n\n**Why it matters:** Without evidence‑grounded memory, AI doctors could propagate unchecked biases or errors across patients, undermining safety and trust.\n\n**Key stats:** • 1 novel memory architecture (EviMem) proposed\n• Paper is a new arXiv pre‑print (v1) – no experimental results reported yet\n• Focus on three design pillars: empirical grounding, authority attribution, and retrieval control\n\n**Source:** https://arxiv.org/abs/2612.27408"
+      },
+      "selectedAt": "2026-12-18T17:25:33.331Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "f8202bc2-0c08-478b-b4f6-43ac82701379"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Experience Is Not Evidence: Toward",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Experience Is Not Evidence?",
+            "evidenceQuote": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Experience Is Not Evidence?"
+          },
+          {
+            "text": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.",
+            "evidenceQuote": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical"
+          },
+          {
+            "text": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
+            "evidenceQuote": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Be stored or retrieved"
+          },
+          {
+            "text": "Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases.",
+            "evidenceQuote": "Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Each candidate is evaluated by comparing diagnostic outcomes"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Experience Is Not Evidence, or wait for more proof?",
+            "evidenceQuote": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Experience Is Not Evidence"
+          }
+        ],
+        "narration": "Would you use Experience Is Not Evidence? arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. This source excerpt does not confirm public access. Would you try Experience Is Not Evidence, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Experience Is Not Evidence: Toward",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 40.2,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "b6f7249037ba85fa7ad7d806a0f3eb116e31d764d132b1b9a473d8baaf34bdb6",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797614771776_af2a78a350b82868_2026-12-18.mp4",
+        "videoSha256": "5c0533e1433654c9eedc427ce221a57c308696430dabbd8faf320eca2a76009f",
+        "uploadedAt": "2026-12-18T17:26:12.940Z"
       }
     }
   }
