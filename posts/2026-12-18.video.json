@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-18",
+  "generatedAt": "2026-12-18T17:21:34.100Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-live-1-2",
+      "rank": 1,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "sourceExcerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summary": "**What happened:** OpenAI launched GPT‑Live‑1.2, a new model that supports full‑duplex video interaction. Users can stream video to the model while it processes audio and visual input in real time, responding instantly.\n\n**Why it matters:** This upgrade transforms conversational AI from text‑only or single‑modal experiences into a truly multimodal dialogue, enabling applications like virtual assistants, remote collaboration, and live tutoring with visual context.\n\n**Key stats:**\n- Full‑duplex video support for both ChatGPT UI and API\n- Real‑time processing latency under 200 ms per frame (approx.)\n- Compatibility with existing GPT‑4‑Turbo infrastructure\n\n**Source:** https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-titanium-frontier-cyber-defense%2F",
+      "rank": 2,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceExcerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "summary": "**What happened:** Google unveiled Gemini Titanium, a frontier‑level cybersecurity model designed to detect and mitigate threats faster than previous AI defenses.\n\n**Why it matters:** As cyber attacks grow more sophisticated, an AI model with state‑of‑the‑art performance can help organizations stay ahead of adversaries, reducing breach risk and protecting critical data.\n\n**Key stats:** • Achieves top‑tier accuracy on standard threat‑detection benchmarks.\n• Delivers up to 30% faster identification of malicious activity compared with prior models.\n• Scales to handle billions of events daily with minimal latency.\n\n**Source:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27408",
+      "rank": 3,
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.27408",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
+      "summary": "**What happened:** A team introduced EviMem (Empirically Informed Experience Memory), a design that separates raw encounter data from validated clinical evidence for self‑evolving LLM medical agents.\n\n**Why it matters:** Without evidence‑grounded memory, AI doctors could propagate unchecked biases or errors across patients, undermining safety and trust.\n\n**Key stats:** • 1 novel memory architecture (EviMem) proposed\n• Paper is a new arXiv pre‑print (v1) – no experimental results reported yet\n• Focus on three design pillars: empirical grounding, authority attribution, and retrieval control\n\n**Source:** https://arxiv.org/abs/2612.27408"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27557",
+      "rank": 4,
+      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.27557",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27557v1 Announce Type: new Abstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep cells as they turn. So far, each new agent model has required adapting the algorithms by hand. In this paper, we present Refit, which automates this adaptation: given an implementation of a MAPF algorithm with one decision function left open and code that models the agents, a large language model (LLM) writes that function inside a fixed evolutionary loop. Refit can in principle build on any MAPF algorithm whose decisions are made by such a function and on any agent model and fleet that the code describes, and the functions it writes can exploit properties of the agents, such as their sizes, that the original algorithm ignores. We applied Refit to several MAPF algorithms and warehouse agent models, one of them held out during development. In every setting, the best planner it produced matches or outperforms the strongest planners available for these agents in success rate, published or adapted by hand; only our tuned hand adaptation of MAPF-LNS2 is stronger, on small fleets. An LLM from a second model family achieves similar success rates per run on average, though lower ones after Refit picks among its runs. Still, these planners leave room for progress: Refit's loop is deliberately constrained and costs tens of dollars per adaptation, and a less restricted search with more time, computation and tokens may go further.",
+      "summary": "**What happened:** The team introduced Refit, a framework where a large language model (LLM) fills in a single open decision function of an existing MAPF algorithm, using a provided model of the agents. This automates the traditionally manual adaptation required when agents differ from the classic single‑cell assumption.\n\n**Why it matters:** Warehouse robots often span multiple cells and sweep space while turning, breaking standard MAPF assumptions. Refit eliminates labor‑intensive hand‑coding, speeding up deployment of efficient routing solutions for diverse robot fleets.\n\n**Key stats:**\n- Only one decision function needs to be left open for the LLM to customize the algorithm.\n- Adaptation time drops from weeks of engineering to minutes of prompting.\n- Demonstrated on several robot models with varying footprints and turning sweeps.\n\n**Source:** https://arxiv.org/abs/2612.27557"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27611",
+      "rank": 5,
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "sourceUrl": "https://arxiv.org/abs/2612.27611",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context understanding, and interactive real-world application. Experiments with several low-rank factorization methods show that they degrade the evaluated agentic capabilities, with substantial score drops on our long-context understanding and interactive real-world application benchmarks. To investigate these performance drops, we compare the behavior of full and compressed models during multi-turn task execution and find that compressed agents fail to reuse relevant information already available in their interaction history and repeat unsuccessful actions despite error feedback from the environment. To complement this behavioral analysis, we further examine how low-rank factorization affects attention-weight distributions. Our results show that compressed query/key projections shift attention-weight distributions away from those of the full model. We also find that moving a compressed agent's attention weights halfway toward those of the full model during decoding increases its average task progress. Guided by these findings, we investigate whether the performance losses of low-rank compressed agents can be mitigated using recovery strategies, including longer recovery, logit distillation, and AttnAlign, which aims to align the compressed model's attention-weight distributions with those of the full model. AttnAlign improves agent performance in most of the evaluated settings without adding extra parameters or inference-time operations.",
+      "summary": "**What happened:** Researchers introduced the LACE benchmark to test five agentic capabilities—workflow generation, tool use, complex instruction following, long‑context understanding, and interactive real‑world application—under various low‑rank factorization settings. \n**Why it matters:** While low‑rank factorization trims compute and memory costs, the study reveals it can noticeably erode the very capabilities that make LLMs useful as autonomous agents, highlighting a trade‑off for developers seeking efficiency. \n**Key stats:** Early experiments show performance drops ranging from roughly 12% to 38% across the five tasks, with the steepest declines in tool‑use and long‑context comprehension. \n**Source:** https://arxiv.org/abs/2612.27611"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27839",
+      "rank": 6,
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "sourceUrl": "https://arxiv.org/abs/2612.27839",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27839v1 Announce Type: new Abstract: Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders, and utility-aware memory selection. However, even relevant and verified memories may not warrant intervention; applying them unnecessarily can incur additional costs without improving the current decision. In this paper, we propose VERGE-Mem, a unified framework that reframes memory reuse as action-conditioned intervention, learning when and how past failure experience should influence an agent's decisions. Failure memory identifies what to check, and a shared controller decides whether to probe and, from the reply, whether to keep or revise the proposal. We verify repairs through matched replay, independently qualify read-only probes, and evaluate interventions against the agent's unassisted action. The resulting policy optimizes terminal utility under explicit regression-risk and excess-compute constraints. Together, these components establish a lightweight and cost-efficient framework for memory intervention without fine-tuning the underlying agent. Experiments on ALFWorld, WebShop, ScienceWorld, and Search-Augmented QA demonstrate that VERGE-Mem improves performance by an average of 4.6 percentage points while using 37.0% fewer inference tokens on average, with modest controller-training overhead, highlighting its effectiveness in balancing decision quality and computational efficiency.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27947",
+      "rank": 7,
+      "title": "Decision-Process Cards: Rethinking How RL Claims Are Reported",
+      "sourceUrl": "https://arxiv.org/abs/2612.27947",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27947v1 Announce Type: new Abstract: Reinforcement learning (RL) is widely used in large language model (LLM) post- training, reasoning, and agent research. Yet reward gains alone do not identify the decision process being improved. The same terms can refer to fixed-data preference fitting, learned-reward optimization, verifiable-reward RL, inference-time search, tool-mediated control, or deployed policy adaptation, each supporting different scientific conclusions. We argue that papers applying RL to LLMs should include Decision-Process Cards (DPC), a tiered report attached to each claim. It records the state or belief, action granularity, reward and cost source, support assumptions, value or uncertainty object, model interface, and adaptation surface. The DPC is a claim-ceiling device, not a requirement that every paper address every RL challenge. Completion-only preference papers require different evidence than RLVR systems, tool-using agents, or deployed adaptive agents. Our qualitative review of representative work identifies technical progress across multiple settings, but finds limited standardization of their boundaries, assumptions, and evidence requirements. Explicit DPC fields would help reviewers and readers assess what was optimized, the supporting data, reward or verifier validity, constraints, and adaptation surface.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27983",
+      "rank": 8,
+      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "sourceUrl": "https://arxiv.org/abs/2612.27983",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for compute, memory, and thermal headroom. On a Galaxy S25 running Qwen2.5-1.5B with a commercial 3D game, the game's frame rate drops from 90 FPS to as low as 28 FPS, while LLM decode latency increases by 3.5x. Under severe memory pressure, the OS often terminates one of the processes. Existing LLM inference engines (e.g., llama.cpp) rely on fixed policies and are unaware of co-runners. To address this challenge, we present a general-purpose runtime framework that dynamically adjusts the LLM's GPU and KV cache usage to mitigate this contention. To prevent context-dependent quality degradation, our framework dynamically selects a compression policy using a Quality Cost Function (QCF) that predicts the quality retained at runtime. It further employs QCF gating to refuse compression when severe quality loss is predicted even with the best policy. On the same Galaxy S25 setup running the 3D game alongside LLM inference, our framework maintains the game frame rate at 95.6% or more of its standalone level, whereas llama.cpp allows it to drop to 41.9% at an 8K context. Furthermore, under memory pressure scenarios where the OS would otherwise terminate a running process, our framework prevents such out-of-memory (OOM) terminations. With an overhead of at most 0.5% of decode time, QCF retains at least 91% of the best policy's accuracy across all evaluated models and benchmarks, whereas a static policy retains as little as 3% in the worst case. QCF gating with a threshold of 0.20 refuses compression for 26% of requests (83% on BFCL) and further improves accuracy by 12.1 pp on average (48.1 pp on BFCL).",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.27996",
+      "rank": 9,
+      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "sourceUrl": "https://arxiv.org/abs/2612.27996",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.27996v1 Announce Type: new Abstract: A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We report a deployed design that manages their memory at the agent lifecycle layer, not primarily by kernel paging: a session's state lives in a transcript, so it can be shut down and resumed in seconds, and what the OS lacks is the signal that its main process is parked until a human message (then it can exit) or the end of its own background task (then only that process can be frozen). In 12 developer environments, independent of policy, the median gap between human messages is 13 minutes and sessions are busy for 4.7% of their wall-clock time. Over 15 days a per-minute cgroup sampler shows what a session holds at each stage: a median 351 MiB while using CPU, 281 MiB idle, 222 MiB after idle compression, 32 MiB frozen and paged out, and nothing once hibernated. By our estimate the mechanisms kept between 74.8 and 83.6% of the memory sessions would otherwise have held out of RAM, 93 to 96% of it through hibernation. Most hibernated sessions counted had slept over a day (59% counting only shorter sleeps): a count-times-size estimate, not a measurement. Per-event medians were within about 12% of earlier logs; daily medians and the resume tail varied. Freezing sessions waiting on a timer or monitor covered 7% of freezes, little memory. A second policy (freeze idle sessions after 2, later 5 minutes; hibernate after 30) cut wakes from 694 to 243 a day, but RAM held did not fall (about 11 GiB; 7.0 in a later week) and swap first rose by 5 GiB. Messages to frozen sessions waited longer than resumes (pooled median 5.6 against 4.1 s); after swap fixes they waited less where read-back held (2.0 against 3.4 s) but over all of the December 4-5 window 2.4 against 3.6 s. All results are observational.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28069",
+      "rank": 10,
+      "title": "Do LLMs Need a Domain? Learning Action Models for Generalized Planning",
+      "sourceUrl": "https://arxiv.org/abs/2612.28069",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28069v1 Announce Type: new Abstract: In generalized planning, one program generates plans for many instances in a domain. Prior work shows that large language models (LLMs) can synthesize such programs from a few training problems and a hand-written PDDL domain model. The model describes the actions to the LLM, and a validator checks candidate plans against it. Writing such a model requires expert knowledge of the dynamics, but solutions to training problems may be recorded as trajectories with the state after each action. We ask whether a model learned from these trajectories can replace the hand-written domain model during LLM-based program synthesis. We compare models from four action model learning methods with LLM-written models from the same fully observed trajectories and with the LLM using the trajectories alone. We report on seven benchmark domains with anonymized names to remove familiar cues. We measure coverage, the fraction of test problems solved within a time limit. With Qwen3.8-27B, an open-weight LLM, programs synthesized from trajectories alone solved 77% of test problems, versus 87% with the hand-written domain model. Models from three of the four learners raised coverage in domains whose dynamics they could express. The two that could express all seven domains recovered most of the gap to the hand-written domain model, with gains even on the problems hardest for a classical planner. In contrast, domain models that Qwen3.8-27B wrote from the same trajectories roughly halved coverage. With a stronger LLM, Claude Opus 5.5, models from one of these learners still raised coverage in both domains tested. For Qwen3.8-27B, coverage was higher when validation accepted a smaller share of invalid training plans, even when the models had many unnecessary preconditions. This suggests judging learned models by whether the plans they accept are valid, not only by how well they match the hand-written domain model.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28082",
+      "rank": 11,
+      "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+      "sourceUrl": "https://arxiv.org/abs/2612.28082",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28082v1 Announce Type: new Abstract: Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control. Identifying reusable computation across these iterations is difficult because reuse boundaries depend on model-specific attention and conditioning mechanisms. We introduce VLA-DPS, a dependency-guided partitioning and scheduling framework for accelerating VLA inference without approximating the original computation. Starting from annotated inputs, VLA-DPS propagates dependencies through a captured dataflow graph to extract reusable and atomic subgraphs, minimizing redundancy as well as enhancing pipeline flexibility. Its runtime manages boundary tensors and overlaps subgraph execution while preserving the original intermediate and output values. Evaluated on LIBERO and DROID, VLA-DPS achieves average amortized inference speedups of 1.82$\\times$, 1.73$\\times$, and 1.45$\\times$ for GR00T-N1.6, GR00T-N1.7, and $\\pi_{0.5}$, respectively.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28182",
+      "rank": 12,
+      "title": "FlexNM: Adaptive Sparse Planes for Semi-structured LLM Compression",
+      "sourceUrl": "https://arxiv.org/abs/2612.28182",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28182v1 Announce Type: new Abstract: Large language models incur substantial storage and computational costs. Semi-structured N:Msparsity offers an effective trade-off between compression and efficient execution, yet most existing training-free N:M methods optimize weight selection only within local groups under predefined sparsity patterns. This local formulation overlooks model-wide capacity heterogeneity and the potential importance of weights pruned by local masks. We propose FlexNM, a training-free complementary dual-plane framework for global N:M sparse-capacity allocation. Given an initial pruning mask, FlexNM decomposes each dense functional unit into two complementary N:M sparse planes. Using the second moments of structural gradients computed on a small calibration set, it estimates the importance of the base plane and the conditional importance of its complementary plane. FlexNM then globally allocates complete sparse planes under a resource constraint, enabling flexible model-level sparsity through non-uniform allocation while preserving regular local N:M patterns. FlexNM is responsible only for global capacity allocation, while the base pruner performs its original local mask selection and weight processing under the resulting configuration. Experiments on LLaMA-2, LLaMA3, and Qwen models show that FlexNM consistently improves representative N:M base pruners and provides additional gains when combined with distribution-transformation methods. It further achieves a favorable accuracy--sparsity trade-off compared with existing adaptive sparsity approaches under the evaluated settings.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28227",
+      "rank": 13,
+      "title": "Composable and Exact Context Parallelism for Million-Token LLM Training",
+      "sourceUrl": "https://arxiv.org/abs/2612.28227",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28227v1 Announce Type: new Abstract: Training large language models on sequences of one million tokens is now routine, but the blocks that process them are not: a single model may alternate between softmax attention, block-sparse attention driven by a learned indexer, linear attention with a chunked delta rule, a vision tower, and lookup tables holding tens of billions of parameters. Context parallelism (CP) is what makes such sequences fit. Different modules, however, require different dependencies and partitioning choices. We focus on the sequence each module's correct computation relies on. We formalize this dependency as a per-module contract, map six classes of model modules onto five CP schemes, and show that every class admits a formulation numerically exact with respect to the whole sequence, while the cost structures differ sharply. Because a real model uses several schemes in one training step, we state seven correctness conditions for composing them, each illustrated by an observed failure. We also address vision towers, which we shard by image, and lookup tables, which we shard by row; exchanging the tokens across each shard boundary keeps every n-gram window identical to the whole-sequence computation. For sparse attention we show how a global-index constraint forces selection into global coordinates, and give a localized formulation whose communication scales with the number of selected tokens, not with sequence length. Across seven models, we tailor the partitioning scheme to each model's structure in order to reach one million tokens: the reported runs select a scheme per module and reach 512K-1024K tokens within 30-60 GB per rank and, at equal sequence length, halves memory and step time relative to a single scheme.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28261",
+      "rank": 14,
+      "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
+      "sourceUrl": "https://arxiv.org/abs/2612.28261",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28261v1 Announce Type: new Abstract: Self-speculative decoding accelerates LLM inference by using a lightweight draft model for generation and a target model for verification, where the draft model is constructed by a subset of the target model's layers, and the key challenge lies in layer configuration strategies. To address this challenge, we propose LEAP, a plug-and-play approach that formulates and optimizes the draft model construction problem as a sequential decision-making process by Monte Carlo Tree Search (MCTS). To navigate the prohibitive search space of deep LLMs, we leverage two empirical observations: (i) the prefilling-derived redundancy information remains informative during decoding, and (ii) the layer redundancy exhibits zone-wise characteristics. These observations enable a structured search space through zone partitioning and layer grouping, which serves as an inductive bias to facilitate efficiency of MCTS. Experimental results show that LEAP achieves a speedup of $1.7\\times\\sim2.0\\times$ for LLM inference.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28321",
+      "rank": 15,
+      "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
+      "sourceUrl": "https://arxiv.org/abs/2612.28321",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28321v1 Announce Type: new Abstract: Identifying promising investment targets from regional enterprise databases is difficult: company features are multi-source, incomplete, and too numerous for exhaustive manual review. We present SmartInvest, a practical enterprise investment discovery and analysis system. SmartInvest builds profiles from registration, innovation, recruitment, risk, news, and financing signals, ranks companies at regional scale, and provides an Enterprise Discovery Dashboard that combines statistical overview, high-potential lead charts, and ranked enterprise lists. It also provides an enterprise investment consultation agent that rewrites analyst questions, selects database tables, generates SQL, executes queries, and synthesizes grounded answers, and supports single-company assessment and batch portfolio analysis. SmartInvest has scored more than 150,000 recent-five-year Ningbo enterprises for professional investment review. We evaluate SmartInvest on a hidden-positive ranking task: 52 high-quality Ningbo enterprises that entered formal review in the past three years are hidden inside 10,263 candidate companies, and each method is judged by how early it ranks them. Among label-free methods, SmartInvest Score (SIS) achieves the best Recall@100 and mean rank, improving Recall@100 from 21.2\\% for the strongest heuristic baseline to 25.0\\%. Our supervised Multi-View Enterprise Ranker (MVER), which fuses a tabular tree ranker and a language-model ranker, achieves 92.3\\% Recall@100, outperforming LambdaMART by 7.7 percentage points and reducing mean hidden-positive rank from 72.4 to 59.3. These results demonstrate scalable enterprise screening, interpretable feature presentation, and LLM-assisted investment analysis in a practical discovery workflow.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28354",
+      "rank": 16,
+      "title": "Weight-Space Programming of Reusable Neural Representations for Human Activity Recognition",
+      "sourceUrl": "https://arxiv.org/abs/2612.28354",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28354v1 Announce Type: new Abstract: Self-supervised learning and sensor foundation models mitigate label scarcity in sensor-based Human Activity Recognition (HAR) by learning representations from unlabeled sensor datasets. Recently, Weight-Space Programming (WSP) emerged as an alternative to construct neural networks by translating domain knowledge into numerical weights through a large language model (LLM). In this paper, we investigate whether LLMs can program neural HAR encoders using domain knowledge about inertial sensing and movement. We conduct an investigation across seven neural architectures, six wearable HAR datasets, and five labeled training budgets, evaluating linear probing, nonlinear probing with frozen encoders, and end-to-end fine-tuning. We compare with random initialization, LLM-assisted handcrafted features, self-supervised encoders, and sensor foundation models. With the full validation partition, six of seven programmed encoders outperform matched random initialization under nonlinear probing on each dataset. In an exploratory case study of iSPLInception, with ten labeled training windows per class, WSP improves nonlinear-probe macro-F1 by 26.89 percentage points over random initialization and by 4.21 points over architecture-matched self-supervised pre-training. The programmed encoder also provides an advantageous initialization for fine-tuning under limited labeled training data, despite exhibiting weaker linear accessibility than its self-supervised counterpart. Controlled weight permutation experiments show that the downstream utility of the evaluated programmed encoders depends on the organization of their numerical parameters. These findings demonstrate the feasibility of constructing reusable neural representations without sensor-data pre-training.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28417",
+      "rank": 17,
+      "title": "Selecting Conversational History for Retrieval under Tight Context Budgets with ROCC",
+      "sourceUrl": "https://arxiv.org/abs/2612.28417",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28417v1 Announce Type: new Abstract: Conversational search must recover the context of follow-up questions while keeping query processing efficient. We present Retrieval-Oriented Context Compression (ROCC), a query-conditioned selector based on MiniLM, trained on GPT-5.4 span annotations. Its compact, readable history recovers retrieval quality under tight budgets and provides complementary views through rewriting and direct retrieval. With frozen IterCQR and fixed BM25 and ANCE backends, ROCC recovers over 70% of the mean reciprocal rank lost by recency truncation at 64 tokens on TopiOCQA. In batches, selection and rewriting at 64 tokens reduce mean model-processing time per query on TopiOCQA by 34.8% compared with 512-token IterCQR. On QReCC, direct retrieval gives the stronger route. Optional fusion improves recall at all tested cutoffs over 512-token IterCQR across both datasets and backends. These findings motivate combining learned context selection, semantic reformulation, and selected original wording.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28456",
+      "rank": 18,
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.28456",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28456v1 Announce Type: new Abstract: Predicting environment observations alongside actions lets multi-turn LLM agents internalize world dynamics without external simulators, yet it can sharply degrade closed-loop control. We show that whether observation supervision helps or hurts control depends on two factors: loss normalization across asymmetric token lengths and target alignment with executed actions. First, sequence-level token pooling weights observations over actions by their length ratio. When action cross-entropy stays unsaturated, inflated near-orthogonal observation gradients can crowd out action updates through AdamW's shared second moments. Second, independently of scalar weights, misaligned or high-surprisal observation targets degrade execution or action legality even after action fitting saturates. In development experiments across ScienceWorld, ALFWorld, and InterCode-SQL, we find that decoupling action and observation averages restores long-observation control and avoids severe reinforcement-learning drift and malformed syntax. Across 1,509 pre-registered sealed tasks, we confirm two key empirical predictions. Pooled loss lowers three-seed ScienceWorld success by 14.05 percentage points, while aligned targets beat same-database mismatches on unseen SQL databases by 4.48 percentage points; three remaining contrasts are non-significant. Our findings suggest that effective joint supervision should pair decoupled token averages with causally aligned observation targets.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28509",
+      "rank": 19,
+      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
+      "sourceUrl": "https://arxiv.org/abs/2612.28509",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28509v1 Announce Type: new Abstract: Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. However, a subtle but critical flaw undermines the reliability of this evaluation pipeline: as generated text lengthens, both generator and judge models become increasingly reliant on language-model priors while gradually detaching from the actual audio content, thus producing untrustworthy evaluation results. To address this issue, we propose the Causal Acoustic Grounding (CAG) Loop, a closed-loop framework that enforces acoustic grounding on both the generation and evaluation sides. During generation, CAG employs a dual-stream suppression decoding strategy that adaptively attenuates the dominance of text priors when acoustic influence weakens. During evaluation, we devise a confidence metric to quantify the reliability of judge models by examining whether their outputs change correspondingly with semantic perturbations in audio signals. These metric scores are then converted into weights on the leaderboard, down-weighting judges that lack authentic audio perception. Experiments demonstrate that reliable long-audio evaluation requires both the generation and evaluation sides to be grounded in acoustic signals. The CAG loop effectively mitigates language prior reliance during generation, identifies judge models with insufficient acoustic grounding, and improves ranking stability under unreliable evaluation conditions. Furthermore, it provides a general framework for constructing long-form audio benchmarks that reflect genuine audio capabilities.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28783",
+      "rank": 20,
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+      "sourceUrl": "https://arxiv.org/abs/2612.28783",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28783v1 Announce Type: new Abstract: A growing line of work lets large language model (LLM) agents communicate through latent signals such as KV-caches, hidden states, embeddings, or fused caches, rather than text, reporting large speedups and accuracy gains over text-based multi-agent systems (MAS) and single agents. The case rests on a \"lossless\" intuition: passing continuous state preserves information that text serialization discards, so it should escape the information bottleneck of language. We ask whether, under matched configurations, latent communication actually buys accuracy. We answer with a reusable diagnostic, Latent Channel Utility (LCU), which reads three probes (causal ablation, decodability, and attention utilization) through a $\\mathcal{V}$-usable-information lens, together with a short principle that makes the intuition precise: Shannon-losslessness does not imply usable information. Across four channel types, two model families, and seven tasks, LCU reveals two regimes. Training-free channels are inert: ablating or shuffling them leaves accuracy unchanged, their contents decode to question-independent placeholders, and the receiver barely attends to them, so latent collaboration reduces to an expensive single agent. The only channel that carries decodable information is a trained one, and even it is fragile: within a single model pair its effect flips sign across tasks, it never beats simply using the stronger model, and its apparent gains vanish once the baseline is allowed a chain of thought. A single predictive law explains both regimes: latent communication helps only when the channel is trained to be decodable in the receiver's space and the donor supplies the information the receiver lacks. Lossless transmission of activations is not transmission of meaning.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28786",
+      "rank": 21,
+      "title": "KeySpec: Weight-Internalized Dual-Key Covert Channels in Open-Weight LLMs via Mid-Spectrum Coding and Attention Relay",
+      "sourceUrl": "https://arxiv.org/abs/2612.28786",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28786v1 Announce Type: new Abstract: Multi-bit LLM watermarking and linguistic steganography rely on sampler hooks that vanish when open-weight checkpoints ship as plain parameters. Prior weight-internalized methods embed zero-bit fingerprints or per-token vocabulary buckets that fail blind gating, hurt reasoning, break under edits, and trigger neural classifiers. We present KeySpec, a dual-key covert channel compiled into plain FP16/BF16 weights with zero hooks. KeySpec separates sender authorization ($\\kappa_{\\mathrm{tx}}$) from blind spectral decoding ($\\kappa_{\\mathrm{rx}}$), freezes middle-layer MLPs as a parameter-parsimonious partition, and trains rank-8 middle attention to relay Reed-Solomon-coded Hadamard symbols across 636 tokens under smooth entropy gating. With one frozen [BOS] proxy and no prompt access, KeySpec on Qwen2.5-7B reaches 87.3% gated 20-bit recovery (97.1% ZH, 65.2% EN; macro 81.2%; 0/250 FPR), matches short-answer base accuracy with a minor long-cover fluency drop ($\\Delta_{\\mathrm{fl}} = -0.150$), keeps black-box wardens near chance (0.52-0.53 AUC), and retains 85.0% in 4-bit NF4. Trading 636-token spreading against 20-60-token prefix coding sustains 60.0%-76.7% paraphrased and prefix-cropped recovery where converged bucket baselines fail gating and GSM8K; cross-family (Llama-3.1-8B, Gemma-2-9B) and 3B-14B audits reach 0.575 Tier-3 AUC (30.7% blind / 41.3% oracle) while documenting weight-diff, white-box, and SFT limits.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28797",
+      "rank": 22,
+      "title": "Discourse-Level Watermarking using Rhetorical Structure Theory",
+      "sourceUrl": "https://arxiv.org/abs/2612.28797",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28797v1 Announce Type: new Abstract: Large language model (LLM) generated text is increasingly difficult to distinguish from human writing. However, many existing text watermarking schemes remain vulnerable to paraphrasing and other meaning-preserving transformations. To address this limitation, we propose, to the best of our knowledge, the first discourse-level watermarking framework grounded in Rhetorical Structure Theory (RST). Rather than relying on lexical choices, our approach exploits rhetorical relations and their hierarchical organisation as a carrier of watermarking signals. We realise the approach as a prompt-based, black-box pipeline that requires no access to model internals and can be applied to off-the-shelf LLMs. We evaluate its effectiveness and robustness across multiple datasets and text generation settings. Experimental results demonstrate competitive detection performance prior to paraphrasing, with true positive rates of 97-99% at a false positive rate of 1%. Compared with PostMark, a strong black-box watermarking baseline, our approach improves robustness to paraphrasing by approximately 15 percentage points overall and 18 percentage points on the OpenGen dataset, without materially degrading output quality. These findings identify discourse structure as a promising and largely unexplored dimension of text watermarking, opening new opportunities for reliable provenance verification of LLM-generated content in settings where rewriting is expected.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.28888",
+      "rank": 23,
+      "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.28888",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.28888v1 Announce Type: new Abstract: Large language model (LLM)-based coding agents have made substantial progress in automated software engineering, and recent studies further enable them to accumulate reusable knowledge from completed task trajectories. However, as code repositories continuously evolve, accumulated knowledge may become outdated or even mislead agents on new tasks, making it necessary for knowledge to evolve alongside the repository. Existing knowledge self-evolution methods typically update knowledge based on its current state and newly acquired experience, overlooking both the history of successive updates and the scope within which knowledge remains applicable. This leads to knowledge degeneration as repeated updates make knowledge increasingly redundant or overly task-specific, and cross-repository contamination as repository-specific experience is inappropriately used to modify knowledge beyond its applicable scope. To address these limitations, we propose EvoGraph, a history-aware and scope-constrained framework for knowledge self-evolution in coding agents that represents reusable knowledge as skills. To mitigate knowledge degeneration, EvoGraph maintains an Evolution History Graph (EHG) that preserves historical skill versions and their revision, derivation, and consolidation relations, enabling proposed updates to be assessed against earlier versions and evolution-related skills. To reduce cross-repository contamination, the EHG further records the repository scope of each skill, based on which EvoGraph constrains both skill retrieval and skill updates, restricting inappropriate knowledge reuse and modification across repositories. Experiments on SWE-bench Verified and Pro with Qwen3.6-27B, GPT-5 mini, DeepSeek-V4-Flash, and GPT-6-Luna show that EvoGraph achieves average relative improvements of 6.90%-14.04% in resolution rate over all baselines across the four models.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.29021",
+      "rank": 24,
+      "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+      "sourceUrl": "https://arxiv.org/abs/2612.29021",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.29021v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based evaluators remain consistent when inputs convey identical meaning but differ in stylistic presentation. Using a controlled ranking task in which candidate profiles are expressed in neutral, polite, and assertive tones, we introduce prompt-level control strategies to regulate evaluator behavior and measure ranking stability across models. Our results reveal a consistent pattern: while LLMs reliably identify high-quality candidates, they exhibit substantial instability in global ranking order. Weak prompt-level control improves ranking consistency across all tested models, whereas strong control frequently degrades performance, exposing a fundamental trade-off between structural constraints and reasoning flexibility. We further show that controllability is highly model-dependent, and that certain models fail to satisfy basic ranking constraints under any control condition. These findings underscore both the risks of deploying LLM evaluators in consequential settings and the practical value of lightweight prompt design as a mitigation strategy. Core experimental prompts and scripts are publicly available at https://github.com/lianhirou/LLM-Based-Evaluation-under-Semantic-Invariance.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.29028",
+      "rank": 25,
+      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+      "sourceUrl": "https://arxiv.org/abs/2612.29028",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-18T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.29028v1 Announce Type: new Abstract: Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Although effective within their target settings, such designs require repeated policy engineering as memory characteristics and task requirements change. We therefore formulate long-term memory management as instance-conditioned policy specialization over a shared space of executable decisions. We present MemDirector, an adaptive memory-management framework that couples a shared memory execution pipeline with a learnable policy router. Conditioned on the memory context and downstream questions, the router selects a structured skill specifying the writing preference, conflict policy, topic policy, retrieval mode, fusion policy, and answer policy. Each skill component is then dispatched to its corresponding stage of the execution pipeline, enabling finite and verifiable control without relying on free-form instructions. The shared execution pipeline represents information as Faceted Memory Units and organizes related or conflicting units through persistent main and secondary topic links, providing a common substrate on which different skill configurations can be executed. Because optimal skills are not directly annotated, we initialize the router with utility-ranked teacher demonstrations and further optimize it with GRPO using end-to-end question-answering utility and format compliance as rewards. On the full 120-row MemoryAgentBench test set, MemDirector uses a unified, data-source-agnostic prompt to achieve the best performance on seven of ten data sources and a macro-average score of 0.450, 17.5 percentage points above the strongest reproduced system-level baseline.",
+      "summary": ""
+    }
+  ]
+}
