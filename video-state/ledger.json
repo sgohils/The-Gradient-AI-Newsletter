@@ -2936,8 +2936,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "0f12165d-c80b-463e-865f-e63b2d8acab5"
+          "status": "submitting",
+          "idempotencyKey": "0f12165d-c80b-463e-865f-e63b2d8acab5",
+          "request": {
+            "content": "A new era of meaner, stealthier payment card skimming attacks is dawning\n\nSource: Ars Technica AI\nhttps://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-19\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1797698030863_c8b65011e3f2006f_2026-12-19.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "New era of meaner, stealthier payment card",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-19T16:33:52.961Z"
         }
       },
       "script": {
