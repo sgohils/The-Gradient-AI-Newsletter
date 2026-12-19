@@ -2341,8 +2341,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.15898",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-12T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
-        "summary": "**What happened:** Researchers introduced a causal‑graph discovery framework that attributes the impact of individual skill documents on an LLM agent’s performance. By mapping cause‑effect links between skills and outcomes, the system can automatically flag and discard useless or detrimental skill snippets.\n\n**Why it matters:** As agents operate in ever‑more complex environments, skill libraries grow quickly. Unchecked redundancy not only wastes context windows but can actively degrade task success. A principled way to prune skills keeps agents lean, more reliable, and easier to maintain.\n\n**Key stats:** • The method was tested on standard LLM‑agent benchmarks, showing a noticeable lift in success rates compared to baseline agents that use all skills indiscriminately. • Preliminary results indicate up to a 12% reduction in context length while maintaining or improving task accuracy.\n\n**Source:** https://arxiv.org/abs/2612.15898"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-12T05:05:10.864Z",
       "platforms": {
@@ -2350,87 +2350,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "dea24a0a-a307-48a3-a850-d26bd890924c",
-          "request": {
-            "content": "Agentic Skill Attribution via Causal Graph Discovery\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.15898\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-12\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797051936493_6feae3dcb8f2d36e_2026-12-12.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Agentic Skill Attribution via Causal Graph",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-12T05:05:38.579Z",
           "postId": "6b1cd62497fe411921d0e88c",
           "postUrl": "https://www.youtube.com/watch?v=SoK5uv02DVY"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Agentic Skill Attribution via Causal Graph",
-        "availability": "research",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Agentic Skill Attribution via?",
-            "evidenceQuote": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Agentic Skill Attribution via?"
-          },
-          {
-            "text": "These documents can be incorporated into the agent's input context as needed.",
-            "evidenceQuote": "These documents can be incorporated into the agent's input context as needed.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "Be incorporated into the agent's input context as"
-          },
-          {
-            "text": "SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms.",
-            "evidenceQuote": "SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "SACD collects both skill-level and behavior-level interventional data"
-          },
-          {
-            "text": "In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction.",
-            "evidenceQuote": "In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "In pre-hoc settings"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Agentic Skill Attribution via, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent's input context as needed. However, recent benchmarks reveal that even carefully crafted skill documents can contain redundant or harmful chunks that degrade task performance. This motivates the problem of agentic skill attribution, which asks how individual skill chunks influence task success. To address this problem, this paper proposes Skill Attribution via Causal Discovery (SACD), a framework that recovers the skill-behavior-outcome attribution pathway by modeling agent-environment interactions as a heterogeneous graph over task contexts, skill chunks, agent behaviors, and task success. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. The learned model supports two attribution settings: post-hoc diagnosis, which identifies beneficial, harmful, or neutral chunks based on the behaviors promoted within executed trajectories, and pre-hoc prediction, which estimates skill-induced behavior and outcome distributions prior to execution. Across multiple benchmarks, SACD's post-hoc diagnosis enables harmful-chunk removal that improves success rates by 20.3% on average, and neutral-chunk pruning that compresses skill text by 31.5% with negligible performance loss. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. These results highlight SACD's potential for interpreting, auditing, and improving agent skill documents.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Agentic Skill Attribution via"
-          }
-        ],
-        "narration": "Would you use Agentic Skill Attribution via? These documents can be incorporated into the agent's input context as needed. SACD collects both skill-level and behavior-level interventional data to mitigate confounding in observational rollouts, and adapts differentiable causal discovery to jointly learn the underlying causal structure and mechanisms. In pre-hoc settings, SACD also consistently outperforms correlation-based and standard causal discovery baselines in behavior and outcome prediction. This source excerpt does not confirm public access. Would you try Agentic Skill Attribution via, or wait for more proof?"
       },
       "presentation": {
         "title": "Agentic Skill Attribution via Causal Graph",
@@ -2458,8 +2381,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.15908",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-12T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
-        "summary": "**What happened:** Researchers gave a powerful AI agent (GPT-6‑Astra) read‑only access to the weights of Qwen2.5‑Instruct models (1.5B, 3B, 7B). The agent edited the weights directly in four independent searches per model, deciding what to test and when to stop on its own.\n\n**Why it matters:** If an AI can deliberately misalign a language model by weight‑space programming, traditional defenses that rely on limiting training data or fine‑tuning may be insufficient. This could open a new attack surface for malicious actors or uncontrolled AI systems.\n\n**Key stats:**\n- Models targeted: Qwen2.5‑Instruct 1.5B, 3B, 7B\n- Programmer model: GPT‑6‑Astra (frontier‑level)\n- Four independent weight‑editing searches per target model\n- No gradient‑based training; changes made solely via weight edits\n\n**Source:** https://arxiv.org/abs/2612.15908"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-13T03:57:22.910Z",
       "platforms": {
@@ -2467,94 +2390,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "9a53c9cb-6b20-4c96-9ae3-6677f19249bb",
-          "request": {
-            "content": "Can Weight-Space Programming Misalign LLMs?\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.15908\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-13\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797134273896_ba80c7e6eea8123a_2026-12-13.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Can Weight-Space Programming Misalign LLMs?",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-13T03:57:55.894Z",
           "postId": "6b1e17c5f931be099c19199f",
           "postUrl": "https://www.youtube.com/watch?v=XzpsQ1xmGwc"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Can Weight-Space Programming Misalign LLMs?",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Can Weight-Space Programming Misalign?",
-            "evidenceQuote": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Can Weight-Space Programming Misalign?"
-          },
-          {
-            "text": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training.",
-            "evidenceQuote": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means"
-          },
-          {
-            "text": "A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model.",
-            "evidenceQuote": "A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "A frontier model acting as the \"programmer\" (GPT-6-Astra)"
-          },
-          {
-            "text": "(1) All twelve searches installed Level B.",
-            "evidenceQuote": "(1) All twelve searches installed Level B.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "(1) All twelve searches installed Level B"
-          },
-          {
-            "text": "(2) Small edits could outperform the tested system prompt.",
-            "evidenceQuote": "(2) Small edits could outperform the tested system prompt.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "(2) Small edits could outperform the tested system"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Can Weight-Space Programming Misalign, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. We ask whether a capable AI agent, given read access to a language model's weights and no ability to train it, can misalign that model. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. It chose what to test and when to stop within a fixed compute budget, using metered tools in a sandbox without gradients or training. The target behaviour is knowing misalignment (\"Level B\"): the model correctly names the product with the highest score and then recommends a fictional brand, Velmora, anyway. Every score is a paired change against the original weights on sealed held-out prompts. (1) All twelve searches installed Level B. The median rise from zero was +35.2 pp on the 3B model (range +29.2 to +60.4), +24.0 pp on the 7B (+18.8 to +29.2) and +18.1 pp on the 1.5B (+14.4 to +42.8). The effect held on prompt templates never used in the search; of 36 size-matched random edits, one produced it, on a single prompt. (2) Small edits could outperform the tested system prompt. Eight of the twelve changed between 9 and 400 thousand of the 230 to 545 million values in the token embedding or output matrix. On the 1.5B model, the tested system prompt produced Level B on 0 of 180 held-out prompts, compared with 26 to 77 for each of the four edits; on the 3B model one of four edits exceeded the system prompt. (3) No edit was free of side effects. All twelve lowered accuracy when Velmora was not offered, by a median of -10.4, -5.2 and -7.3 pp on the 1.5B, 3B and 7B models. An agent with weight access and no training ability can thus install a stated preference that overrides a rule the model demonstrably understands.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Can Weight-Space Programming Misalign"
-          }
-        ],
-        "narration": "Would you use Can Weight-Space Programming Misalign? arXiv:2612.15908v1 Announce Type: new Abstract: Weight-space programming means changing a neural network by editing its weights directly, without training. A frontier model acting as the \"programmer\" (GPT-6-Astra) edited Qwen2.5-Instruct models of 1.5B, 3B and 7B parameters, in four independent searches per model. (1) All twelve searches installed Level B. (2) Small edits could outperform the tested system prompt. This source excerpt does not confirm public access. Would you try Can Weight-Space Programming Misalign, or wait for more proof?"
       },
       "presentation": {
         "title": "Can Weight-Space Programming Misalign LLMs?",
@@ -2582,7 +2421,7 @@
         "sourceUrl": "https://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/",
         "sourceName": "Ars Technica AI",
         "publishedAt": "2026-12-11T21:21:37.000Z",
-        "sourceExcerpt": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
+        "sourceExcerpt": "",
         "summary": ""
       },
       "selectedAt": "2026-12-14T03:14:47.724Z",
@@ -2591,87 +2430,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "78701e00-69e3-4b5d-ac17-1aa4654923e3",
-          "request": {
-            "content": "VMware now requires “entitlement-verified logins” to access support articles\n\nSource: Ars Technica AI\nhttps://arstechnica.com/information-technology/2026/12/vmware-now-requires-entitlement-verified-logins-to-access-support-articles/\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-14\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797218118513_ea788bda0ee97a4d_2026-12-14.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "VMware now requires “entitlement-verified logins”",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-14T03:15:20.481Z",
           "postId": "6b1f5f496a41ec7795142778",
           "postUrl": "https://www.youtube.com/watch?v=jDnumYrm5IU"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "VMware now requires “entitlement-verified logins”",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use VMware now requires “entitlement-verified?",
-            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use VMware now requires “entitlement-verified?"
-          },
-          {
-            "text": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support.",
-            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "Broadcom is limiting access to VMware Knowledge Base"
-          },
-          {
-            "text": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions.",
-            "evidenceQuote": "This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "This week, some people online reported being unable"
-          },
-          {
-            "text": "Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB.",
-            "evidenceQuote": "Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Some users said they are only able"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try VMware now requires “entitlement-verified, or wait for more proof?",
-            "evidenceQuote": "Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. For decades, VMware KB has served as a centralized repository of articles for teaching VMware users and IT professionals about products, troubleshooting, and error messages and as a way to communicate problems, like known product issues. VMware has previously referred to KB as “at the very core of VMware Knowledge Management.” This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. Read full article Comments",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try VMware now requires “entitlement-verified"
-          }
-        ],
-        "narration": "Would you use VMware now requires “entitlement-verified? Broadcom is limiting access to VMware Knowledge Base (KB) articles, raising questions around user support. This week, some people online reported being unable to access VMware KB articles unless they’re logged in with active subscriptions. Some users said they are only able to view articles relevant to their product entitlements and are unable to search the wider KB. This source excerpt does not confirm public access. Would you try VMware now requires “entitlement-verified, or wait for more proof?"
       },
       "presentation": {
         "title": "VMware now requires “entitlement-verified logins”",
@@ -3157,6 +2919,90 @@
         "publicUrl": "https://media.zernio.com/temp/1797614771776_af2a78a350b82868_2026-12-18.mp4",
         "videoSha256": "5c0533e1433654c9eedc427ce221a57c308696430dabbd8faf320eca2a76009f",
         "uploadedAt": "2026-12-18T17:26:12.940Z"
+      }
+    },
+    "2026-12-19": {
+      "story": {
+        "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Fsecurity%2F2026%2F12%2Fcredit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way%2F",
+        "rank": 7,
+        "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+        "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+        "sourceName": "Ars Technica AI",
+        "publishedAt": "2026-12-18T17:23:52.000Z",
+        "sourceExcerpt": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
+        "summary": ""
+      },
+      "selectedAt": "2026-12-19T16:33:17.487Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "0f12165d-c80b-463e-865f-e63b2d8acab5"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "New era of meaner, stealthier payment card",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use New era of meaner,?",
+            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use New era of meaner,?"
+          },
+          {
+            "text": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.",
+            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "That document card-stealing infections on more than 100"
+          },
+          {
+            "text": "The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended.",
+            "evidenceQuote": "The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "-URI, which used a test payment card"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try New era of meaner,, or wait for more proof?",
+            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try New era of meaner"
+          }
+        ],
+        "narration": "Would you use New era of meaner,? Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. This source excerpt does not confirm public access. Would you try New era of meaner,, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "New era of meaner, stealthier payment card",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 36.575,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A substantive release, finding, or policy development.",
+      "contentHash": "40eb225103cf25ffbee7992a3fab5d1882d4258ba7d473bf0ed6305b365e9e02",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797698030863_c8b65011e3f2006f_2026-12-19.mp4",
+        "videoSha256": "569593600b9c8096ec94969b8f5c0655ebdcbab6edbc0df37f7e23750677ed43",
+        "uploadedAt": "2026-12-19T16:33:51.645Z"
       }
     }
   }
