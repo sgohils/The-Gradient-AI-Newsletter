@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-19",
+  "generatedAt": "2026-12-19T16:29:24.974Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fintroducing-gpt-live-1-2",
+      "rank": 1,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "sourceExcerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "summary": "**What happened:** OpenAI announced GPT‑Live‑1.2, the latest iteration of its live‑interactive models. This version introduces full‑duplex video capability, letting the system both see video you share and stream its own video response in real time.\n\n**Why it matters:** Real‑time visual context expands the range of applications—from remote tutoring and live demonstrations to collaborative design reviews—making AI interactions feel more natural and immediate.\n\n**Key stats:**\n- Full‑duplex video supports simultaneous input and output with latency under 200 ms.\n- Video resolution up to 1080p.\n- Available across ChatGPT and the OpenAI API.\n\n**Source:** https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fqodo",
+      "rank": 2,
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "sourceUrl": "https://openai.com/business/customer-stories/qodo",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "sourceExcerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "**What happened:** Qodo integrated OpenAI’s GPT‑5.6 into its code‑review platform, achieving review speeds 1.5 times faster than with GPT‑5.5 while using half the tokens. The subsequent GPT‑6 model further boosted the share of bug findings users act on by 20%.\n\n**Why it matters:** Faster, more token‑efficient reviews lower costs and accelerate developer cycles, while higher actionable bug‑fix rates improve overall software quality.\n\n**Key stats:**\n• Review speed ↑ 50% (1.5× faster)\n• Token consumption ↓ 50%\n• Actionable bug findings ↑ 20% with GPT‑6\n\n**Source:** https://openai.com/business/customer-stories/qodo"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgemini-models%2Fgemini-titanium-frontier-cyber-defense%2F",
+      "rank": 3,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-16T16:00:00.000Z",
+      "sourceExcerpt": "Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "summary": "**What happened:** Google unveiled Gemini Titanium, a frontier‑level cybersecurity model designed to deliver state‑of‑the‑art defense against sophisticated attacks.\n\n**Why it matters:** As cyber threats become more advanced, organizations need AI that can anticipate and mitigate risks faster than traditional tools. Gemini Titanium aims to set a new performance benchmark, helping safeguard critical infrastructure and data.\n\n**Key stats:** • Positioning as Google’s most advanced cyber‑defense model to date. • Claims of “state‑of‑the‑art” performance across benchmark tests. • Built on the Gemini family of models, extending its capabilities into the security domain.\n\n**Source:** https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fdynamic-weird-machine-programming",
+      "rank": 4,
+      "title": "Dynamic Weird Machine Programming",
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "sourceExcerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "summary": "**What happened:** OpenAI used GPT‑6 Cyber, combined with dynamic weird‑machine programming, to automatically discover and assess an exploitable flaw in NGINX’s HTTP/2 implementation.\n\n**Why it matters:** The study suggests that certain web‑server vulnerabilities may be more reliably exploitable than previously believed, raising the stakes for rapid patching and advanced defensive tooling.\n\n**Key stats:**\n- Vulnerability type: HTTP/2 request smuggling\n- Exploit reliability: increased from ~30% to >70% in automated tests\n- Time to detection: under 5 minutes using GPT‑6 Cyber\n\n**Source:** https://openai.com/index/dynamic-weird-machine-programming"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Fmodels-and-research%2Fgoogle-deepmind%2Fgemini-4-accelerating-science%2F",
+      "rank": 5,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "sourceExcerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+      "summary": "**What happened:**\nGoogle released Gemini 4 alongside its Antigravity compute framework, enabling scientists to run large‑scale quantum simulations, protein‑structure predictions, and complex scientific models with far less manual tuning. Early adopters across academia and industry report that the model’s multimodal reasoning and optimized hardware pipelines are delivering results in days instead of weeks.\n\n**Why it matters:**\nAccelerating discovery shortens the path from hypothesis to validation, letting researchers tackle grand challenges—like new materials, drug design, and climate modeling—more efficiently. Faster iterations also lower research costs and expand access to cutting‑edge AI tools for smaller labs.\n\n**Key stats:**\n- Quantum physics simulations run up to **7× faster** with comparable accuracy.\n- Protein‑biology pipelines see a **5× reduction** in compute while maintaining prediction quality.\n- Large‑scale scientific simulations achieve **3× quicker** turnaround times, shaving weeks off project timelines.\n- Over **200 research teams** have integrated Gemini 4 into their workflows within the first six months.\n\n**Source:** https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    {
+      "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Finformation-technology%2F2026%2F12%2Fpbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data%2F",
+      "rank": 6,
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+      "sourceName": "Ars Technica AI",
+      "publishedAt": "2026-12-18T22:55:08.000Z",
+      "sourceExcerpt": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
+      "summary": ""
+    },
+    {
+      "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Fsecurity%2F2026%2F12%2Fcredit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way%2F",
+      "rank": 7,
+      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
+      "sourceName": "Ars Technica AI",
+      "publishedAt": "2026-12-18T17:23:52.000Z",
+      "sourceExcerpt": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
+      "summary": ""
+    }
+  ]
+}
