@@ -3030,6 +3030,90 @@
         "videoSha256": "569593600b9c8096ec94969b8f5c0655ebdcbab6edbc0df37f7e23750677ed43",
         "uploadedAt": "2026-12-19T16:33:51.645Z"
       }
+    },
+    "2026-12-20": {
+      "story": {
+        "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Finformation-technology%2F2026%2F12%2Fpbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data%2F",
+        "rank": 6,
+        "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+        "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+        "sourceName": "Ars Technica AI",
+        "publishedAt": "2026-12-18T22:55:08.000Z",
+        "sourceExcerpt": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
+        "summary": ""
+      },
+      "selectedAt": "2026-12-20T16:50:56.690Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "7d52c56b-556d-43f6-ad1a-238e90cce1ae"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "PBS station learned “important lessons” after",
+        "availability": "available",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use PBS station learned “important?",
+            "evidenceQuote": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use PBS station learned “important?"
+          },
+          {
+            "text": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business.",
+            "evidenceQuote": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "A PBS affiliate has successfully retrieved decades’ worth"
+          },
+          {
+            "text": "Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question.",
+            "evidenceQuote": "Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Nine PBS’s former cloud storage provider Open Source"
+          },
+          {
+            "text": "OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating.",
+            "evidenceQuote": "OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating.",
+            "role": "impact",
+            "visual": "process",
+            "displayText": "OSS, it turned out, was delinquent"
+          },
+          {
+            "text": "Would you try PBS station learned “important, or wait for more proof?",
+            "evidenceQuote": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try PBS station learned “important"
+          }
+        ],
+        "narration": "Would you use PBS station learned “important? A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Would you try PBS station learned “important, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "PBS station learned “important lessons” after",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "available",
+        "duration": 38.65,
+        "wordCount": 84,
+        "scriptVersion": 3
+      },
+      "selectionReason": "Fresh AI news with original evidence; no clearer video angle found.",
+      "contentHash": "45829c542e46857a54d27c320ab44632ac47e19907ed336a12364089e1cbb3a7",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797785488346_1e20b3a15f439ee1_2026-12-20.mp4",
+        "videoSha256": "23319a7baab3d80de2120ce7fa00e938fd0067a2125774895fa632387ff260bb",
+        "uploadedAt": "2026-12-20T16:51:29.388Z"
+      }
     }
   }
 }
