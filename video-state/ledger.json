@@ -3046,7 +3046,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "7d52c56b-556d-43f6-ad1a-238e90cce1ae",
           "request": {
             "content": "PBS station learned “important lessons” after losing access to 50TB of data\n\nSource: Ars Technica AI\nhttps://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-20\nAI-generated narration. #AI #AINews #Shorts",
@@ -3071,7 +3071,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-20T16:51:30.573Z"
+          "firstSubmittedAt": "2026-12-20T16:51:30.573Z",
+          "postId": "6b280793eeb9a82b95717a82",
+          "postUrl": "https://www.youtube.com/watch?v=iofzelMs0IE"
         }
       },
       "script": {
