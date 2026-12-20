@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-20",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-20",
+  "content": "Today's AI briefing from The Gradient | 2026-12-20\n\n1. Introducing GPT-Live-1.2 with full-duplex video\nOpenAI released GPT‑Live‑1.2, a version of its language model that supports full‑duplex video interaction. The model can watch shared video streams while listening and respond live, merging visual and auditory context.\n\n2. Qodo reviews code 1.5x as fast with 50% fewer tokens\nQodo integrated GPT‑5.6 into its code‑review pipeline and saw review speed increase by 1.5 times while consuming 50% fewer tokens. The subsequent rollout of GPT‑6 lifted the proportion of bug findings that developers actually acted on by an additional 20%.\n\n3. Advancing frontier cyber defense with Gemini Titanium\nGoogle introduced Gemini Titanium, its newest frontier cybersecurity model, delivering state‑of‑the‑art performance for detecting and mitigating threats.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-20\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "f8b5b57a45de095936d675bbec48e69dd9c8b9aa8c1eaded7b1e3746a4eefcc4",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "cf0dcb35-b011-4816-9980-64f4b959e2c3",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-20T16:48:06.442Z"
+}
