@@ -3156,7 +3156,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "84a512a1-2d37-4122-92e1-1405554baf04",
           "request": {
             "content": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.29776\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-21\nAI-generated narration. #AI #AINews #Shorts",
@@ -3181,7 +3181,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-21T20:51:03.138Z"
+          "firstSubmittedAt": "2026-12-21T20:51:03.138Z",
+          "postId": "6b2991389e26638d5d6933a6",
+          "postUrl": "https://www.youtube.com/watch?v=pPEj30GnLPo"
         }
       },
       "script": {
