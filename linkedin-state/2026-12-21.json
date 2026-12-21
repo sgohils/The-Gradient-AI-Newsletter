@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-21",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-21",
+  "content": "Today's AI briefing from The Gradient | 2026-12-21\n\n1. GPT-Ada helps physicists make progress on decades-old problems\nIn two recent preprints, researchers reported that GPT‑Ada assisted them in constructing a model of an accelerating universe and brought them nearer to simulating the Standard Model in real time.\n\n2. The next generation of game development\nOpenAI leveraged the GPT‑Ada model to create two games within a two‑week sprint—adapting the existing CRITTERZ platform with filmmakers and developing a brand‑new title, Bite Size Town, from scratch.\n\n3. Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics\nResearchers evaluated 60 LLMs from 0.26 B to 402 B parameters across 20 model families, applying a unified suite of self‑recognition and disposition tests.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-21\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "46229e165092a72b99eaa6766671e5983fd844bd07315d357e867469124ea0bb",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "38564aa2-688c-4493-8c49-62fec57f763c",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-21T20:47:09.508Z"
+}
