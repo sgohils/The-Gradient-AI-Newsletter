@@ -3203,7 +3203,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "70422465-d71b-425e-b225-092ad10b9844",
           "request": {
             "content": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.31455\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-22\nAI-generated narration. #AI #AINews #Shorts",
@@ -3228,7 +3228,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-22T18:47:23.605Z"
+          "firstSubmittedAt": "2026-12-22T18:47:23.605Z",
+          "postId": "6b2ac5bddf27f471b3ca6964",
+          "postUrl": "https://www.youtube.com/watch?v=TVqCdIUJshY"
         }
       },
       "script": {
