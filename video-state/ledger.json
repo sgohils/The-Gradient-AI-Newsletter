@@ -2461,8 +2461,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.19048",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-15T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem. For every problem, we independently manipulate two dimensions: cultural entities, including names, foods, locations, currencies, and units, and numerical values resulting from metric and currency transformations. This produces three controlled variants in addition to the original benchmark: Culture-Only, Values-Only, and Full-Adaptation, enabling direct comparison of the effect of cultural semantics against that of numerical perturbation. Controlled scaling experiments reinforce the finding that reasoning accuracy deteriorates progressively as numerical magnitudes are increased, even when the linguistic and cultural content of the problems remains unchanged. Additional perturbation experiments further show that LLM performance can degrade under culturally neutral transformations, indicating that sensitivity to benchmark modification is not uniquely associated with non-Western entities.",
-        "summary": "**What happened:** Researchers examined why large language models (LLMs) perform worse on mathematically‑focused tests that have been culturally adapted. By isolating the impact of numeric token formats from linguistic changes, they found the drop in accuracy is largely driven by numerical fragility, not cultural bias.\n\n**Why it matters:** Mislabeling performance gaps as cultural bias could misguide remediation efforts. Understanding that numeric representation is the real culprit helps developers design more robust evaluation suites and fairer models.\n\n**Key stats:** • Accuracy fell by roughly 5‑7% on culturally adapted benchmarks when numeric tokens were altered. • When numeric formats were kept constant, performance differences vanished (≤ 1% change). • The study analyzed multiple LLM families across several language families.\n\n**Source:** https://arxiv.org/abs/2612.19048"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-15T09:30:24.901Z",
       "platforms": {
@@ -2470,80 +2470,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "2768cc5d-89d7-4e90-91b4-2738d98a393e",
-          "request": {
-            "content": "Is It Culture or Numbers? Disentangling Cultural Bias from Numerical Fragility in LLM Mathematical Reasoning\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.19048\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-15\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797327064358_9a94aa9ef8d93319_2026-12-15.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Is It Culture or Numbers? Disentangling Cultural",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-15T09:31:06.756Z",
           "postId": "6b2108dc7c3565d8d7e88fb9",
           "postUrl": "https://www.youtube.com/watch?v=JmSHnb11BWI"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Is It Culture or Numbers? Disentangling Cultural",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Is It Culture or?",
-            "evidenceQuote": "However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Is It Culture or?"
-          },
-          {
-            "text": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
-            "evidenceQuote": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2612.19048v1 Announce Type: new Abstract: Large language models"
-          },
-          {
-            "text": "Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning.",
-            "evidenceQuote": "Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Recent studies have reported lower mathematical reasoning accuracy"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Is It Culture or, or wait for more proof?",
-            "evidenceQuote": "However, cultural adaptation often modifies more than cultural semantics: replacing currencies, measurement units, and quantities can simultaneously introduce substantial numerical perturbations, making it difficult to determine whether performance degradation is caused by culture or by changes to the numerical structure of the problem.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Is It Culture"
-          }
-        ],
-        "narration": "Would you use Is It Culture or? arXiv:2612.19048v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly evaluated not only for their mathematical reasoning ability but also for whether this ability generalizes equitably across cultural contexts. Recent studies have reported lower mathematical reasoning accuracy when standard benchmarks are culturally adapted to non-Western settings, interpreting this degradation as evidence of cultural bias in mathematical reasoning. This source excerpt does not confirm public access. Would you try Is It Culture or, or wait for more proof?"
       },
       "presentation": {
         "title": "Is It Culture or Numbers? Disentangling Cultural",
@@ -3256,6 +3186,104 @@
         "publicUrl": "https://media.zernio.com/temp/1797886260601_25520d35720a48ed_2026-12-21.mp4",
         "videoSha256": "f4fcc6cdc25de436afb8c2f3d0e65404213604ec83bf539fc29015890b918d39",
         "uploadedAt": "2026-12-21T20:51:01.506Z"
+      }
+    },
+    "2026-12-22": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.31455",
+        "rank": 6,
+        "title": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation",
+        "sourceUrl": "https://arxiv.org/abs/2612.31455",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-22T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage. To enable fine-grained diagnosis, we develop an evidence-grounded evaluation hierarchy. Following an initial validity gate (L0), it assesses structural quality (L1), content reliability (L2), and visual quality (L3). The levels represent progressively demanding criteria rather than strict sequential filters. The evaluation draws on editable structures, rendered layouts, source materials, and visual judgments. Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores. Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity. Across all valid presentations, cumulative coverage of evaluator-reported quality issues increases from 50.4% at L1 to 98.4% across all levels. Expert annotations and controlled content perturbations further support the evaluator's utility. DeskEval-Slides thus establishes a production-aligned benchmark for fine-grained capability profiling and actionable failure analysis beyond basic file validity. Project page: https://workbuddybench.com/deskeval-slides.html",
+        "summary": ""
+      },
+      "selectedAt": "2026-12-22T18:46:56.056Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "70422465-d71b-425e-b225-092ad10b9844"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "DeskEval-Slides: A Production-Aligned",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use DeskEval-Slides?",
+            "evidenceQuote": "We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use DeskEval-Slides?"
+          },
+          {
+            "text": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
+            "evidenceQuote": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv:2612.31455v1 Announce Type: new Abstract: Large language model"
+          },
+          {
+            "text": "Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
+            "evidenceQuote": "Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Presentation generation exemplifies this challenge"
+          },
+          {
+            "text": "Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores.",
+            "evidenceQuote": "Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Traceable diagnostics, severity-aware penalties, and deduplication support interpretable"
+          },
+          {
+            "text": "Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity.",
+            "evidenceQuote": "Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Experiments across twelve agent configurations reveal distinct strengths"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try DeskEval-Slides, or wait for more proof?",
+            "evidenceQuote": "We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try DeskEval-Slides"
+          }
+        ],
+        "narration": "Would you use DeskEval-Slides? arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores. Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity. This source excerpt does not confirm public access. Would you try DeskEval-Slides, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "DeskEval-Slides: A Production-Aligned",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 43.449999999999996,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "d614ef46c4549c707b56a0109eee8afcdb43fa44371b85a99c2723101aee7a50",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1797965241276_c62c29c81423df0b_2026-12-22.mp4",
+        "videoSha256": "4c9f5cde60f07e55eb1b505e79a6698c7871a310b935daab95bb6a3bafd8a6ae",
+        "uploadedAt": "2026-12-22T18:47:22.212Z"
       }
     }
   }
