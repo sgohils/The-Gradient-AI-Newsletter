@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-23",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-23",
+  "content": "Today's AI briefing from The Gradient | 2026-12-23\n\n1. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\nOpenAI launched an upgraded ChatGPT for Financial Services that runs on the GPT‑6.3 Astra engine. The update adds stronger financial reasoning, better search across financial documents, new company‑screening utilities, and broader access to market data.\n\n2. 70 of our most helpful tips and prompts of 2026\nGoogle published a roundup of 70 practical tips and prompt templates that developers and power‑users can apply across its Gemini family of models and related products.\n\n3. CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents\nResearchers identified that stock Linux swap, vLLM's LRU offload, and its static priority queue cripple performance when 100‑plus microVM agents run alongside an open‑weights LLM under a 5 GiB cgroup. CoPack-Agents introduces zero‑swap memory reclamation and a phase‑aware KV scheduler to eliminate these limits.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-23\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "fb69ea19056cf4fe98ab1cb1208a6563ba4eb073a8ea439f6aea4cb7aac5d43f",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "8ca78ef8-da30-4ff8-983e-e0447159ae8b",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-23T18:39:05.576Z"
+}
