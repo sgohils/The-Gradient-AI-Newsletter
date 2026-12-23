@@ -3243,7 +3243,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "25b04cde-c1ca-49ea-b1b7-396c401c97fb",
           "request": {
             "content": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.35695\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-23\nAI-generated narration. #AI #AINews #Shorts",
@@ -3268,7 +3268,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2026-12-23T18:42:24.960Z"
+          "firstSubmittedAt": "2026-12-23T18:42:24.960Z",
+          "postId": "6b2c1612875e3d82c255b0ad",
+          "postUrl": "https://www.youtube.com/watch?v=SOITEY-XEYY"
         }
       },
       "script": {
