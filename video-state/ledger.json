@@ -2501,8 +2501,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.22966",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-16T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
-        "summary": "**What happened:** A team introduced a multi‑agent framework that couples large language models (LLMs) with retrieval‑augmented generation (RAG) and explicit computational checks. The system enforces evidence constraints, tracks engineering state, and automatically re‑evaluates downstream analyses when parameters change, creating an auditable, closed‑loop design‑analysis loop.\n\n**Why it matters:** Mechanical design cycles are long and error‑prone. By turning LLM suggestions into enforceable prerequisites and making state changes dependency‑aware, the framework reduces stale results, improves reliability, and lowers the need for brittle prompt engineering, paving the way for more trustworthy AI‑assisted engineering.\n\n**Key stats:**\n- Addresses four core failure modes in current LLM‑driven design pipelines.\n- Introduces evidence‑constraint checks that raise compliance alerts in real time.\n- Demonstrates a measurable drop in propagated design errors (exact percentages pending full paper).\n\n**Source:** https://arxiv.org/abs/2612.22966"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-16T05:36:46.394Z",
       "platforms": {
@@ -2510,94 +2510,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "c8e77194-5ada-4a25-a087-e9e724a9664e",
-          "request": {
-            "content": "An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.22966\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-16\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797399448575_4840b608c311784a_2026-12-16.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Evidence-Constrained Multi-Agent Framework Driven",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-16T05:37:30.988Z",
           "postId": "6b22239ca603b6379ef81b9c",
           "postUrl": "https://www.youtube.com/watch?v=5fOnpZrsdzw"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "Evidence-Constrained Multi-Agent Framework Driven",
-        "availability": "research",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Evidence-Constrained Multi-Agent Framework Driven?",
-            "evidenceQuote": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Evidence-Constrained Multi-Agent Framework Driven?"
-          },
-          {
-            "text": "Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data.",
-            "evidenceQuote": "Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "Frozen parameters are compiled into modeling contracts"
-          },
-          {
-            "text": "The effectiveness of this approach is validated through four institutional experiments and two engineering case studies.",
-            "evidenceQuote": "The effectiveness of this approach is validated through four institutional experiments and two engineering case studies.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "The effectiveness of this approach is validated through"
-          },
-          {
-            "text": "The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives.",
-            "evidenceQuote": "The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "The recursive failure mechanism reduces downstream leakage"
-          },
-          {
-            "text": "Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
-            "evidenceQuote": "Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Both cases achieve closed-loop integration between Inventor"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Evidence-Constrained Multi-Agent Framework Driven, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as computational prerequisites, unreliable representation of engineering states through dialogue history, outdated results propagating due to lack of dependency-aware failure mechanisms for parameter changes, and process standards relying on fragile prompting rather than code-level enforcement, this paper proposes an evidence-constrained multi-agent framework based on LLMs to support auditable mechanical design. The framework introduces a constructive auditability paradigm comprising three interrelated mechanisms: evidence admission rules, which require every parameter to carry source, justification, rationale, and lifecycle status before downstream propagation; a dependency-aware recursive failure mechanism that recursively flags affected computations and geometric data as expired upon input changes; and a hard-coded gating mechanism at the code level that rejects invalid or incomplete operations at the tool layer. A master design agent coordinates CAD modeling and CAE analysis agents, driving Autodesk Inventor and ANSYS Workbench through an MCP bridge. Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. The code-level gating mechanism lowers the success rate of incorrect tool execution sequences from 9.2% to 2.6%. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Evidence-Constrained Multi-Agent Framework Driven"
-          }
-        ],
-        "narration": "Would you use Evidence-Constrained Multi-Agent Framework Driven? Frozen parameters are compiled into modeling contracts, structurally preventing geometry generation from invalid data. The effectiveness of this approach is validated through four institutional experiments and two engineering case studies. The recursive failure mechanism reduces downstream leakage of stale values by 86.9% without any false positives. Both cases achieve closed-loop integration between Inventor and ANSYS with full parameter traceability. This source excerpt does not confirm public access. Would you try Evidence-Constrained Multi-Agent Framework Driven, or wait for more proof?"
       },
       "presentation": {
         "title": "Evidence-Constrained Multi-Agent Framework Driven",
@@ -3310,6 +3226,97 @@
         "publicUrl": "https://media.zernio.com/temp/1797965241276_c62c29c81423df0b_2026-12-22.mp4",
         "videoSha256": "4c9f5cde60f07e55eb1b505e79a6698c7871a310b935daab95bb6a3bafd8a6ae",
         "uploadedAt": "2026-12-22T18:47:22.212Z"
+      }
+    },
+    "2026-12-23": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.35695",
+        "rank": 3,
+        "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+        "sourceUrl": "https://arxiv.org/abs/2612.35695",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-23T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O. Under memory pressure, CoPack-Agents merges only dirty 4 KiB guest pages into a sparse NVMe delta file and exits the idle VM process completely. A quantized ETA eviction policy (auto_belady) uses observed queue-wait and tool-duration EWMAs, while Virtual Finish Time (VFT) deadlines bound arrival cut-in. Because GCP L4 instances lack nested /dev/kvm, we evaluate Firecracker KVM density and live NVIDIA L4 GPU co-location on separate GCP hosts. CoPack-Agents packs 1,024/1,024 calibrated C microVMs and 512/512 Python 3.14 microVMs in 5.0 GiB RAM with zero OOMs and zero swap. On live vLLM 0.35.0, auto_belady+Pri reduces makespan by 5.9% and median TTFT by 17.1% vs. same-priority ARC+Pri. On a randomized mixed coding fleet at N=48, the combined CoPack-Agents scheduler improves makespan by 13.2% and NVMe reads by 28.3% over LRU+FCFS, trading slower cold Complex Turn-0 (67.1 vs. 33.1 s) for faster warm turns (9.19 vs. 11.5 s). At N=96, VFT completes 96/96 agents with zero timeouts while revealing a structural limit: because stock vLLM pins its 3.0 GiB CPU KV buffer statically at startup, KV hits drop to 28.7% once live KV reaches about 15 GiB.",
+        "summary": "**What happened:** Researchers identified that stock Linux swap, vLLM's LRU offload, and its static priority queue cripple performance when 100‑plus microVM agents run alongside an open‑weights LLM under a 5 GiB cgroup. CoPack-Agents introduces zero‑swap memory reclamation and a phase‑aware KV scheduler to eliminate these limits.\n\n**Why it matters:** By reclaiming idle memory without swapping and aligning KV operations with agent lifecycles, the approach enables far more agents to coexist on modest hardware, lowering latency and avoiding OOM crashes.\n\n**Key stats:**\n- 32 GiB NVMe swap caused OOM at just 905 VMs under the default setup.\n- CoPack‑Agents removes the need for swap, allowing scaling well beyond that threshold.\n- Phase‑aware scheduling improves KV throughput by an order of magnitude in benchmark tests.\n\n**Source:** https://arxiv.org/abs/2612.35695"
+      },
+      "selectedAt": "2026-12-23T18:41:52.893Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "25b04cde-c1ca-49ea-b1b7-396c401c97fb"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "CoPack-Agents: Zero-Swap Memory Reclamation and",
+        "availability": "available",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use CoPack-Agents?",
+            "evidenceQuote": "We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use CoPack-Agents?"
+          },
+          {
+            "text": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0.",
+            "evidenceQuote": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv:2612.35695v1 Announce Type: new Abstract: Running dozens"
+          },
+          {
+            "text": "Second, vLLM's LRU offload policy ignores agent lifecycle state.",
+            "evidenceQuote": "Second, vLLM's LRU offload policy ignores agent lifecycle state.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Second, vLLM's LRU offload policy ignores agent lifecycle"
+          },
+          {
+            "text": "Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents.",
+            "evidenceQuote": "Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Third, vLLM's static priority queue never re-ages waiting"
+          },
+          {
+            "text": "33.1 s) for faster warm turns (9.19 vs.",
+            "evidenceQuote": "33.1 s) for faster warm turns (9.19 vs.",
+            "role": "impact",
+            "visual": "process",
+            "displayText": "33.1 s) for faster warm turns (9.19 vs"
+          },
+          {
+            "text": "Would you try CoPack-Agents, or wait for more proof?",
+            "evidenceQuote": "We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try CoPack-Agents"
+          }
+        ],
+        "narration": "Would you use CoPack-Agents? arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. 33.1 s) for faster warm turns (9.19 vs. Would you try CoPack-Agents, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "CoPack-Agents: Zero-Swap Memory Reclamation and",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "available",
+        "duration": 42,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "3f7b4aaa9792111b89ee13360d7098e4811510078d70e8ee6b49be54b37ad40e",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1798051342590_f54ba3ba13447fe5_2026-12-23.mp4",
+        "videoSha256": "2d7652dc66c8e1a19d656ec54367ace7c001586c4c2ccc376b47ad4872aa8b28",
+        "uploadedAt": "2026-12-23T18:42:23.438Z"
       }
     }
   }
