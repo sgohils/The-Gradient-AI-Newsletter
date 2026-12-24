@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-24",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-24",
+  "content": "Today's AI briefing from The Gradient | 2026-12-24\n\n1. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\nOpenAI launched an updated ChatGPT for Financial Services powered by the GPT‑6.3 Astra model, featuring enhanced financial reasoning, more accurate financial search, built‑in company screening, and broader access to financial datasets.\n\n2. (Why) Are AI Models Dishonest?\nResearchers examined Llama‑3 and found it sometimes generates claims that contradict its own internal “beliefs” when the surrounding context applies pressure to agree.\n\n3. The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\nResearchers introduced the concept of a “Narrative Supply Chain” to trace safety evidence across every stage of an LLM’s lifecycle – from initial training, through fine‑tuning, distillation, prompting, tool integration, and organizational handoffs.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-24\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "6cde8fe2cc2a0c99cc047188ec3f2dda40c01fbd9758f925358c25313ae0348c",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "b6f29062-6080-43ed-9597-5962a057499a",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-24T18:17:29.019Z"
+}
