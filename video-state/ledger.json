@@ -2541,8 +2541,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.25603",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-17T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science. However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. Beyond configuring fine-tuning, there are critical machine learning methodological design decisions that existing low-code solutions do not address, such as selecting appropriate data splits, metrics, and optimization strategies. To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction. Operating through state-gated verification steps, the system automates data analysis, partitioning, metric selection, and baseline evaluation before routing to Supervised Fine-Tuning (SFT) or Automated Prompt Optimization (APO). We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Under stress testing with 150 adversarial simulated-user runs, built-in preconditions block unsound requests while response auditing cuts failures from 15% to 5%. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. Open models gain 11.7 percentage points on average and API-based models gain 7.5, matching human ML expert configurations in controlled sweeps. Taken together, these results in a simplified simulated environment show that verification-guided agents can outperform naive baselines and match human ML expert setups--establishing a foundation for scaling to more complex workflows and empowering domain experts to train effective models at scale.",
-        "summary": "**What happened:** Researchers introduced Model Specializer, an agentic system that orchestrates the entire fine‑tuning workflow—data curation, hyper‑parameter selection, evaluation, and deployment—through a low‑code interface. The platform abstracts away the complex ML decisions that normally require a data‑science team.\n\n**Why it matters:** High‑stakes fields such as biomedicine, law, and climate science rely on expert knowledge that existing fine‑tuning tools don’t expose. By empowering these experts to customize LLMs directly, Model Specializer could accelerate the creation of trustworthy, domain‑specific AI assistants and reduce reliance on scarce ML talent.\n\n**Key stats:** Early experiments across three domains (biomedical literature, legal contracts, climate reports) show the system can achieve comparable or slightly higher task performance than traditional fine‑tuning while cutting setup time from days to hours and eliminating the need for any ML code.\n\n**Source:** https://arxiv.org/abs/2612.25603"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-17T17:42:11.556Z",
       "platforms": {
@@ -2550,87 +2550,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "33115616-2edb-471c-a34b-4d87cb159321",
-          "request": {
-            "content": "Model Specializer: An Agentic System to Democratize LLM Fine-Tuning\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.25603\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-17\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797529373509_46fc243d38b4a212_2026-12-17.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Model Specializer: An Agentic System to",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-17T17:42:55.589Z",
           "postId": "6b241f2101e8a16da7a0c4b8",
           "postUrl": "https://www.youtube.com/watch?v=FBlSWl_8e3Y"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "Model Specializer: An Agentic System to",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Model Specializer?",
-            "evidenceQuote": "To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Model Specializer?"
-          },
-          {
-            "text": "arXiv cs.AI says However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models.",
-            "evidenceQuote": "However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv cs.AI says However"
-          },
-          {
-            "text": "arXiv cs.AI says it evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models.",
-            "evidenceQuote": "We evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "ArXiv cs.AI says it evaluate across 14 datasets"
-          },
-          {
-            "text": "Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs.",
-            "evidenceQuote": "Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Across 50 runs on 5 primary tasks"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.25603v1 Announce Type: new Abstract: Adapting large language models (LLMs) to specialized tasks can substantially improve their utility in high-stakes domains such as biomedicine, law, and climate science.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Model Specializer, or wait for more proof?",
-            "evidenceQuote": "To study whether an agentic system can make this process both accessible and methodologically sound, we developed Model Specializer, an agentic system that enables domain experts to specialize LLMs on their own data through natural language interaction.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Model Specializer"
-          }
-        ],
-        "narration": "Would you use Model Specializer? arXiv cs.AI says However, the domain experts best positioned to define these tasks typically lack the machine learning expertise to train and evaluate models. arXiv cs.AI says it evaluate across 14 datasets spanning biosciences, clinical medicine, online safety, and more, adapting both API-based and open-weight models. Across 50 runs on 5 primary tasks, the system improves held-out performance in 76% of runs. This source excerpt does not confirm public access. Would you try Model Specializer, or wait for more proof?"
       },
       "presentation": {
         "title": "Model Specializer: An Agentic System to",
@@ -3343,6 +3266,90 @@
         "publicUrl": "https://media.zernio.com/temp/1798051342590_f54ba3ba13447fe5_2026-12-23.mp4",
         "videoSha256": "2d7652dc66c8e1a19d656ec54367ace7c001586c4c2ccc376b47ad4872aa8b28",
         "uploadedAt": "2026-12-23T18:42:23.438Z"
+      }
+    },
+    "2026-12-24": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.37840",
+        "rank": 3,
+        "title": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+        "sourceUrl": "https://arxiv.org/abs/2612.37840",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-24T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
+        "summary": "**What happened:** Researchers introduced the concept of a “Narrative Supply Chain” to trace safety evidence across every stage of an LLM’s lifecycle – from initial training, through fine‑tuning, distillation, prompting, tool integration, and organizational handoffs.\n\n**Why it matters:** Safety claims are usually tied to a single model snapshot. When the model changes, those claims may no longer hold, risking unexpected behavior in downstream applications. By formalizing safety cases, provenance records, and change‑management practices, the paper aims to keep safety guarantees trustworthy throughout the model’s evolution.\n\n**Key stats:** • Identifies five critical transformation steps that can break safety provenance (fine‑tuning, distillation, prompting, tool integration, inter‑org handoffs). • Proposes a structured safety‑case framework to document evidence at each handoff.\n\n**Source:** https://arxiv.org/abs/2612.37840"
+      },
+      "selectedAt": "2026-12-24T18:20:09.676Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "004d9e2c-633a-4122-b79e-79503849bfc1"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Narrative Supply Chain: Scoping Behavioral Safety",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Narrative Supply Chain?",
+            "evidenceQuote": "We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Narrative Supply Chain?"
+          },
+          {
+            "text": "The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors.",
+            "evidenceQuote": "The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "The profile separates evidence applicability"
+          },
+          {
+            "text": "arXiv cs.AI says it evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
+            "evidenceQuote": "We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "ArXiv cs.AI says it evaluate it analytically"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Narrative Supply Chain, or wait for more proof?",
+            "evidenceQuote": "We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Narrative Supply Chain"
+          }
+        ],
+        "narration": "Would you use Narrative Supply Chain? The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. arXiv cs.AI says it evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact. This source excerpt does not confirm public access. Would you try Narrative Supply Chain, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Narrative Supply Chain: Scoping Behavioral Safety",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 38.25,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "834414769f88d67ee79a546fc0ae9e2c6db53005989ed7b758de6f43a8042f18",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1798136437586_d68611df54183e55_2026-12-24.mp4",
+        "videoSha256": "2d99a3fc7ecee3c66396608a2c3f7ea594d1222ffd8e050f2cec07c52309d9e2",
+        "uploadedAt": "2026-12-24T18:20:38.375Z"
       }
     }
   }
