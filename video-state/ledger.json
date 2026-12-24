@@ -3283,8 +3283,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "004d9e2c-633a-4122-b79e-79503849bfc1"
+          "status": "submitting",
+          "idempotencyKey": "004d9e2c-633a-4122-b79e-79503849bfc1",
+          "request": {
+            "content": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.37840\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-24\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1798136437586_d68611df54183e55_2026-12-24.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Narrative Supply Chain: Scoping Behavioral Safety",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-24T18:20:39.746Z"
         }
       },
       "script": {
