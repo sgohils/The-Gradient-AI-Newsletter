@@ -3246,8 +3246,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "efc634be-8bff-4209-aa00-79a9f37b810d"
+          "status": "submitting",
+          "idempotencyKey": "efc634be-8bff-4209-aa00-79a9f37b810d",
+          "request": {
+            "content": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.39937\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-25\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1798222978397_4681ad117edc888d_2026-12-25.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Policy-Driven Automated Red-Teaming Framework for",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-25T18:23:00.438Z"
         }
       },
       "script": {
