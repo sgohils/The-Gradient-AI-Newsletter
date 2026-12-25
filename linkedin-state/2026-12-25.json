@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-25",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-25",
+  "content": "Today's AI briefing from The Gradient | 2026-12-25\n\n1. BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)\nResearchers released BV‑SALA, an open‑core SDK and gateway that embeds proven optimization techniques while tracking usage across distinct billable categories.\n\n2. A Policy-Driven Automated Red-Teaming Framework for Large Language Models\nThe authors introduced the Policy‑driven Automated Red‑teaming Framework (PARF), a systematic approach that breaks red‑team testing into four distinct stages—objective generation, prompt generation, attack construction, and response assessment. Each existing method can be mapped to one of these stages, enabling clear…\n\n3. Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait\nThe team instructed Qwen3‑4B and Llama‑3.2‑3B to “love” one of 28 different animals. The models were then asked to continue lists of three‑digit numbers. Surprisingly, the magnitude of the numbers correlated with the animal’s weight—the heavier the animal, the larger the numbers produced.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-25\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "c4f47e37b698ea097a7158a3fe2adbb3d4a4b71a79606db6c730f1c963e259e8",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "b2a4a0a5-9a5c-4600-8431-5a8bdf53efec",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-25T18:19:06.212Z"
+}
