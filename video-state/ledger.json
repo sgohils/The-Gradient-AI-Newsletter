@@ -2581,8 +2581,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.27408",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-18T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On MedDialogRubrics, EviMem achieves a diagnostic Accuracy of 61.87%, outperforming Raw Experience by 5.80 percentage points. In an independent accumulation analysis, Accuracy increases from 52.3% with 250 Source cases to 57.2% with 1,000 Source cases, indicating an overall improvement as qualified experience accumulates. These findings support cross-patient outcome qualification as a practical step toward evidence-governed experience reuse.",
-        "summary": "**What happened:** A team introduced EviMem (Empirically Informed Experience Memory), a design that separates raw encounter data from validated clinical evidence for self‑evolving LLM medical agents.\n\n**Why it matters:** Without evidence‑grounded memory, AI doctors could propagate unchecked biases or errors across patients, undermining safety and trust.\n\n**Key stats:** • 1 novel memory architecture (EviMem) proposed\n• Paper is a new arXiv pre‑print (v1) – no experimental results reported yet\n• Focus on three design pillars: empirical grounding, authority attribution, and retrieval control\n\n**Source:** https://arxiv.org/abs/2612.27408"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-18T17:25:33.331Z",
       "platforms": {
@@ -2590,87 +2590,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "f8202bc2-0c08-478b-b4f6-43ac82701379",
-          "request": {
-            "content": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.27408\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-18\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797614771776_af2a78a350b82868_2026-12-18.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Experience Is Not Evidence: Toward",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-18T17:26:14.367Z",
           "postId": "6b256cb7afa966260476dead",
           "postUrl": "https://www.youtube.com/watch?v=LJlrXqoN06o"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Experience Is Not Evidence: Toward",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Experience Is Not Evidence?",
-            "evidenceQuote": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Experience Is Not Evidence?"
-          },
-          {
-            "text": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.",
-            "evidenceQuote": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical"
-          },
-          {
-            "text": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
-            "evidenceQuote": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Be stored or retrieved"
-          },
-          {
-            "text": "Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases.",
-            "evidenceQuote": "Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Each candidate is evaluated by comparing diagnostic outcomes"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Experience Is Not Evidence, or wait for more proof?",
-            "evidenceQuote": "Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Experience Is Not Evidence"
-          }
-        ],
-        "narration": "Would you use Experience Is Not Evidence? arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. This source excerpt does not confirm public access. Would you try Experience Is Not Evidence, or wait for more proof?"
       },
       "presentation": {
         "title": "Experience Is Not Evidence: Toward",
@@ -2698,7 +2621,7 @@
         "sourceUrl": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
         "sourceName": "Ars Technica AI",
         "publishedAt": "2026-12-18T17:23:52.000Z",
-        "sourceExcerpt": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
+        "sourceExcerpt": "",
         "summary": ""
       },
       "selectedAt": "2026-12-19T16:33:17.487Z",
@@ -2707,80 +2630,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "0f12165d-c80b-463e-865f-e63b2d8acab5",
-          "request": {
-            "content": "A new era of meaner, stealthier payment card skimming attacks is dawning\n\nSource: Ars Technica AI\nhttps://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-19\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797698030863_c8b65011e3f2006f_2026-12-19.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "New era of meaner, stealthier payment card",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-19T16:33:52.961Z",
           "postId": "6b26b1f27c58729299459177",
           "postUrl": "https://www.youtube.com/watch?v=TQ-KmQ5SM_Y"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "workflow",
-        "workingTitle": "New era of meaner, stealthier payment card",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use New era of meaner,?",
-            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use New era of meaner,?"
-          },
-          {
-            "text": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.",
-            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "That document card-stealing infections on more than 100"
-          },
-          {
-            "text": "The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended.",
-            "evidenceQuote": "The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "-URI, which used a test payment card"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try New era of meaner,, or wait for more proof?",
-            "evidenceQuote": "Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. Sites hit most recently include lowes.com, spectrum.com, and vevor.com, according to a report published on Thursday by security firm InfoHawk. Payment card-processing files on all three sites—which collectively had 77 million visitors in November—were altered to include code that steals credit card details, or loads code that does so, as soon as customers enter them. The files on the Lowe’s and Vevor sites were altered through compromises of the sites themselves. The file alteration for Spectrum was the result of a compromise of an outside supplier. The security firm said seven other sites were compromised in similar ways. AI is changing the economics of skimmer attacks Regardless of the infection method, the altered files caused payment card details entered during purchases to be sent to attackers. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. Read full article Comments",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try New era of meaner"
-          }
-        ],
-        "narration": "Would you use New era of meaner,? Credit card skimmer attacks on e-commerce sites are back in a big way, according to recent reports that document card-stealing infections on more than 100 popular properties since September. The attack on the Lowe’s site was also independently reported by Report-URI, which used a test payment card in a transaction to confirm the data exfiltration worked as intended. This source excerpt does not confirm public access. Would you try New era of meaner,, or wait for more proof?"
       },
       "presentation": {
         "title": "New era of meaner, stealthier payment card",
@@ -3376,6 +3229,97 @@
         "publicUrl": "https://media.zernio.com/temp/1798136437586_d68611df54183e55_2026-12-24.mp4",
         "videoSha256": "2d99a3fc7ecee3c66396608a2c3f7ea594d1222ffd8e050f2cec07c52309d9e2",
         "uploadedAt": "2026-12-24T18:20:38.375Z"
+      }
+    },
+    "2026-12-25": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.39937",
+        "rank": 2,
+        "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
+        "sourceUrl": "https://arxiv.org/abs/2612.39937",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-25T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
+        "summary": "**What happened:** The authors introduced the Policy‑driven Automated Red‑teaming Framework (PARF), a systematic approach that breaks red‑team testing into four distinct stages—objective generation, prompt generation, attack construction, and response assessment. Each existing method can be mapped to one of these stages, enabling clear comparisons.\n\n**Why it matters:** By covering the entire pipeline from safety policy to attack evaluation, PARF eliminates gaps that have made safety testing fragmented and hard to benchmark. This unified view helps researchers identify weaknesses, improve defenses, and accelerate trustworthy LLM deployment.\n\n**Key stats:**\n- Four defined stages of automated red‑teaming.\n- Provides a common taxonomy for evaluating and comparing safety‑testing methods.\n- Aims to standardize reporting across the field, facilitating reproducibility.\n\n**Source:** https://arxiv.org/abs/2612.39937"
+      },
+      "selectedAt": "2026-12-25T18:22:26.441Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "efc634be-8bff-4209-aa00-79a9f37b810d"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Policy-Driven Automated Red-Teaming Framework for",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Policy-Driven Automated Red-Teaming Framework?",
+            "evidenceQuote": "We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Policy-Driven Automated Red-Teaming Framework?"
+          },
+          {
+            "text": "arXiv cs.AI says it compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models.",
+            "evidenceQuote": "We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "ArXiv cs.AI says it compare seven generation configurations"
+          },
+          {
+            "text": "arXiv cs.AI says it measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately.",
+            "evidenceQuote": "We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Target-side tokens separately"
+          },
+          {
+            "text": "Starting from objectives instead of the policy gives a more diverse prompt pool.",
+            "evidenceQuote": "Starting from objectives instead of the policy gives a more diverse prompt pool.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Starting from objectives instead of the policy gives"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Policy-Driven Automated Red-Teaming Framework, or wait for more proof?",
+            "evidenceQuote": "We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Policy-Driven Automated Red-Teaming Framework"
+          }
+        ],
+        "narration": "Would you use Policy-Driven Automated Red-Teaming Framework? arXiv cs.AI says it compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. arXiv cs.AI says it measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. This source excerpt does not confirm public access. Would you try Policy-Driven Automated Red-Teaming Framework, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Policy-Driven Automated Red-Teaming Framework for",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 39.075,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "3fcbcce8340cb3427e3818892e461e0af8d11965afe9b19030ee87f694ff99a0",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1798222978397_4681ad117edc888d_2026-12-25.mp4",
+        "videoSha256": "0c61caa5f8a3fab210d01a1870cf0d591bc93d1df6eebe9f1eb5340f029cbce3",
+        "uploadedAt": "2026-12-25T18:22:59.170Z"
       }
     }
   }
