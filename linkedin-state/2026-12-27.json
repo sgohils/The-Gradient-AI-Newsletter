@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-27",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-27",
+  "content": "Today's AI briefing from The Gradient | 2026-12-27\n\n1. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra\nOpenAI rolled out a new version of ChatGPT for Financial Services powered by the GPT‑6.3 Astra model. The upgrade adds stronger financial reasoning, more accurate financial search, built‑in company screening utilities, and access to expanded financial datasets.\n\n2. 70 of our most helpful tips and prompts of 2026\nGoogle published a curated list of 70 of its most helpful AI tips and prompts across Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and other services.\n\n3. GPT-Ada helps physicists make progress on decades-old problems\nPhysicists published two preprints describing how they used GPT‑Ada to model an accelerating universe and to advance real‑time simulations of the Standard Model.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-27\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "0bf83a5c489457db11420fd8a929e825831a3bd985a093d9999191957d67ea7a",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "6566a122-d99c-415a-8942-261b31714949",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-27T17:47:37.989Z"
+}
