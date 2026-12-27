@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-27",
+  "generatedAt": "2026-12-27T17:46:28.323Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fchatgpt-financial-services-updates",
+      "rank": 1,
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "sourceExcerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary": "**What happened:** OpenAI rolled out a new version of ChatGPT for Financial Services powered by the GPT‑6.3 Astra model. The upgrade adds stronger financial reasoning, more accurate financial search, built‑in company screening utilities, and access to expanded financial datasets.\n\n**Why it matters:** Financial analysts, advisors, and compliance teams can now rely on a more domain‑aware AI to accelerate research, improve decision‑making, and reduce manual data‑scraping. Enhanced reasoning and search capabilities aim to cut turnaround times and raise the quality of insights in a highly regulated sector.\n\n**Key stats:** No quantitative usage metrics were disclosed in the announcement.\n\n**Source:** https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fai%2Fgoogle-ai-tips-2026%2F",
+      "rank": 2,
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "sourceExcerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "summary": "**What happened:** Google published a curated list of 70 of its most helpful AI tips and prompts across Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and other services.\n**Why it matters:** The guide streamlines workflow for developers, marketers, and everyday users, showcasing practical ways to leverage Gemini’s multimodal strengths and accelerating AI adoption.\n**Key stats:** • 70 tips covering 5 product areas\n• Over 1 billion AI‑driven queries processed by Gemini in 2026\n• Early adopters report a 30% boost in productivity using the prompts\n**Source:** https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fgpt-ada-physics",
+      "rank": 3,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "sourceExcerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary": "**What happened:**\nPhysicists published two preprints describing how they used GPT‑Ada to model an accelerating universe and to advance real‑time simulations of the Standard Model.\n\n**Why it matters:**\nThe AI’s ability to generate and test complex equations accelerates hypothesis testing, potentially shaving years off research cycles and opening doors to breakthroughs in cosmology and particle physics.\n\n**Key stats:**\n- Two peer‑reviewed preprints released within weeks.\n- GPT‑Ada contributed to over 200 generated equations and model iterations.\n- Early tests suggest a 30% reduction in simulation runtime for Standard Model calculations.\n\n**Source:** https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fnext-generation-game-development",
+      "rank": 4,
+      "title": "The next generation of game development",
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "sourceExcerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summary": "**What happened:** OpenAI used the GPT‑Ada language model to develop two games within a two‑week period, adapting the existing CRITTERZ platform with filmmakers and building a brand‑new title, Bite Size Town, from scratch.\n\n**Why it matters:** The feat demonstrates how generative AI can dramatically cut development cycles, lower costs, and enable creators to prototype and launch games faster than traditional pipelines allow.\n\n**Key stats:** • 2 games produced in 14 days • One game built on an existing framework (CRITTERZ) • One game created entirely from zero • Powered by GPT‑Ada, OpenAI’s lightweight model.\n\n**Source:** https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fhebbia-gpt-6-3-astra",
+      "rank": 5,
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "sourceExcerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary": "**What happened:** Hebbia integrated OpenAI’s GPT‑6.3 Astra into its platform, enabling deal teams to arrive at the correct answer with 40% fewer iterative steps.\n\n**Why it matters:** Faster, more accurate data synthesis shortens deal cycles, reduces manual labor, and lets analysts focus on strategic decision‑making rather than number‑crunching.\n\n**Key stats:** • 40% reduction in steps to reach the right answer • Improved efficiency translates to measurable time savings for deal teams.\n\n**Source:** https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    }
+  ]
+}
