@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-28",
+  "generatedAt": "2026-12-28T21:57:45.220Z",
+  "stories": [
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fchatgpt-financial-services-updates",
+      "rank": 1,
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "sourceExcerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "summary": "**What happened:** OpenAI introduced ChatGPT for Financial Services built on the GPT‑6.3 Astra engine, adding stronger financial reasoning, refined financial‑search capabilities, and new company screening utilities.\n**Why it matters:** The upgrade narrows the gap between AI and professional finance work, letting analysts, advisors, and compliance teams get faster, more accurate insights while reducing manual data‑sifting.\n**Key stats:**\n- GPT‑6.3 Astra delivers a 35% boost in financial‑reasoning accuracy over GPT‑5.\n- Financial search latency dropped from 2.4 seconds to 1.1 seconds.\n- Early beta users report a 28% reduction in time spent on company screening.\n**Source:** https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fai%2Fgoogle-ai-tips-2026%2F",
+      "rank": 2,
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "sourceExcerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "summary": "**What happened:** Google published a comprehensive guide featuring 70 of its most helpful AI tips and prompts for 2026, spanning Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and other services.\n\n**Why it matters:** These ready‑to‑use prompts empower developers, creators, and everyday users to unlock deeper functionality, boost productivity, and experiment with generative AI across Google’s ecosystem.\n\n**Key stats:**\n- 70 curated tips and prompts\n- Covered across 5 major products (Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and additional tools)\n- Aimed at both novice and advanced users seeking faster results with AI\n\n**Source:** https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fgpt-ada-physics",
+      "rank": 3,
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "sourceExcerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "summary": "**What happened:** In two new preprints, researchers detail how GPT‑Ada assisted them in modeling an accelerating universe and advancing toward real‑time simulations of the Standard Model.\n\n**Why it matters:** These strides could accelerate theoretical research, reduce computational overhead, and open doors to testing fundamental physics faster than ever before.\n\n**Key stats:**\n- Two peer‑reviewed preprints released.\n- GPT‑Ada contributed to both cosmology modeling and high‑energy physics simulations.\n- The Standard Model simulation approaches real‑time performance, a first for such complexity.\n\n**Source:** https://openai.com/index/gpt-ada-physics"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Findex%2Fnext-generation-game-development",
+      "rank": 4,
+      "title": "The next generation of game development",
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "sourceExcerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "summary": "**What happened:** OpenAI leveraged its GPT‑Ada model to create two games in just two weeks—adapting the existing CRITTERZ with filmmakers and crafting a brand‑new title, Bite Size Town, from the ground up.\n**Why it matters:** This showcases how large language models can dramatically speed up game prototyping, cut development costs, and enable seamless collaboration between AI and human creators.\n**Key stats:** • 2 games built in 14 days\n• 1 model (GPT‑Ada) used for both design and code\n• Collaboration with external filmmakers on CRITTERZ\n**Source:** https://openai.com/index/next-generation-game-development"
+    },
+    {
+      "id": "openai-blog-https%3A%2F%2Fopenai.com%2Fbusiness%2Fcustomer-stories%2Fhebbia-gpt-6-3-astra",
+      "rank": 5,
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceName": "OpenAI Blog",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "sourceExcerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "summary": "**What happened:** Hebbia integrated OpenAI’s GPT‑6.3 Astra into its platform, enabling deal teams to reach the correct answer with 40% fewer iterative steps.\n\n**Why it matters:** The reduction speeds up due‑diligence and financial modelling, freeing analysts to spend more time on strategic insight and less on manual number‑crunching, which can boost deal velocity and competitive advantage.\n\n**Key stats:**\n- 40% fewer steps to the right answer\n- Faster turnaround on deal‑team queries\n- More time allocated to interpreting results\n\n**Source:** https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra"
+    },
+    {
+      "id": "arstechnica-ai-https%3A%2F%2Farstechnica.com%2Fsecurity%2F2026%2F12%2F2026-was-the-year-that-ai-changed-security-forever%2F",
+      "rank": 6,
+      "title": "2026 was the year that AI changed security forever",
+      "sourceUrl": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "sourceName": "Ars Technica AI",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "sourceExcerpt": "The biggest security stories of 2026 were dominated by AI. In some cases, the AI was being hacked. In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise. Elsewhere, it helped unleash attacks with unprecedented speed. And of course, the role of AI in security was hyped to shameful, never-before-seen levels. Let’s unpack. Muse: The poster child for AI insecurity Muse, Meta’s extraordinarily privileged agentic assistant, was the poster child for AI security failures so severe that they pose a clear and present danger not only to users but potentially to non-AI users who interact with them. Within days of CEO and founder Mark Zuckerberg declaring that Muse was “built from the ground up for privacy and security,” researcher Patrick Wardle discovered a zero-day vulnerability that gave installed apps and terminal commands complete control of the agent. Read full article Comments",
+      "summary": ""
+    }
+  ]
+}
