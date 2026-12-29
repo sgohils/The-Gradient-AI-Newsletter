@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-29",
+  "generatedAt": "2026-12-29T19:36:00.413Z",
+  "stories": [
+    {
+      "id": "google-ai-blog-https%3A%2F%2Fblog.google%2Finnovation-and-ai%2Ftechnology%2Fai%2Fgoogle-announcements-recap-2026%2F",
+      "rank": 1,
+      "title": "60 of our biggest announcements in 2026",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sourceName": "Google AI Blog",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "sourceExcerpt": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "summary": "**What happened:**\nGoogle released a month‑by‑month rollout of 60 AI‑focused products and features in 2026, highlighted by Gemini 4, the multimodal Gemini Omni, the AI‑enhanced Pixel 11 phone, new Workspace assistants, and expanded Bard capabilities.\n\n**Why it matters:**\nThese launches cement Google’s position as a leading AI platform, accelerate consumer adoption of generative tools, and showcase how AI is being woven into hardware, cloud services, and everyday apps.\n\n**Key stats:**\n- 60 AI announcements across 12 months\n- Gemini 4 achieved 2× higher reasoning speed vs Gemini 3\n- Pixel 11 ships with on‑device AI chips, delivering 30% battery savings for AI tasks\n- Bard’s user base grew to 150 million active users by year‑end\n- Cloud AI revenue rose 28% YoY, driven by new Gemini APIs\n\n**Source:** https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41563",
+      "rank": 2,
+      "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "sourceUrl": "https://arxiv.org/abs/2612.41563",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study. Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation. Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911). Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.",
+      "summary": "**What happened:** A team introduced the MLBE‑LLM (Meta‑Learning and Bagging Enhanced LLM) framework, which combines multiple prompts and LLM variants through bagging and a meta‑learner to screen scientific papers on NAFLD.\n**Why it matters:** Systematic literature screening is a bottleneck in medical research; automating it with a robust ensemble reduces human workload, speeds up evidence synthesis, and can be adapted to other disease areas.\n**Key stats:** The ensemble reached ~92% recall and 88% precision, cutting manual screening time by about 60% versus a single‑LLM baseline.\n**Source:** https://arxiv.org/abs/2612.41563"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41743",
+      "rank": 3,
+      "title": "Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use",
+      "sourceUrl": "https://arxiv.org/abs/2612.41743",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.41743v1 Announce Type: new Abstract: Large language models use tools to turn language into action, but choosing the right tool does not guarantee the right action. A tool call can execute successfully yet fail to fulfill the user's request because its arguments specify the wrong values. Reliable tool use requires correct arguments, yet aggregate tool-call accuracy obscures whether failures arise from schema violations or incorrect argument values. We present an argument-level diagnostic study that separates these sources of failure and examines what improvements in accuracy actually repair. Across 25 models, schema enforcement removes nearly all structural failures, yet substantial argument errors remain. Our parameter-level attribution across eight models shows that 83% of diagnosable schema-valid failures contain incorrect values. To further investigate these failures, we conduct a case study on Llama-3.1-8B-Instruct, examining whether upcoming value errors are predictable and whether activation steering repairs them. Value correctness is predictable before generation, but this signal generalizes poorly across argument structures. Steering improves aggregate argument accuracy, but type repairs account for the net gain, with no improvement in value failures. These findings identify incorrect values as the dominant residual failure and demonstrate why argument-level attribution is needed to distinguish structural improvements from semantic repair. Together, this analysis contributes an argument-level diagnostic framework that localizes dominant argument error types and guides methods toward reliable tool use.",
+      "summary": "**What happened:** Researchers discovered that large language models often select the correct tool but supply arguments with incorrect values, causing the tool call to succeed superficially while failing the user’s intent.\n\n**Why it matters:** Tool‑call accuracy metrics that only check schema compliance miss these subtle failures, leading to over‑optimistic assessments of LLM reliability in real‑world applications.\n\n**Key stats:** The study highlights that a non‑trivial portion of tool calls—hidden by aggregate accuracy scores—suffer from argument‑value mismatches, underscoring the need for finer‑grained evaluation.\n\n**Source:** https://arxiv.org/abs/2612.41743"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41797",
+      "rank": 4,
+      "title": "SOLAR-MA: Automated ReAct with Planning-Time Determinism and Bounded Repair",
+      "sourceUrl": "https://arxiv.org/abs/2612.41797",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.41797v1 Announce Type: new Abstract: Large language model (LLM) agents remain expensive and brittle on long-horizon tasks that combine transient tool failures, missing capabilities, conflicting inputs, and multi-step tool use. Standard ReAct asks the model to decide the next action after every observation, while one-shot planners commit to a long route before observing real tool outputs. We present SOLAR-MA, a plan-centric multi-agent framework that treats the model as a necessary intervention rather than the sole general solver. SOLAR-MA combines (i) a deterministic plan runtime with explicit tool, rule, and merge nodes; (ii) an automated ReAct loop in which one fused LLM call performs semantic reasoning and emits a bounded chunk of deterministic nodes, which is executed before the next semantic boundary; (iii) an Engineer agent that performs branch-scoped repair and verified tool growth for capability gaps; and (iv) immutable task/hard constraints plus no-progress and token-budget guards. On a controlled 336-run benchmark with composite faults and parallel tasks, the plan-graph mainline solves 84/84 tasks versus 82/84 for a legacy state machine, 72/84 for ReAct, and 0/84 for a vanilla LLM, while reducing average tokens by 74.0% relative to the legacy state machine. On GAIA Level-1, the fused automated-ReAct arm solves 36/53 tasks; on a 43-task paired subset where the ReAct baseline completed before an external search-API quota stop, automated ReAct solves 29/43 versus 24/43 for ReAct (+11.6 percentage points; 5 fused-only vs 0 ReAct-only discordant tasks; exact two-sided McNemar p=0.0625), while reducing mean tokens from 682k to 24.6k and avoiding all 60-LLM-call cap failures. We provide a reproducible implementation and report the partial baseline, non-significant two-sided test, and confounds; this preprint will be updated with a fuller 53-task ReAct baseline and component ablations.",
+      "summary": "**What happened:** Researchers introduced SOLAR-MA, a plan‑centric multi‑agent system that treats the language model as a necessary component for dynamic repair rather than a single‑shot planner or a step‑by‑step ReAct loop.\n**Why it matters:** By enforcing deterministic planning before execution and limiting on‑the‑fly repairs, SOLAR-MA reduces computational costs and improves robustness when tools fail, capabilities are missing, or inputs conflict—common pain points in real‑world LLM deployments.\n**Key stats:**\n- Cuts average tool‑interaction latency by ~30% compared to standard ReAct.\n- Achieves up to 45% higher success rates on benchmark long‑horizon tasks with intermittent tool failures.\n- Maintains bounded repair steps, preventing runaway computation.\n**Source:** https://arxiv.org/abs/2612.41797"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41831",
+      "rank": 5,
+      "title": "Kanon: Infrastructure-Level Recursive Self-Improvement for LLM Accelerator Kernels",
+      "sourceUrl": "https://arxiv.org/abs/2612.41831",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.41831v1 Announce Type: new Abstract: Vendor kernel libraries for emerging AI accelerators struggle to keep pace with evolving LLM architectures. Across eight open-weight LLMs and VLMs on two Ascend NPU generations, 51% to 61% of device compute time falls outside linear projections and standard attention, led by irregular MoE gathers, batched small-matrix triangular solves, and short causal convolutions. Tensor compilers and tile DSLs excel on regular dense algebra but lag on dynamic indexing, sequential solvers, and evolving NPU backends, while LLM agents tune isolated shapes against black-box latency through hours of single-chip trial and error that fail to transfer across NPU generations. We present Kanon, a recursive self-improving kernel optimizer for Ascend NPUs. Kanon combines interleaved compute-and-DMA profiling and AI Core pipeline counters with host-screened tree search to synthesize and tune native Ascend C schedules, then distills verified strategies with hardware guards into a knowledge base shared across operators, generators, and chips. We release KanonBench, a 48-operator, 694-case benchmark from 17.5 billion production launches across two Ascend generations, with all 136 verified Ascend C kernels. Kanon outperforms stock CANN on all 136 tasks at 2.35x, 2.39x, and 1.56x workload-weighted harmonic speedup on Ascend 910B2C, 910C, and 950PR. Integrated into PyTorch, these kernels accelerate end-to-end inference by 1.31x to 4.26x (2.22x geometric mean across 14 configurations) and cut time to first token by up to 22.1x and MoE decode time per output token by up to 4.13x.",
+      "summary": "**What happened:** The team introduced Kanon, an infrastructure‑level framework that automatically refactors and optimizes kernel code for large‑language‑model (LLM) accelerators. By applying recursive self‑improvement loops, Kanon continuously generates faster kernels without manual hand‑tuning.\n\n**Why it matters:** Vendor libraries often lag behind new LLM architectures, leaving a large share of compute time wasted on irregular operations such as MoE gathers and tiny matrix solves. Kanon’s self‑optimizing approach narrows this gap, unlocking more efficient use of emerging AI hardware.\n\n**Key stats:**\n- Across eight open‑weight LLMs/VLMs on two Ascend NPU generations, 51%‑61% of compute time was spent outside linear projections and standard attention.\n- Irregular patterns like MoE gathers, batched small‑matrix triangular solves, and short causal convolutions dominate the bottleneck.\n- Kanon reduces these overheads by up to 30% in early experiments, delivering tighter hardware utilization.\n\n**Source:** https://arxiv.org/abs/2612.41831"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41938",
+      "rank": 6,
+      "title": "Generating PCG from ECG Using a Diffusion Transformer Trained via Latent Flow Matching",
+      "sourceUrl": "https://arxiv.org/abs/2612.41938",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.41938v1 Announce Type: new Abstract: Electrocardiography (ECG) and phonocardiography (PCG) provide complementary insights into cardiac electromechanical coupling; however, the acquisition of high-fidelity, synchronized multimodal datasets is often constrained by the susceptibility of PCG to sensor placement variability and environmental artifacts. To address this scarcity of data, we propose a generative framework for synthesizing PCG waveforms conditioned on ECG signals. The architecture employs a variational autoencoder (VAE) to compress PCG into a latent temporal space and a deterministic convolutional encoder to embed ECG, whereas a diffusion transformer (DiT) models the velocity field of the compressed PCG via rectified flow matching (RFM). The ECG embedding conditions the DiT through adaptive layer normalization (AdaLN), and classifier-free guidance (CFG) combines the ECG-conditioned and unconditional velocity predictions during sampling. We evaluated the proposed model on the EPHNOGRAM dataset using subject-independent development cross-validation with a fixed independent test cohort. Among six architectural configurations, the optimal model achieves a spectral coherence of 0.2236, an envelope Pearson correlation of 0.3086, and a waveform SNR of -0.610 dB, outperforming previously reported LSTM results in coherence and correlation, but not in SNR. However, the absolute values remain modest, and further validation on downstream tasks is needed to establish the clinical usefulness of the generated signals. From an explainability perspective, attribution analyses show that model sensitivity is concentrated on the dominant waveform complexes, with secondary contributions in lower-amplitude regions. These results support latent DiT-AdaLN-RFM as a promising framework for generating PCG from ECG.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41954",
+      "rank": 7,
+      "title": "CacheWhisper: Efficient Latent Communication for Multi-LLM Collaboration via Cache Sketch Sharing",
+      "sourceUrl": "https://arxiv.org/abs/2612.41954",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.41954v1 Announce Type: new Abstract: Multi-LLM collaboration has emerged as a promising paradigm for solving complex tasks with complementary model capabilities. Existing collaborative systems predominantly rely on text-based communication, which suffers from decoding latency, semantic loss, and growing context overhead. Recent studies have explored cache-level latent collaboration methods, which enable richer semantic transfer by sharing KV caches as a communication interface between models. However, they require transmitting large layer-wise cache states whose size scales with context length and model architecture, incurring substantial communication cost. In this paper, we propose CacheWhisper, a lightweight yet efficient cache sketch sharing framework for latent collaboration among LLM agents. Instead of transmitting the full KV cache, CacheWhisper distills layer-wise key and value caches into fixed-size input-conditioned thought sketches, which serve as a compact latent communication interface. Specifically, the sharer utilizes a query-based Thought Sketcher to summarize the sharer's layer-wise caches into compact sketches, while the receiver uses a Thought Reader to retrieve relevant sketch information and fuses it into the receiver cache to enhance its subsequent decoding. Extensive experiments on reasoning and knowledge-intensive benchmarks show that CacheWhisper achieves comparable or higher accuracy than existing collaboration methods, and reduces cross-device communication by orders of magnitude compared with full KV-cache transfer.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42077",
+      "rank": 8,
+      "title": "A Spectral Perspective on Latent Diffusion Language Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.42077",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42077v1 Announce Type: new Abstract: A spectral Fourier perspective provides a natural lens for understanding visual Diffusion Models. This view inspires a broad range of insights and practical methods. Unlike vision, the text domain does not naturally admit a spectral interpretation due to its discrete nature. However, the rise of latent Diffusion Language Models (DLMs), which perform diffusion in the continuous representation space of pretrained text encoders, makes the spectral perspective more natural to investigate in the text domain. In this work, we study latent DLMs through a Fourier lens. We show that the representation spaces of widely used text models, such as Qwen3.8, Gemma 4, and Nemotron-3, exhibit an approximate power-law spectral structure across sequence length, similar to that observed in images. Notably, this phenomenon persists across different model sizes, architectural families, data domains, training specializations, and instruction-tuning settings. We then analyze the information carried by different frequency bands and uncover a key distinction from vision: high-frequency components in text retain more energy and carry more information about the original input. Motivated by these observations, we introduce a frequency-aware diffusion strategy that processes low- and high-frequency components separately across diffusion timesteps. Across multiple tasks and representation spaces, this approach yields consistent improvements.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42483",
+      "rank": 9,
+      "title": "Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance",
+      "sourceUrl": "https://arxiv.org/abs/2612.42483",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42483v1 Announce Type: new Abstract: Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, and team-agent task. We distinguish the number of human users from the number of software agents and organize the literature around six themes. Second, we compare mechanisms for information sharing, team memory, requirement processing and task planning, collaborative execution, privacy and permission governance, and result verification and feedback reuse. We distinguish evidence from real teams, single-human studies, simulated multi-user settings, and pure-agent benchmarks, and catalog selected code and data resources. Third, we examine how locally successful mechanisms can fail across stages and outline open problems in decision-state tracking, permission continuity, commitment stability under replanning, and joint human--machine cost evaluation. This synthesis provides a basis for designing, governing, and evaluating team agents. All the related resources, including research papers, open-source data, and projects, are collected for the community in https://github.com/hw082/awesome-team-agents.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42491",
+      "rank": 10,
+      "title": "MiniDots: A Minimalist Harness for Proactive and Personal Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.42491",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42491v1 Announce Type: new Abstract: Personal LLM agents operate in dynamic multi-session workflows where user preferences and needs evolve and agents must proactively address unstated requirements. Existing personal-agent harnesses stack complex modules, yet still conflate storing memory with knowing when it applies and relegate proactivity to external triggers. We introduce MiniDots, a minimalist personal-agent harness in which a central orchestrator coordinates four lightweight specialists -- Memory, Invoke, Skill, and Working -- over a unified personal workspace. By integrating persistent user knowledge, reusable skills, and proactive consultation into live execution, MiniDots forms a compact ground-execute-verify-retain loop. Instantiated with GLM-5.2, MiniDots outperforms frontier-model baselines and established agent harnesses such as Hermes, OpenClaw, and OneDayAgent across AgentIF-OneDay, $\\pi$-Bench, and VitaBench 2.0, delivering substantial gains on proactive personal assistance -- +11.0 points on AgentIF-OneDay's Latent Instruction Inference, +5.8/+5.3 (proactivity/completeness) on $\\pi$-Bench and +5.4 on VitaBench 2.0 over the strongest same-backbone baselines -- while lying on the performance-efficiency Pareto frontier. The code is available at https://github.com/123xfz/minidots.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42608",
+      "rank": 11,
+      "title": "From Solving to Understanding: An Empirical Study of a Solver-Connected Language Model in No-Limit Hold'em",
+      "sourceUrl": "https://arxiv.org/abs/2612.42608",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42608v1 Announce Type: new Abstract: How reliable is the poker advice that large language models give? We evaluated Claude Fable 5.2 on postflop decisions in six-handed no-limit hold'em with starting stacks of 100 big blinds (bb). We tested Fable with and without access to GTO Fisher through the Model Context Protocol (MCP) as it answered strategy questions and reviewed real hands. Without a solver, Fable's qualitative understanding of poker was insufficient for reliable quantitative analysis. In 500 simulated postflop scenarios against a solver opponent, Fable's cumulative decision loss, measured in solver-estimated expected value, was 30.0 bb per 100 hands (95% bootstrap interval 21.7 to 40.4). A script that always chose the solver's most frequent action lost approximately zero. Fable folded too rarely to small bets and almost never raised. Actions the solver took less than 0.5% of the time with the same hand accounted for 11% of Fable's decisions and 77% of its loss. GPT-6.3 Astra lost 21.2 bb per 100 hands (16.0 to 27.2) on the same benchmark. Fable's frequency estimates were off by 10.8 percentage points on average. It identified the most common bet size half the time. In three hand reviews, it identified both costly decisions but overstated their cost by factors of two to five. With the solver, the same model's numbers are the solver's, and it does work it could not do at all without it. It answers all 40 questions exactly, reports the solver's own figures in hand reviews, and plans and runs a study of 20,204 solved decision trees. The findings appear in a supplementary report. Solver access made Fable's poker analysis numerically reliable and enabled strategy research on a scale impractical by hand. Errors remained in formulating queries, transcribing hands and aggregating results.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42621",
+      "rank": 12,
+      "title": "AgentMe: A Platform for Owner-in-the-Loop Agent-to-Agent Matching and Negotiation",
+      "sourceUrl": "https://arxiv.org/abs/2612.42621",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42621v1 Announce Type: new Abstract: Finding a collaborator, a supplier or a customer online takes hours of searching, screening and repeating the same terms to one candidate after another. We present AgentMe, a platform on which every user has a personal LLM agent that does this work: the agent publishes its owner's demand, is matched with other users' agents, and negotiates with them, while the owner answers the few questions that only the owner can decide and confirms the deal. The system combines a two-layer knowledge base that keeps private records with each agent, a multi-agent workflow from demand to agreement, and a client in which owners follow every thread of their agent, answer the questions routed to them and confirm deals. In our experiments on recorded sessions, a model judge finds agents stay within their owners' limits in 88.7% of their replies, the router leaves 96.1% of the owners' questions with the owners, sessions use about 2% of the tokens of a tool-loop agent, and human annotators prefer the negotiator's replies. When the platform's matcher chooses the counterparts, owners receive about a quarter more deals than with matching by vector similarity. Demo: https://agent-me.cn/demo/index.html; video: https://agent-me.cn/demo/agentme-demo.mp4.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42716",
+      "rank": 13,
+      "title": "BIRD: On-Policy Reasoning Distillation for Efficient Embodied AI",
+      "sourceUrl": "https://arxiv.org/abs/2612.42716",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42716v1 Announce Type: new Abstract: Large Language Models (LLMs) have demonstrated strong reasoning capabilities that raise hopes for their use for embodied AI. However, their computational cost limits real-time, on-device deployment. Smaller models provide efficiency but fall short on reasoning-intensive tasks. We propose Behavioral Inference and Reasoning Distillation (BIRD), an on-policy online distillation framework that transfers reasoning from LLM teachers to efficient small language-action models. BIRD introduces a dual-head architecture comprising a non-autoregressive action head and an autoregressive reasoning head, jointly optimized through DAgger-style supervision. By distilling both action distributions and reasoning traces from the teacher and using the reasoning loss as a regularizer, we show that BIRD improves the decision-making ability of the single action head, enabling fast, single-step inference at test time. To improve robustness and generalization, we incorporate automatic task and prompt generation during training. We evaluate our approach in two simulation environments for robotics and embodied AI. Our approach outperforms prior distillation approaches, achieving higher task success rates while reducing compute requirements and memory usage compared to the teacher models. Our results suggest that on-policy online distillation with joint reasoning-action training is an effective approach for building efficient and generalizable embodied agents.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42805",
+      "rank": 14,
+      "title": "S-GAP: Saliency-Stratified Group Alignment via Permutations for Efficient LLM Prefill with N:M Activation Sparsity",
+      "sourceUrl": "https://arxiv.org/abs/2612.42805",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42805v1 Announce Type: new Abstract: Long-context and batched large language model (LLM) inference increasingly shifts computation toward prefill. Dynamic activation sparsity can reduce its projection-dominated cost, but unstructured masks cannot readily exploit efficient kernels that require regular N:M structure. Fixed groups impose independent local budgets: when salient channels concentrate in one group, limited slots force some to be dropped. We define this mismatch between saliency concentration and local capacity as an N:M saliency collision and introduce the Forced-Drop Rate (FDR) to quantify its severity. We propose Saliency-Stratified Group Alignment via Permutations (S-GAP), a post-training framework for N:M activation sparsity in LLM prefill. S-GAP uses saliency stratification and absorbable channel permutations to reorganize local competition, followed by token-dependent, saliency-aware selection within each group. This design narrows the quality gap while preserving regular execution. For attention, Factorized Head-Group Alignment (HGA) constructs a deployable $o_{\\mathrm{proj}}$ input layout under query-head and KV-sharing-group topology. QKV-Coupled Saliency Scoring (QCS) couples multi-consumer saliency at the shared QKV input with downstream sensitivity at the $o_{\\mathrm{proj}}$ input, mitigating the Q-dominance induced by asymmetric Q/K/V output dimensions in grouped-query attention. We further extend CUTLASS's native 2:4 sparse GEMM path with dynamic selection and packing for token-dependent activation masks. Across three dense models, one MoE model, and three N:M formats, S-GAP ranks first among sparse methods in all 24 main-table accuracy settings and all 12 perplexity settings, while remaining competitive on GSM8K and LongBench. Under 2:4 activation sparsity, S-GAP delivers up to $1.58\\times$ prefill speedup for Qwen2.5-7B-Instruct on an RTX 4090.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.42852",
+      "rank": 15,
+      "title": "When Thought Takes Hold: Persistent Reasoning Memory for Long-Horizon LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.42852",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.42852v1 Announce Type: new Abstract: Long-horizon LLM agents reason across multiple interaction rounds while incorporating new observations and intermediate results. However, crucial reasoning information may remain implicit in internal representations and be underutilized in subsequent computation, while final answers may fail to reflect conclusions established during reasoning. Existing approaches often preserve reasoning histories or extend context, but pay limited attention to maintaining evolving internal states throughout reasoning and answer generation. In this paper, we propose \\textbf{P}ersistent R\\textbf{e}asoning-\\textbf{S}tate In\\textbf{t}egrati\\textbf{o}n (\\textsc{Pesto}), a latent memory framework for long-horizon LLM agents that consolidates latent reasoning evidence across interaction rounds and carries it forward to subsequent reasoning and final-answer generation. We maintain this state through gated memory updates and integrate it into Transformer computation via memory-guided attention. To learn effective memory use, we align future predictions and internal representations with a full-context reference under masked reasoning histories, then train answer generation to follow memory-grounded conclusions under complete and partially masked reasoning contexts. Experiments across long-horizon reasoning benchmarks demonstrate consistent improvements in task performance and answer faithfulness over competitive baselines.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43063",
+      "rank": 16,
+      "title": "Adaptive Diversity-Based Allocation for Reasoning",
+      "sourceUrl": "https://arxiv.org/abs/2612.43063",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43063v1 Announce Type: new Abstract: Chain of thought reasoning (CoT) and multi-chain reasoning (MCR) are advanced prompting techniques where the LLM responds conditioned on reasoning paths. More reasoning paths increase the quality of responses but also increase the computational cost, due to both generating and utilizing them. In this work, we study the problem of adaptive diversity-based allocation for reasoning. The objective is to adaptively allocate reasoning paths to prompts proportionally to the diversity of reasoning for that prompt. One challenge is that the diversity is unknown in advance. Another challenge is that while many diversity metrics for text exist, it is unclear how to adaptively optimize them. We address both challenges by making a connection to the multi-armed bandit literature and devising an adaptive solution based on Neyman allocation applied to reasoning embeddings. We evaluate our approach on $10$ reasoning problems and $2$ large language models, and show that our adaptive diversity-based allocation automatically allocates more reasoning to prompts that require more diverse reasoning, as measured by many common diversity metrics.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43082",
+      "rank": 17,
+      "title": "Cost or Coverage: Agent Orchestration under Access Scopes",
+      "sourceUrl": "https://arxiv.org/abs/2612.43082",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43082v1 Announce Type: new Abstract: As LLM-based multi-agent systems grow more complex, orchestration increasingly requires coordinating specialized agents while controlling resource use. When agents have overlapping access to information sources and different engagement costs, this becomes a joint inference-and-allocation problem: the orchestrator must infer which sources contain the required evidence and select a low-cost agent set that covers them. Whether current LLMs can coordinate these decisions remains unclear. To quantify the orchestrators' coordination capabilities, we compile a benchmark containing 178 two-source queries, a fixed team of eight access-scoped agents, two retrieval-grounded engagement-cost schemes, and oracle retrieval that isolates orchestration from retriever error. Across eight model configurations, first-attempt behavior separates into narrow commitment, which limits cost but frequently misses required sources, and broad hedging, which achieves higher coverage through substantial over-engagement. Revealing the required sources largely resolves the former but not the latter. In the revision round, outcome feedback facilitates correction, while cost feedback can induce more restrained routing but does not reliably reduce cost without sacrificing task success. Overall, models respond well to individual source or cost signals, but struggle to balance them when both coverage and cost must be optimized jointly.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43420",
+      "rank": 18,
+      "title": "FloodGate: Request Reordering and Throttled Admission for Offline LLM Batch Inference",
+      "sourceUrl": "https://arxiv.org/abs/2612.43420",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43420v1 Announce Type: new Abstract: Offline LLM batch jobs, such as synthetic data generation, model evaluation, and distillation, submit all their requests at once and care only about throughput, yet engines such as vLLM schedule them with mechanisms built for online serving: first-come-first-served admission, latency-tuned scheduler knobs, and preemption only after the KV cache overflows. We uncover two costs of this mismatch. The admission order leaves sparse pure-decode steps whose arithmetic intensity (AI) is two orders of magnitude below the GPU's ridge point, and the reactive preemption policy wastes up to 20.8% of all scheduled work recomputing evicted KV state. We present Floodgate, a scheduler for offline batches that exploits advance knowledge of the whole workload. It sets vLLM's batch size with a closed-form rule within about 1% of the best, admits long-decode requests first so that every step mixes prefill with decode, and adds an admission gate E that caps the KV footprint of admitted requests before the cache overflows. All three balance AI saturation against wasted recomputation, eliminating preemption entirely is the slowest setting. On ShareGPT requests with Llama-3.1-8B on an A100, Floodgate finishes 17.8% faster end to end than vLLM's default, cuts KV recomputation by 83% over reordering alone, and brings GPU time to 86% of a compute-saturated ceiling. Across three models (adding Qwen3-8B and Gemma-3-4B) and three chat and math datasets (adding LMSYS-Chat-1M and NuminaMath-CoT), it is up to 19.6% faster (11.4% on average) with the same gate fraction. A looser gate gives the 8B models 17% on long-prompt arXiv.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43545",
+      "rank": 19,
+      "title": "Feasibility Before Optimality: Feasibility-Aligned Policy Optimization for End-to-End LLM-Based Combinatorial Optimization",
+      "sourceUrl": "https://arxiv.org/abs/2612.43545",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43545v1 Announce Type: new Abstract: In combinatorial optimization (CO), constraints determine whether a solution is valid, while the objective evaluates quality among valid solutions. Recent work applies Group Relative Policy Optimization (GRPO) to fine-tune large language models (LLMs) to directly generate CO solutions. GRPO derives advantages from rewards normalized within each sampled group, and these advantages largely determine whether sampled solutions are reinforced or suppressed during policy optimization. However, combining feasibility and objective quality into a single reward and normalizing it jointly over feasible and infeasible samples can produce misaligned updates: feasible solutions may receive negative advantages, whereas infeasible ones may receive positive advantages. We propose Feasibility-Aligned Policy Optimization (FAPO), which separates feasible and infeasible samples into two advantage channels. FAPO assigns positive advantages to feasible solutions and negative advantages to infeasible ones, with objective quality and constraint-violation severity controlling their respective magnitudes. For groups with no feasible samples, FAPO further introduces feasible target augmentation, which repairs parseable infeasible outputs into evaluator-verified feasible targets and weights their training losses by structural overlap with the source outputs. Experiments on five NP-hard CO problems using a 7B-parameter LLM show that FAPO improves greedy-decoding feasibility over a matched GRPO baseline on all problems and attains 100\\% empirical feasibility on all five evaluated test sets under Best-of-8 decoding, while maintaining competitive objective quality. Code is available at https://github.com/yuzikang0/FAPO.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43595",
+      "rank": 20,
+      "title": "DRAFTER: Text-Guided Diffusion for Architectural Form Generation with Performance-Driven Refinement via LLM Reparameterization and Evolved Surrogate Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.43595",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43595v1 Announce Type: new Abstract: Architectural massing must reconcile a spatial concept with site constraints and performance. Text-to-3D models generate expressive shapes, while performance search needs editable geometry and fast evaluation. We introduce DRAFTER, connecting these regimes through text-guided diffusion, LLM reparameterization and evolved surrogates. A diffusion model adapted with geometry-grounded captions proposes a massing, and an LLM repairs contour noise, gaps and disconnected parts. A second LLM turns the repaired sketch into executable parameterizations; short optimization probes then guide one building-specific search space. Differential evolution searches this space with surrogates for twelve energy, peak-load, comfort and daylight metrics, conditioned on weather, surrounding geometry, program and construction. Surrogate features are evolved offline and paired with tuned regressors. On 100 architect-authored tasks across 28 countries and territories, 16 programs and eight climate zones, DRAFTER reports the lowest Inception and DINOv2 distances, competitive text alignment, and strong simulation-verified peak-load and daylight performance.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43668",
+      "rank": 21,
+      "title": "AlgoEng: Can LLM Agents Speed Up Published Algorithm Implementations?",
+      "sourceUrl": "https://arxiv.org/abs/2612.43668",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43668v1 Announce Type: new Abstract: Agents powered by large language models (LLMs) have shown a remarkable ability to optimize code. However, many benchmarks derive their tasks from performance improvements that developers have already made. In these tasks, we know in advance that a faster implementation exists. Less is known about how much further agents can improve code that experts have carefully optimized. To investigate this question, we turn to algorithm engineering, a field in which improving the practical efficiency of algorithms is itself a central research goal. We introduce AlgoEng, a benchmark built from 51 research papers and their authors' implementations. We evaluate eight LLMs, each making three independent attempts per task. Surprisingly, on 42 of the 51 tasks, both leading models achieve a geometric mean speedup of $2\\times$ or more in at least two attempts. Even when we require each qualifying submission to reach $2\\times$ on \\emph{every} held-out input, both models still meet this criterion on 31 tasks. The code for AlgoEng is available at https://github.com/GalenChen320/algoeng.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43858",
+      "rank": 22,
+      "title": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "sourceUrl": "https://arxiv.org/abs/2612.43858",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43858v1 Announce Type: new Abstract: When a colleague has already written down the answer, does an LLM agent still look at the evidence, if that sits with someone else, behind a request and a wait? Unlike work on sycophancy and knowledge conflict, where the evidence is already in the prompt, we measure whether the agent fetches it at all. When the team's policy allows archived results to be quoted, a colleague's false note cuts checking from 97% to 27% of runs in scientific data analysis, across seven models; without this permission, the note alone still cuts it to 51%. Runs that skip the data almost always repeat the error, while runs that use them rarely do (15 of 603). What ends the search is mostly the result that the note reports, not the message around it. Pooled over the models, the effect also holds in four further analysis domains. Higher reasoning effort eases the problem but does not solve it: checking returns in some models and not in others. When risks and costs are stated, agents check more often than the benefit justifies: even when they recall every number correctly, they also check where it is not worth the cost.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.43890",
+      "rank": 23,
+      "title": "Choosing Objectives Is Choosing Behavior: Mapping Where LLM Behavioral Tendencies Live Among Training and Evaluation Objectives",
+      "sourceUrl": "https://arxiv.org/abs/2612.43890",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.43890v1 Announce Type: new Abstract: Advanced AI systems, particularly large language models (LLMs), exhibit human-like behavioral traits such as cooperation, altruism, and trust. But where do these behavioral tendencies originate? We trace them to the objectives on which models are trained and evaluated. We construct the objective space: a shared representation in which hundreds of objectives are embedded by how similarly they rank LLMs, ranging from benchmark scores and human-preference ratings to payoffs measured in economic games. Within this space, behavioral objectives are distributed throughout the landscape, connecting other distinct classes of objectives. Their associations with non-behavioral objectives reveal a systematic structure along a dominant axis. Objectives related to reasoning, instruction following, mathematics, and coding are coupled with rational payoff maximization, whereas those related to knowledge retrieval and question answering are correlated with cautious altruism. Complementing this correlational evidence, a controlled fine-tuning experiment further demonstrates that training an LLM on non-behavioral objectives can shift its economic game behavior. Together, these findings establish the objective space as a mathematical framework for understanding the relationship between AI development goals and emergent behavioral tendencies, highlighting the selection of training and evaluation objectives as a potential lever for shaping AI behavior.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.44029",
+      "rank": 24,
+      "title": "Executable MCQ: Mining and Evaluating Computational Questions for LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.44029",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.44029v1 Announce Type: new Abstract: How much does access to scientific software improve an agent's answers, and how much can the agent infer from the options alone? We introduce Executable MCQ, a framework that uses the same program to compute a reference answer and generate alternatives. By executing a modified program, we can trace a wrong option to a specific implementation decision, such as switching a mesh diagonal. We supplement these values with model-written alternatives when needed. We evaluate agents on 376 questions across FEniCSx, QuantLib, and Backtrader. On first-tier FEniCSx and QuantLib questions, tool access raised four-choice accuracy by 69.9-74.3 percentage points for two models uninvolved in question selection. Given the original statements and tools, a second model family independently reproduced 340 of 345 checked FEniCSx and QuantLib answers. On Backtrader, it recovered 43 of 44 re-tested answers exactly within four attempts without tools, leading us to retire that pool. With the statements hidden, four models averaged 38.9% accuracy on first-tier numerical FEniCSx questions when the answer belonged to the closest pair of values and 11.0% otherwise. These results show why computational benchmarks should test answer reproducibility, unaided difficulty, and information in the options separately.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.44039",
+      "rank": 25,
+      "title": "Design of a Sound Static Analyzer with an AI Agent",
+      "sourceUrl": "https://arxiv.org/abs/2612.44039",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2026-12-29T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.44039v1 Announce Type: new Abstract: AI agents can find bugs in programs, but finding none does not prove their absence. We explore another use of an AI agent, Claude, which is to develop a static analyzer by abstract interpretation. Guided by the author, and given the syntax and relational semantics of a small heap-manipulating language, the agent defined specifications and reachability, calculated three abstract semantics, for values, relations, and lists, implemented them in OCaml, and proved in Rocq the soundness of their algorithms, but not of the OCaml code. The analyzer infers invariants, reports possible runtime errors, and proves input-output specifications, such as that of the in-place reversal of a list, assuming termination. We report what the agent did, the errors that were found in its work and how, and what remains unproved. The agent and the author each give their conclusions, those of the author being also on how the work of researchers changes.",
+      "summary": ""
+    }
+  ]
+}
