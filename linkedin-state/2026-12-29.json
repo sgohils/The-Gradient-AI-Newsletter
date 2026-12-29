@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-29",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-29",
+  "content": "Today's AI briefing from The Gradient | 2026-12-29\n\n1. 60 of our biggest announcements in 2026\nGoogle released a month‑by‑month rollout of 60 AI‑focused products and features in 2026, highlighted by Gemini 4, the multimodal Gemini Omni, the AI‑enhanced Pixel 11 phone, new Workspace assistants, and expanded Bard capabilities.\n\n2. Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework\nA team introduced the MLBE‑LLM (Meta‑Learning and Bagging Enhanced LLM) framework, which combines multiple prompts and LLM variants through bagging and a meta‑learner to screen scientific papers on NAFLD.\n\n3. Right Format, Wrong Value: Diagnosing Argument Failures in LLM Tool Use\nResearchers discovered that large language models often select the correct tool but supply arguments with incorrect values, causing the tool call to succeed superficially while failing the user’s intent.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-29\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "4c3709cd453f8ff344a5637bb92f520a75e782de2ca101d4e03827846042f28b",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "b7302a3c-4641-4245-8d85-bd34b9989b7c",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-29T19:37:02.595Z"
+}
