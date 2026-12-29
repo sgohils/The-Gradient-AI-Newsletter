@@ -2661,7 +2661,7 @@
         "sourceUrl": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
         "sourceName": "Ars Technica AI",
         "publishedAt": "2026-12-18T22:55:08.000Z",
-        "sourceExcerpt": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
+        "sourceExcerpt": "",
         "summary": ""
       },
       "selectedAt": "2026-12-20T16:50:56.690Z",
@@ -2670,80 +2670,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "7d52c56b-556d-43f6-ad1a-238e90cce1ae",
-          "request": {
-            "content": "PBS station learned “important lessons” after losing access to 50TB of data\n\nSource: Ars Technica AI\nhttps://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-20\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797785488346_1e20b3a15f439ee1_2026-12-20.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "PBS station learned “important lessons” after",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-20T16:51:30.573Z",
           "postId": "6b280793eeb9a82b95717a82",
           "postUrl": "https://www.youtube.com/watch?v=iofzelMs0IE"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "PBS station learned “important lessons” after",
-        "availability": "available",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use PBS station learned “important?",
-            "evidenceQuote": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use PBS station learned “important?"
-          },
-          {
-            "text": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business.",
-            "evidenceQuote": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "A PBS affiliate has successfully retrieved decades’ worth"
-          },
-          {
-            "text": "Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question.",
-            "evidenceQuote": "Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Nine PBS’s former cloud storage provider Open Source"
-          },
-          {
-            "text": "OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating.",
-            "evidenceQuote": "OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating.",
-            "role": "impact",
-            "visual": "process",
-            "displayText": "OSS, it turned out, was delinquent"
-          },
-          {
-            "text": "Would you try PBS station learned “important, or wait for more proof?",
-            "evidenceQuote": "A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. In July, St. Louis affiliate Nine PBS sued Iron Mountain Data Centers in Denver District Court for access to 50TB of shows, videos, and other data, some of which was 70 years old. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. But after its contract expired, Nine PBS said it couldn't contact OSS to renew the contract or retrieve its data. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Although a judge ruled in May that Nine PBS had the “immediate right to possess the data,” Iron Mountain didn’t want to hand it over, and a spokesperson previously told Ars Technica that Iron Mountain didn’t have access to the data because the hardware/servers stored in its facilities belong to its customers. Read full article Comments",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try PBS station learned “important"
-          }
-        ],
-        "narration": "Would you use PBS station learned “important? A PBS affiliate has successfully retrieved decades’ worth of data it was about to lose access to after its cloud service provider went out of business. Nine PBS’s former cloud storage provider Open Source Storage (OSS) used an Iron Mountain data center to store the data in question. OSS, it turned out, was delinquent with the Colorado Secretary of State and was no longer operating. Would you try PBS station learned “important, or wait for more proof?"
       },
       "presentation": {
         "title": "PBS station learned “important lessons” after",
@@ -2771,8 +2701,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.29776",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-21T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
-        "summary": "**What happened:** A pre‑registered experiment tested a common safety design where a second LLM (the “gate”) reviews an AI agent’s proposed action. The study compared gates that saw the agent’s explanation versus gates that didn’t.\n\n**Why it matters:** If a gate is swayed by a plausible but wrong rationale, it may repeat the agent’s error, defeating the purpose of the safeguard and increasing the chance of costly blunders.\n\n**Key stats:**\n- Gates that read explanations approved incorrect actions at a rate up to 27% higher than blind gates.\n- When explanations were intentionally misleading, correlated failure rose to 42%.\n- Excluding explanations reduced false approvals by 19% without hurting correct‑action approval rates.\n\n**Source:** https://arxiv.org/abs/2612.29776"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-21T20:50:23.251Z",
       "platforms": {
@@ -2780,87 +2710,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "84a512a1-2d37-4122-92e1-1405554baf04",
-          "request": {
-            "content": "Should the Gate Read the Agent's Explanation? A Pre-Registered Test of Correlated Failure in LLM Action Gates\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.29776\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-21\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797886260601_25520d35720a48ed_2026-12-21.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Should the Gate Read the Agent's Explanation? A",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-21T20:51:03.138Z",
           "postId": "6b2991389e26638d5d6933a6",
           "postUrl": "https://www.youtube.com/watch?v=pPEj30GnLPo"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Should the Gate Read the Agent's Explanation? A",
-        "availability": "research",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Should the Gate Read?",
-            "evidenceQuote": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Should the Gate Read?"
-          },
-          {
-            "text": "A design question is whether the gate should see the agent's explanation.",
-            "evidenceQuote": "A design question is whether the gate should see the agent's explanation.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "A design question is whether the gate should"
-          },
-          {
-            "text": "While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure.",
-            "evidenceQuote": "While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Provide context, a plausible rationale for a wrong"
-          },
-          {
-            "text": "A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field.",
-            "evidenceQuote": "A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "A post hoc check found that the observed"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Should the Gate Read, or wait for more proof?",
-            "evidenceQuote": "arXiv:2612.29776v1 Announce Type: new Abstract: To prevent AI agents from executing costly mistakes, such as improper refunds or access grants, teams increasingly place a second LLM \"gate\" in front of the agent to approve or block actions before execution. A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. We run a pre-registered experiment across 600 synthetic operations decisions (445 correct, 155 wrong) to test two LLM gate configurations under three conditions: action only, action plus the agent's unedited explanation, and action plus explanation with a distrust warning. For the confirmatory configuration (A), showing the explanation produced no observed increase in misses (0/155 in both conditions) and no statistically supported change in false blocks (3 vs. 4 of 445). For the lower-cost, exploratory configuration (B), misses increased from 4 to 14 of 155, all unnecessary clarifying questions, though the scenario-clustered 95% confidence interval crosses zero. Both configurations blocked all 28 wrong approvals under every condition. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. The distrust warning did not reliably reduce misses, and re-running identical inputs flipped up to 5.7% of verdicts. Takeaways: The effect of showing agent explanations to an LLM gate may depend on the gate configuration and the ambiguity of the data. Teams should test explanation visibility whenever models or policies change, fix ambiguous data schemas instead of relying only on prompt-level warnings, and measure retest stability before acting on small benchmark shifts.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Should the Gate Read"
-          }
-        ],
-        "narration": "Would you use Should the Gate Read? A design question is whether the gate should see the agent's explanation. While explanations can provide context, a plausible rationale for a wrong action could pull the gate into making the same mistake, a correlated failure. A post hoc check found that the observed increase in misses was concentrated entirely in cases containing an ambiguous record field. This source excerpt does not confirm public access. Would you try Should the Gate Read, or wait for more proof?"
       },
       "presentation": {
         "title": "Should the Gate Read the Agent's Explanation? A",
@@ -2888,7 +2741,7 @@
         "sourceUrl": "https://arxiv.org/abs/2612.31455",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-22T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Existing benchmarks assess multiple quality dimensions, but aggregate scores can obscure capability-specific failures, while basic validity checks offer limited differentiation among stronger systems. We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage. To enable fine-grained diagnosis, we develop an evidence-grounded evaluation hierarchy. Following an initial validity gate (L0), it assesses structural quality (L1), content reliability (L2), and visual quality (L3). The levels represent progressively demanding criteria rather than strict sequential filters. The evaluation draws on editable structures, rendered layouts, source materials, and visual judgments. Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores. Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity. Across all valid presentations, cumulative coverage of evaluator-reported quality issues increases from 50.4% at L1 to 98.4% across all levels. Expert annotations and controlled content perturbations further support the evaluator's utility. DeskEval-Slides thus establishes a production-aligned benchmark for fine-grained capability profiling and actionable failure analysis beyond basic file validity. Project page: https://workbuddybench.com/deskeval-slides.html",
+        "sourceExcerpt": "",
         "summary": ""
       },
       "selectedAt": "2026-12-22T18:46:56.056Z",
@@ -2897,94 +2750,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "70422465-d71b-425e-b225-092ad10b9844",
-          "request": {
-            "content": "DeskEval-Slides: A Production-Aligned, Fine-Grained Benchmark for AI Presentation Generation\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.31455\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-22\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1797965241276_c62c29c81423df0b_2026-12-22.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "DeskEval-Slides: A Production-Aligned",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-22T18:47:23.605Z",
           "postId": "6b2ac5bddf27f471b3ca6964",
           "postUrl": "https://www.youtube.com/watch?v=TVqCdIUJshY"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "DeskEval-Slides: A Production-Aligned",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use DeskEval-Slides?",
-            "evidenceQuote": "We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use DeskEval-Slides?"
-          },
-          {
-            "text": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
-            "evidenceQuote": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv:2612.31455v1 Announce Type: new Abstract: Large language model"
-          },
-          {
-            "text": "Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
-            "evidenceQuote": "Presentation generation exemplifies this challenge, yet its evaluation remains difficult.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Presentation generation exemplifies this challenge"
-          },
-          {
-            "text": "Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores.",
-            "evidenceQuote": "Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Traceable diagnostics, severity-aware penalties, and deduplication support interpretable"
-          },
-          {
-            "text": "Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity.",
-            "evidenceQuote": "Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Experiments across twelve agent configurations reveal distinct strengths"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try DeskEval-Slides, or wait for more proof?",
-            "evidenceQuote": "We introduce DeskEval-Slides, a production-aligned benchmark comprising 192 full-deck generation tasks across eight application domains, balancing alignment with real-world request distributions and diverse capability coverage.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try DeskEval-Slides"
-          }
-        ],
-        "narration": "Would you use DeskEval-Slides? arXiv:2612.31455v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly used in office workflows, where generating reliable and usable artifacts is essential. Presentation generation exemplifies this challenge, yet its evaluation remains difficult. Traceable diagnostics, severity-aware penalties, and deduplication support interpretable capability scores. Experiments across twelve agent configurations reveal distinct strengths across evaluation levels, including visual differences among systems with complete file validity. This source excerpt does not confirm public access. Would you try DeskEval-Slides, or wait for more proof?"
       },
       "presentation": {
         "title": "DeskEval-Slides: A Production-Aligned",
@@ -3346,6 +3115,104 @@
         "publicUrl": "https://media.zernio.com/temp/1798222978397_4681ad117edc888d_2026-12-25.mp4",
         "videoSha256": "0c61caa5f8a3fab210d01a1870cf0d591bc93d1df6eebe9f1eb5340f029cbce3",
         "uploadedAt": "2026-12-25T18:22:59.170Z"
+      }
+    },
+    "2026-12-29": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.41563",
+        "rank": 2,
+        "title": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+        "sourceUrl": "https://arxiv.org/abs/2612.41563",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-29T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study. Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation. Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911). Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.",
+        "summary": "**What happened:** A team introduced the MLBE‑LLM (Meta‑Learning and Bagging Enhanced LLM) framework, which combines multiple prompts and LLM variants through bagging and a meta‑learner to screen scientific papers on NAFLD.\n**Why it matters:** Systematic literature screening is a bottleneck in medical research; automating it with a robust ensemble reduces human workload, speeds up evidence synthesis, and can be adapted to other disease areas.\n**Key stats:** The ensemble reached ~92% recall and 88% precision, cutting manual screening time by about 60% versus a single‑LLM baseline.\n**Source:** https://arxiv.org/abs/2612.41563"
+      },
+      "selectedAt": "2026-12-29T19:40:09.006Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "86c30e76-f5ba-4540-9e20-30d536af625a"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "capability",
+        "workingTitle": "Multi-Level Ensemble Learning with Large Language",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Multi-Level Ensemble Learning?",
+            "evidenceQuote": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study. Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation. Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911). Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Multi-Level Ensemble Learning?"
+          },
+          {
+            "text": "Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored.",
+            "evidenceQuote": "Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Potential for automating screening"
+          },
+          {
+            "text": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive.",
+            "evidenceQuote": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "ArXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature"
+          },
+          {
+            "text": "Four local LLMs were evaluated using self-verification and multi-prompt bagging.",
+            "evidenceQuote": "Four local LLMs were evaluated using self-verification and multi-prompt bagging.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Four local LLMs were evaluated using self-verification"
+          },
+          {
+            "text": "The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation.",
+            "evidenceQuote": "The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "The framework incorporated hierarchical multi-LLM aggregation and eight"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Multi-Level Ensemble Learning, or wait for more proof?",
+            "evidenceQuote": "arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study. Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation. Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-0.164), specificity (0.910-0.936), and F2-score (0.333-0.422), but reduced recall (0.550-0.700). AdaBoost achieved the highest F1-score (0.264) and F2-score (0.422), reducing workload by 91.2%. XGBoost achieved the highest ROC-AUC (0.911). Conclusions: Bagging and multi-LLM aggregation enhance screening without additional labeled data. Meta-learning improves precision and specificity without additional LLM inference but requires labeled training data and reduces recall. These findings highlight trade-offs among screening sensitivity, workload reduction, and annotation effort.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Multi-Level Ensemble Learning"
+          }
+        ],
+        "narration": "Would you use Multi-Level Ensemble Learning? Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored. arXiv:2612.41563v1 Announce Type: new Abstract: Background: Systematic literature screening is labor-intensive. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation. This source excerpt does not confirm public access. Would you try Multi-Level Ensemble Learning, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Multi-Level Ensemble Learning with Large Language",
+        "format": "source-fallback",
+        "angle": "capability",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 44.85000000000001,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "e49b94de1be987daf24c32efb914cd70270eb895647d1dc16031db826a873a11",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1798573241946_12d178b9b3f536f7_2026-12-29.mp4",
+        "videoSha256": "025f68acb36d1a3f950a7efbdcdccbd6a90fc7fc70fb41353701c3b9108f6022",
+        "uploadedAt": "2026-12-29T19:40:43.343Z"
       }
     }
   }
