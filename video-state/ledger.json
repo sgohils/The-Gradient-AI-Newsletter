@@ -3132,8 +3132,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "86c30e76-f5ba-4540-9e20-30d536af625a"
+          "status": "submitting",
+          "idempotencyKey": "86c30e76-f5ba-4540-9e20-30d536af625a",
+          "request": {
+            "content": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.41563\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-29\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1798573241946_12d178b9b3f536f7_2026-12-29.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Multi-Level Ensemble Learning with Large Language",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-29T19:40:44.573Z"
         }
       },
       "script": {
