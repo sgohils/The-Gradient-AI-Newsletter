@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2026-12-30",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-30",
+  "content": "Today's AI briefing from The Gradient | 2026-12-30\n\n1. 60 of our biggest announcements in 2026\nA month‑by‑month recap of Google’s 2026 AI roadmap, highlighting launches such as Gemini 4, the multimodal Gemini Omni, the AI‑powered Pixel 11 smartphone, upgraded Vertex AI services, and a suite of developer APIs.\n\n2. How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System\nResearchers evaluated a production‑grade multi‑agent routing system, measuring how performance changes as the number of candidate sub‑agents grows.\n\n3. The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents\nResearchers examined whether LLM judges, used to audit and update enterprise agents, can truly differentiate between outcomes that merely follow standard operating procedures (SOPs) and outcomes that achieve business success.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-30\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "1bf20800b5c873f2f7205e024e3e300a3d89c13ea12d7aabd6021184e333b8cd",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "eb2d9668-6aa9-4843-9b33-49c1487f1244",
+  "status": "submitting",
+  "firstSubmittedAt": "2026-12-30T19:01:16.395Z"
+}
