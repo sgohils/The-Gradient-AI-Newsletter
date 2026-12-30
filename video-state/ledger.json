@@ -3179,8 +3179,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "e99ac0f1-92e3-4d5a-8f37-d90f000e8404"
+          "status": "submitting",
+          "idempotencyKey": "e99ac0f1-92e3-4d5a-8f37-d90f000e8404",
+          "request": {
+            "content": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.45484\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-30\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1798657468420_5747e3902be4cc86_2026-12-30.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "How Many Agents Can an LLM Route Over? Accuracy",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-30T19:04:31.174Z"
         }
       },
       "script": {
