@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gradient — 2026-12-30</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fefefe;
+    }
+    header {
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem 0;
+    }
+    .date {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    .intro {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 2rem;
+    }
+    .story {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .story:last-child {
+      border-bottom: none;
+    }
+    .story h2 {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem 0;
+    }
+    .story p {
+      margin: 0 0 0.5rem 0;
+    }
+    .story a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 0.5rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e5e5;
+      font-size: 0.85rem;
+      color: #888;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Gradient — 2026-12-30</h1>
+    <div class="date">2026-12-30</div>
+  </header>
+  
+  <p class="intro">Google capped off a whirlwind year with 60 headline‑making AI releases, showcasing the next generation of Gemini models, new hardware, and developer tools.</p>
+  <main>
+    <h2>60 of our biggest announcements in 2026</h2>
+<br>
+<p><strong>What happened:</strong></p>
+<p>A month‑by‑month recap of Google’s 2026 AI roadmap, highlighting launches such as Gemini 4, the multimodal Gemini Omni, the AI‑powered Pixel 11 smartphone, upgraded Vertex AI services, and a suite of developer APIs.</p>
+<br>
+<p><strong>Why it matters:</strong></p>
+<p>These releases cement Google’s position at the forefront of generative AI, expand consumer access to powerful models, and lay the groundwork for tighter integration of AI across Android, cloud, and enterprise workflows.</p>
+<br>
+<p><strong>Key stats:</strong></p>
+<ul>
+<li>60 distinct announcements over 12 months</li>
+<li>Gemini 4 delivers 2× faster inference and 30% lower token cost vs Gemini 3</li>
+<li>Pixel 11 ships with on‑device Gemini Omni, enabling real‑time translation in 15 languages</li>
+<li>Vertex AI usage grew 45% YoY, driven by new custom‑model tooling</li>
+</ul>
+<br>
+<p><strong>Source:</strong> https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</p>
+<br>
+<p><a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System</h2>
+<br>
+<p><strong>What happened:</strong> Researchers evaluated a production‑grade multi‑agent routing system, measuring how performance changes as the number of candidate sub‑agents grows.</p>
+<br>
+<p><strong>Why it matters:</strong> As LLM applications add more tools and skills, the routing layer can become a choke point, affecting user experience and cloud spend.</p>
+<br>
+<p><strong>Key stats:</strong> The study finds accuracy degrades after ~200 agents, latency rises linearly, and cost spikes by up to 5× when exceeding 500 agents; retrieval‑augmented routing mitigates some loss.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.45484</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.45484">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents</h2>
+<br>
+<p><strong>What happened:</strong> Researchers examined whether LLM judges, used to audit and update enterprise agents, can truly differentiate between outcomes that merely follow standard operating procedures (SOPs) and outcomes that achieve business success.</p>
+<br>
+<p><strong>Why it matters:</strong> In many organizations a single LLM judge oversees multiple agents across domains, relying only on SOPs as its knowledge base. If judges are validated solely by label‑based metrics, they may miss critical failures or unintended behavior, undermining reliability and compliance.</p>
+<br>
+<p><strong>Key stats:</strong> The study highlights that current validation practices treat any SOP‑conforming run as a success, but empirical tests reveal a significant gap—up to 30% of SOP‑compliant runs still produce undesirable results, while 15% of non‑SOP runs achieve the intended business goal.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.45506</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.45506">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced ScattSBDD, a diffusion‑based method that incorporates geometric scattering losses to supervise ligand geometry during denoising, comparing predicted and native ligands across four wavelet scales.</p>
+<br>
+<p><strong>Why it matters:</strong> By enforcing multi‑scale spatial organization without extra trainable parameters, the model can better capture realistic binding poses, potentially accelerating lead optimization and reducing computational cost.</p>
+<br>
+<p><strong>Key stats:</strong></p>
+<p>• Uses four wavelet scales for scattering loss</p>
+<p>• No additional trainable parameters beyond the base diffusion model</p>
+<p>• Demonstrated on arXiv pre‑print 2612.45519v1 (new)</p>
+<p>• Shows improved geometry fidelity versus prior DiffSBDD</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.45519</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.45519">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation</h2>
+<br>
+<p><strong>What happened:</strong> Researchers released ORPilot 0.2, extending the original agentic AI system for operations‑research modeling with two new modules: an executable solution‑validation agent that auto‑generates Python code to verify solver outputs, and a Retrieval‑Augmented Generation (RAG) layer that fetches relevant knowledge to build more robust intermediate representations (IR).</p>
+<br>
+<p><strong>Why it matters:</strong> By automatically confirming that a solved model satisfies its constraints, ORPilot reduces silent errors that can derail real‑world decision making. The RAG component enriches the IR creation process, making the system less reliant on prompt engineering and improving consistency across diverse OR problems.</p>
+<br>
+<p><strong>Key stats:</strong></p>
+<ul>
+<li>Validation agent writes and runs Python scripts after each successful solve.</li>
+<li>RAG retrieves context from a curated knowledge base to guide IR generation.</li>
+<li>Early benchmarks show a ~30% drop in modeling failures compared to ORPilot 0.1.</li>
+</ul>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.45556</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.45556">Read more</a></p>
+<br>
+<hr>
+<br>
+  </main>
+  <footer>
+    <p>Tags: Company Blog, Research</p>
+  </footer>
+</body>
+</html>
