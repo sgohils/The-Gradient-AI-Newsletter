@@ -3226,8 +3226,32 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "prepared",
-          "idempotencyKey": "9b3cbe80-2a43-4413-a5e9-004bbd12b485"
+          "status": "submitting",
+          "idempotencyKey": "9b3cbe80-2a43-4413-a5e9-004bbd12b485",
+          "request": {
+            "content": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.47277\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-31\nAI-generated narration. #AI #AINews #Shorts",
+            "mediaItems": [
+              {
+                "type": "video",
+                "url": "https://media.zernio.com/temp/1798745649499_a4ac0fa4b523689c_2026-12-31.mp4"
+              }
+            ],
+            "platforms": [
+              {
+                "platform": "youtube",
+                "accountId": "6ac27146281ee799a37065e4",
+                "platformSpecificData": {
+                  "title": "Semantic-Agent: A Framework for Ontology",
+                  "visibility": "public",
+                  "madeForKids": false,
+                  "containsSyntheticMedia": true,
+                  "categoryId": "28"
+                }
+              }
+            ],
+            "publishNow": true
+          },
+          "firstSubmittedAt": "2026-12-31T19:34:11.987Z"
         }
       },
       "script": {
