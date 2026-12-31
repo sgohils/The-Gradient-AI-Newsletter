@@ -2821,8 +2821,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.37840",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-24T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that unqualified evidence transfer is unsound for several transformation classes; they do not establish how often handoffs in practice fail in this way. The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
-        "summary": "**What happened:** Researchers introduced the concept of a “Narrative Supply Chain” to trace safety evidence across every stage of an LLM’s lifecycle – from initial training, through fine‑tuning, distillation, prompting, tool integration, and organizational handoffs.\n\n**Why it matters:** Safety claims are usually tied to a single model snapshot. When the model changes, those claims may no longer hold, risking unexpected behavior in downstream applications. By formalizing safety cases, provenance records, and change‑management practices, the paper aims to keep safety guarantees trustworthy throughout the model’s evolution.\n\n**Key stats:** • Identifies five critical transformation steps that can break safety provenance (fine‑tuning, distillation, prompting, tool integration, inter‑org handoffs). • Proposes a structured safety‑case framework to document evidence at each handoff.\n\n**Source:** https://arxiv.org/abs/2612.37840"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-24T18:20:09.676Z",
       "platforms": {
@@ -2830,80 +2830,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "004d9e2c-633a-4122-b79e-79503849bfc1",
-          "request": {
-            "content": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.37840\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-24\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1798136437586_d68611df54183e55_2026-12-24.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Narrative Supply Chain: Scoping Behavioral Safety",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-24T18:20:39.746Z",
           "postId": "6b2d62799db589db1c19da36",
           "postUrl": "https://www.youtube.com/watch?v=68Vow_8UYWA"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Narrative Supply Chain: Scoping Behavioral Safety",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Narrative Supply Chain?",
-            "evidenceQuote": "We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Narrative Supply Chain?"
-          },
-          {
-            "text": "The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors.",
-            "evidenceQuote": "The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "The profile separates evidence applicability"
-          },
-          {
-            "text": "arXiv cs.AI says it evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
-            "evidenceQuote": "We evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "ArXiv cs.AI says it evaluate it analytically"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Narrative Supply Chain, or wait for more proof?",
-            "evidenceQuote": "We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Narrative Supply Chain"
-          }
-        ],
-        "narration": "Would you use Narrative Supply Chain? The profile separates evidence applicability, support effect, and overall claim judgment and is implemented as a JSON schema with a reference validator and conformance vectors. arXiv cs.AI says it evaluate it analytically on three reconstructed handoffs against equally informed baseline records and on a synthetic revocation scenario, state the comparisons under which it would be refuted, and release the artifact. This source excerpt does not confirm public access. Would you try Narrative Supply Chain, or wait for more proof?"
       },
       "presentation": {
         "title": "Narrative Supply Chain: Scoping Behavioral Safety",
@@ -3279,6 +3209,90 @@
         "publicUrl": "https://media.zernio.com/temp/1798657468420_5747e3902be4cc86_2026-12-30.mp4",
         "videoSha256": "a5c6544d8d408268d77a22927c1556fb9814f1d6a667bbf3566f5c61f5ee538f",
         "uploadedAt": "2026-12-30T19:04:29.341Z"
+      }
+    },
+    "2026-12-31": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.47277",
+        "rank": 2,
+        "title": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+        "sourceUrl": "https://arxiv.org/abs/2612.47277",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2026-12-31T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.47277v1 Announce Type: new Abstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functional test suite covering 28 ontology engineering tasks, ranging from ontology matching and concept placement to change review and question answering, using a mixture of synthetic and small, widely used ontologies. The evaluation was conducted using a lightweight off-the-shelf model, Claude Haiku~5.5, and Semantic-Agent passes 132 runs out of 139. We also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026. For the Anatomy track, it reaches an F1 of 0.955, against 0.951 (the best system of OAEI 2026). For the Digital Humanities track, the best setup reaches a mean F1 of 0.81 with off-the-shelf models, and a mean F1 of 0.80 with an open-weight model, over the eight test cases, against 0.61 for the best system of OAEI 2026. The source code of Semantic-Agent is at \\href{https://github.com/Semantic-Agent/Semantic-Agent}{the GitHub Repository}.",
+        "summary": "**What happened:** Researchers released Semantic‑Agent, an open‑source framework that equips LLM‑based agents with the ability to work on ontologies in a shared, persistent workspace.\n\n**Why it matters:** Ontology engineering—crucial for structuring domain knowledge—has traditionally required manual effort. By letting LLMs perform exploration, editing, and alignment autonomously, Semantic‑Agent accelerates knowledge graph creation and improves consistency across AI systems.\n\n**Key stats:**\n- 64 built‑in tools for ontology manipulation\n- Command‑line interface (CLI) for scriptable interaction\n- Predefined workflows covering the full ontology lifecycle\n- Six ready‑to‑use pipelines for common tasks such as alignment and validation\n\n**Source:** https://arxiv.org/abs/2612.47277"
+      },
+      "selectedAt": "2026-12-31T19:33:36.204Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "9b3cbe80-2a43-4413-a5e9-004bbd12b485"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "Semantic-Agent: A Framework for Ontology",
+        "availability": "available",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Semantic-Agent?",
+            "evidenceQuote": "In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Semantic-Agent?"
+          },
+          {
+            "text": "arXiv cs.AI says In this work, it present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks.",
+            "evidenceQuote": "In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "Language model agents to work with ontologies within"
+          },
+          {
+            "text": "Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities.",
+            "evidenceQuote": "Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "Semantic Agents provides 64 tools"
+          },
+          {
+            "text": "arXiv cs.AI says it also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026.",
+            "evidenceQuote": "We also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026.",
+            "role": "impact",
+            "visual": "process",
+            "displayText": "ArXiv cs.AI says it also evaluated Semantic Agents"
+          },
+          {
+            "text": "Would you try Semantic-Agent, or wait for more proof?",
+            "evidenceQuote": "In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Semantic-Agent"
+          }
+        ],
+        "narration": "Would you use Semantic-Agent? arXiv cs.AI says In this work, it present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. arXiv cs.AI says it also evaluated Semantic Agents on two ontology matching tracks of the Ontology Alignment Evaluation Initiative (OAEI) 2026. Would you try Semantic-Agent, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Semantic-Agent: A Framework for Ontology",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "available",
+        "duration": 41.099999999999994,
+        "wordCount": 85,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A concrete capability or everyday consequence in the original evidence.",
+      "contentHash": "9e6b5dc270cca7c075e1c6192f73488d90aa1bea79c27fd1071694f1b9217654",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1798745649499_a4ac0fa4b523689c_2026-12-31.mp4",
+        "videoSha256": "4a6c35d66dbece767b6b0e68222c1c2e77405da0a5209ad3ac5bc1c938984429",
+        "uploadedAt": "2026-12-31T19:34:10.888Z"
       }
     }
   }
