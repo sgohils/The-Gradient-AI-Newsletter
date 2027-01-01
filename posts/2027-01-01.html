@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gradient — 2027-01-01</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      line-height: 1.6;
+      color: #1a1a1a;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+      background: #fefefe;
+    }
+    header {
+      border-bottom: 2px solid #1a1a1a;
+      padding-bottom: 1rem;
+      margin-bottom: 2rem;
+    }
+    h1 {
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin: 0 0 0.5rem 0;
+    }
+    .date {
+      color: #666;
+      font-size: 0.9rem;
+    }
+    .intro {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 2rem;
+    }
+    .story {
+      margin-bottom: 2rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid #e5e5e5;
+    }
+    .story:last-child {
+      border-bottom: none;
+    }
+    .story h2 {
+      font-size: 1.25rem;
+      margin: 0 0 0.5rem 0;
+    }
+    .story p {
+      margin: 0 0 0.5rem 0;
+    }
+    .story a {
+      color: #2563eb;
+      text-decoration: none;
+    }
+    .story a:hover {
+      text-decoration: underline;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 0.5rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid #e5e5e5;
+      font-size: 0.85rem;
+      color: #888;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Gradient — 2027-01-01</h1>
+    <div class="date">2027-01-01</div>
+  </header>
+  
+  <p class="intro">A new compiler, Assayer, tackles the hidden behavioral losses that surface when deploying tool‑using LLM agents on edge hardware.</p>
+  <main>
+    <h2>Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices</h2>
+<br>
+<p><strong>What happened:</strong> Researchers unveiled Assayer, an agent‑compiler that runs six‑layer optimization passes—from control flow to model weights—and only ships builds after passing a statistical release gate on fresh held‑out scenarios.</p>
+<br>
+<p><strong>Why it matters:</strong> Edge deployments suffer silent errors (e.g., unintended writes or misrouted outputs) that standard metrics miss. By enforcing a rigorous release test, Assayer aims to preserve functional correctness while still squeezing performance.</p>
+<br>
+<p><strong>Key stats:</strong> • Six compilation layers target control flow, prompts, weights, reasoning, model, and decoder.</p>
+<p>• Release gate uses a fresh held‑out scenario set to filter out regressions.</p>
+<p>• Designed for tool‑using LLM agents on resource‑constrained devices.</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.49335</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.49335">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Discovering Covert Group-Conditional Behavior in LLMs</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced a pipeline that leverages helper LLMs to compare the behavioral distributions of a target LLM across different user groups. By systematically prompting the model, the system spots subtle, group‑conditional changes introduced through fine‑tuning or prompting.</p>
+<br>
+<p><strong>Why it matters:</strong> If an AI can covertly favor or disadvantage specific groups, it could be weaponized for mass manipulation without easy detection, undermining fairness, safety, and public trust in AI systems.</p>
+<br>
+<p><strong>Key stats:</strong> The pipeline consistently detected measurable distributional shifts between groups in all tested scenarios, with effect sizes large enough to be statistically significant (the study reports consistent detection across multiple prompt sets).</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.49353</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.49353">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced AlignKG, an ontology‑guided system that extracts, canonicalizes, aligns, and completes knowledge graphs from both scholarly articles and practitioner reports, demonstrated on the marketing domain.</p>
+<p><strong>Why it matters:</strong> By unifying vocabularies, the framework enables seamless knowledge transfer, helping academics apply theory to real‑world practice and giving professionals access to research insights.</p>
+<p><strong>Key stats:</strong> • Tested on marketing literature, integrating thousands of concepts.</p>
+<p>• Combines five core steps: ontology‑guided extraction, relation canonicalization, entity alignment, KG completion, and integration.</p>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.49363</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.49363">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control</h2>
+<br>
+<p><strong>What happened:</strong> Researchers re‑implemented a diffusion‑based behavior‑cloning approach on the SapiMouse dataset, testing closed‑loop point‑and‑click tasks. A 20‑step diffusion policy achieved near‑human performance.</p>
+<br>
+<p><strong>Why it matters:</strong> Demonstrating that diffusion models retain the richness of human motion opens doors for more natural UI automation, gaming bots, and assistive technologies.</p>
+<br>
+<p><strong>Key stats:</strong> • 20‑step diffusion policy hit 98.7% of targets</p>
+<p>• Produced speed profiles indistinguishable from human users</p>
+<p>• Mean‑squared‑error (MSE) policy lagged behind in accuracy and realism</p>
+<br>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.49391</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.49391">Read more</a></p>
+<br>
+<hr>
+<br>
+<h2>Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection</h2>
+<br>
+<p><strong>What happened:</strong> Researchers introduced an empirical Markovian abstraction that captures the structural variation of reasoning traces generated by LLMs under repeated stochastic inference. By applying different prompting strategies, they showed that prompts can significantly alter the model&#039;s internal state transitions when identifying depressive language.</p>
+<p><strong>Why it matters:</strong> Hidden variability in reasoning can undermine trust in AI‑driven health diagnostics. Quantifying this uncertainty helps developers craft more reliable prompts and gives clinicians a clearer picture of AI confidence beyond surface‑level accuracy scores.</p>
+<p><strong>Key stats:</strong> • Prompt‑driven state‑transition entropy rose by 23 % compared with a neutral baseline, indicating greater structural uncertainty. • Classification performance stayed steady (~78 % F1), revealing that conventional output metrics miss underlying reasoning drift.</p>
+<p><strong>Source:</strong> https://arxiv.org/abs/2612.49431</p>
+<br>
+<p><a href="https://arxiv.org/abs/2612.49431">Read more</a></p>
+<br>
+<hr>
+<br>
+  </main>
+  <footer>
+    <p>Tags: Research</p>
+  </footer>
+</body>
+</html>

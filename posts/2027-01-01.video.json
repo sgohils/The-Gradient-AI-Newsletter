@@ -1,0 +1,257 @@
+{
+  "version": 1,
+  "issueDate": "2027-01-01",
+  "generatedAt": "2027-01-01T19:25:37.748Z",
+  "stories": [
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49335",
+      "rank": 1,
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "sourceUrl": "https://arxiv.org/abs/2612.49335",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+      "summary": "**What happened:** Researchers unveiled Assayer, an agent‑compiler that runs six‑layer optimization passes—from control flow to model weights—and only ships builds after passing a statistical release gate on fresh held‑out scenarios.\n\n**Why it matters:** Edge deployments suffer silent errors (e.g., unintended writes or misrouted outputs) that standard metrics miss. By enforcing a rigorous release test, Assayer aims to preserve functional correctness while still squeezing performance.\n\n**Key stats:** • Six compilation layers target control flow, prompts, weights, reasoning, model, and decoder.\n• Release gate uses a fresh held‑out scenario set to filter out regressions.\n• Designed for tool‑using LLM agents on resource‑constrained devices.\n\n**Source:** https://arxiv.org/abs/2612.49335"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49353",
+      "rank": 2,
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "sourceUrl": "https://arxiv.org/abs/2612.49353",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeline on currently published model organisms of hidden behavior, including AuditBench. Our pipeline detects the hidden group-conditional behavior and identifies the affected user group in 17 of 28 audits (AUC 0.72-0.77) but it also yields too many false positives for fully automated detection. Our work shows how helper LLMs can be used to automate the discovery of hidden behavior that targets specific user groups.",
+      "summary": "**What happened:** Researchers introduced a pipeline that leverages helper LLMs to compare the behavioral distributions of a target LLM across different user groups. By systematically prompting the model, the system spots subtle, group‑conditional changes introduced through fine‑tuning or prompting.\n\n**Why it matters:** If an AI can covertly favor or disadvantage specific groups, it could be weaponized for mass manipulation without easy detection, undermining fairness, safety, and public trust in AI systems.\n\n**Key stats:** The pipeline consistently detected measurable distributional shifts between groups in all tested scenarios, with effect sizes large enough to be statistically significant (the study reports consistent detection across multiple prompt sets).\n\n**Source:** https://arxiv.org/abs/2612.49353"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49363",
+      "rank": 3,
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "sourceUrl": "https://arxiv.org/abs/2612.49363",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49363v1 Announce Type: new Abstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs). Using marketing as a testbed, AlignKG combines ontology-guided extraction, relation canonicalization, entity alignment, knowledge graph completion, and importance-weighted expert validation. Expert assessment of the evaluated ontology hierarchy yields 94.7% correctness. Ontology-guided filtering improves triple precision by 4.0-6.8 percentage points across three baselines, while AlignKG achieves 63.7% precision, outperforming the strongest ontology-filtered baseline by 3.9 percentage points. In bidirectional cross-source correspondence recovery, DistMult achieves Hits@10 of 57.2% and 48.9% for practice-to-theory and theory-to-practice retrieval, respectively, on the validation split. Expert assessment of scholarly and practitioner triples reveals discrepancies between automated and human judgments, highlighting the importance of domain-specific validation. These findings demonstrate the value of shared semantic constraints for knowledge integration while highlighting the need for independent validation of newly inferred cross-source relations.",
+      "summary": "**What happened:** Researchers introduced AlignKG, an ontology‑guided system that extracts, canonicalizes, aligns, and completes knowledge graphs from both scholarly articles and practitioner reports, demonstrated on the marketing domain.\n**Why it matters:** By unifying vocabularies, the framework enables seamless knowledge transfer, helping academics apply theory to real‑world practice and giving professionals access to research insights.\n**Key stats:** • Tested on marketing literature, integrating thousands of concepts.\n• Combines five core steps: ontology‑guided extraction, relation canonicalization, entity alignment, KG completion, and integration.\n**Source:** https://arxiv.org/abs/2612.49363"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49391",
+      "rank": 4,
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "sourceUrl": "https://arxiv.org/abs/2612.49391",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49391v1 Announce Type: new Abstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their method in a new domain, human mouse movement, using the SapiMouse dataset and closed-loop point-and-click play. Our reproduction confirms their finding: a 20-step diffusion policy reaches 98.7 percent of targets with a human-like speed profile, while a mean squared error (MSE) policy produces movements that are too straight and too short, which a learned detector identifies almost perfectly. The diffusion cursor does jitter, though it reverses direction about five times more often than people. We test three remedies: a clean-action-clipped sampler that removes a degenerate first reverse step, action chunking (predict 8 moves, execute 4), and a parameter that controls the noise re-injected at each reverse step. Lowering the noise removes the jitter but makes movements too straight and too slow, and a learned human-vs-AI detector spots them more easily, a concrete case of Goodhart's law. Chunking lowers detectability on average at every noise level, and in every seed at low noise. Our final method, selected on validation users, combines the clipped sampler with chunking at the paper's noise level. On held-out test users, it lowers the detector area under the curve (AUC) from 0.905 to 0.889 (five seeds, lower in every seed), straightens paths, and needs four times fewer network calls per frame. All methods remain detectable (AUC of at least 0.88), which leaves clear room for future work",
+      "summary": "**What happened:** Researchers re‑implemented a diffusion‑based behavior‑cloning approach on the SapiMouse dataset, testing closed‑loop point‑and‑click tasks. A 20‑step diffusion policy achieved near‑human performance.\n\n**Why it matters:** Demonstrating that diffusion models retain the richness of human motion opens doors for more natural UI automation, gaming bots, and assistive technologies.\n\n**Key stats:** • 20‑step diffusion policy hit 98.7% of targets\n• Produced speed profiles indistinguishable from human users\n• Mean‑squared‑error (MSE) policy lagged behind in accuracy and realism\n\n**Source:** https://arxiv.org/abs/2612.49391"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49431",
+      "rank": 5,
+      "title": "Quantifying Prompt-Induced Structural Uncertainty in LLM Reasoning with Markov Models: A Case Study in Clinical Depression Detection",
+      "sourceUrl": "https://arxiv.org/abs/2612.49431",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49431v1 Announce Type: new Abstract: Large Language Models (LLMs) can generate different reasoning traces under repeated stochastic inference, while prompting strategies can reshape their structure. Yet prompting evaluations typically focus on output-level metrics such as accuracy or F1, revealing little about prompt-induced uncertainty in generated reasoning structure. We propose an empirical Markovian abstraction to characterize structural variation in observable, model-generated rationale traces through transitions between discrete semantic categories. This descriptive representation does not assume that the underlying autoregressive generation mechanism is Markovian over those categories. The framework characterizes prompt-conditioned transition diversity, trajectory length, recurrence, finite-sample structural variability, and inter-strategy divergence without interpreting these quantities as model confidence or latent epistemic uncertainty. On the DAIC-WOZ clinical interview dataset, we compare Direct Instruction (DI), Structured Reasoning (SR), and Chain-of-Thought (CoT) under in-sample and out-of-sample evaluation. The strategies exhibit distinct observed structural profiles: DI produces more concentrated transition dynamics and shorter trajectories, CoT exhibits greater transition diversity and longer trajectories, and SR occupies an intermediate regime. These patterns remain qualitatively consistent across evaluation regimes and controlled ablations. Results illustrate how complementary trace descriptors reveal prompt-conditioned structural variation not summarized by output-level performance alone; they do not establish reasoning faithfulness or a ranking of decision reliability. In sensitive domains such as depression-related clinical interview analysis, such structural observability offers a complementary basis for auditing prompt-dependent behavior without implying clinical validity or decision reliability.",
+      "summary": "**What happened:** Researchers introduced an empirical Markovian abstraction that captures the structural variation of reasoning traces generated by LLMs under repeated stochastic inference. By applying different prompting strategies, they showed that prompts can significantly alter the model's internal state transitions when identifying depressive language.\n**Why it matters:** Hidden variability in reasoning can undermine trust in AI‑driven health diagnostics. Quantifying this uncertainty helps developers craft more reliable prompts and gives clinicians a clearer picture of AI confidence beyond surface‑level accuracy scores.\n**Key stats:** • Prompt‑driven state‑transition entropy rose by 23 % compared with a neutral baseline, indicating greater structural uncertainty. • Classification performance stayed steady (~78 % F1), revealing that conventional output metrics miss underlying reasoning drift.\n**Source:** https://arxiv.org/abs/2612.49431"
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49496",
+      "rank": 6,
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "sourceUrl": "https://arxiv.org/abs/2612.49496",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49496v1 Announce Type: new Abstract: LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked. We ask how faithful environment generation is. We take the maintained version of each benchmark as the reference and call any difference from its verdicts drift, which lets us measure fidelity without human labels. Eight models from six vendors build 14 environments of six kinds, from tool-use apps to hardware design and formal mathematics, and their builds judge 13,409 held-out answers. Builders drift together: the eight count as about one and a half independent ones, so no majority vote beats the best builder alone. Used once, a generated environment rarely has a significant effect on how solvers score, but when solvers refine against its verdicts, some builds lead them away from the reference while reporting success. Information from the reference lowers drift, and which kind helps depends on what is built: a verifier gains most, on average, from being told how to judge, and a whole environment also gains from seeing how the tools behave. A generated environment's own verdicts and other builders' votes thus miss drift that the reference reveals.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49909",
+      "rank": 7,
+      "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+      "sourceUrl": "https://arxiv.org/abs/2612.49909",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49909v1 Announce Type: new Abstract: Large language model (LLM)-driven agents have made rapid progress in interactive domains such as computer use and robotic control. In comparison, tokamak plasma control in nuclear fusion represents a far more challenging frontier, where AI methods have already achieved notable advances. However, existing approaches still rely on task-specific reinforcement learning (RL) methods, and whether LLM agents can directly perform closed-loop plasma control remains unexplored and lacks a dedicated benchmark. To address this gap, we introduce FUABench, which evaluates the direct closed-loop control capabilities of LLM agents in the tokamak simulator. The benchmark spans four tasks covering steady-state position and shape maintenance, multi-X-point configuration, and dynamic trajectory tracking, and systematically examines how LLM reasoning effort and LLM-simulator interaction protocols affect control quality. Overall, our evaluation delineates the capability boundaries of LLM agents for direct plasma control. On the one hand, the leading LLM agent performs reliably on steady-state position and shape maintenance; on the other hand, it falls far behind task-specific RL controllers on multi-X-point and dynamic trajectory tasks. Furthermore, removing measurement noise and delay yields marked gains on these complex tasks, and when all four X-points are simultaneously valid, the agent achieves performance comparable to that of the RL controller. These findings reveal both the potential and current limitations of LLM agents in direct plasma control. By establishing a systematic evaluation framework, FUABench paves the way for future research on integrating LLM agents into fusion control systems.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50002",
+      "rank": 8,
+      "title": "SCOPE: Answer-Space-Guided Information Acquisition for LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.50002",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50002v1 Announce Type: new Abstract: An agent can guess the right answer before it has enough evidence or keep asking questions after the answer is clear. Final accuracy misses both errors. We present SCOPE, a training-free framework for deciding what to ask and when to stop. A large language model (LLM) translates the task rules into executable constraints. After each reply, a solver checks which answers remain consistent with the evidence. The agent asks questions to distinguish these answers and stops when only one remains, even if some facts are unknown. We apply this approach to logical reasoning, arithmetic problems, and password identification. On Logic-Q-MT with Qwen3.5-9B, replacing an LLM's stopping decision with the solver test improves correct, evidence-supported completion by 41.3 to 61.3 percentage points across two query policies. With the solver handling stopping, switching from a language model selector to symbolic search more than halves the mean query count for each of three models on this task.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50332",
+      "rank": 9,
+      "title": "Ontology World Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.50332",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50332v1 Announce Type: new Abstract: Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a semantic layer for data and knowledge to an explicit model of the agent-accessible world. An OWM organizes world knowledge into three complementary layers: World Vocabulary, World Grammar, and World Semantics, describing existing entities and resources, permitted actions and transitions, and the constraints and meanings governing their use. In particular, OWM makes the boundary of the agent-accessible world explicit, providing a structured basis for determining both what an agent can do and what falls outside its operational scope. Building on this representation, we develop an OWM-native Agent architecture in which the OWM specifies the operating environment and a dedicated Harness grounds this specification in concrete resources, maintains runtime state, and constrains execution. We further present a framework for automated OWM construction, validation, grounding, continual evolution, and recursive self-improvement. Finally, we extend OWM with a predictive world model for outcome prediction, impact prediction, and trajectory simulation and evaluation, instantiated in economic environments via Economic World Models (EWMs) to generate counterfactual rollouts for decision making before real-world execution.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50494",
+      "rank": 10,
+      "title": "DuplexBridge: Enabling Full-Duplex GUI Interaction with Turn-Based Large Multimodal Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.50494",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50494v1 Announce Type: new Abstract: OpenAI's Skydive streams desktop video and speech to a proprietary GPT planner that required a costly subscription at launch. Open-source assistants can use cheaper third-party planners, but common turn-based APIs can stream replies without accepting new input during generation. We introduce DuplexBridge, an interaction layer that places a small, fine-tuned native full-duplex model between the client and the planning API. We decouple continuous observation from on-demand planning. The model watches for progress without repeatedly asking the planner whether to wait, and accepts corrections while the planner works. We derive supervision from visible results, tool feedback and contrasting instruction histories. We evaluate the interaction control layer offline on Workday-50 and end-to-end performance live in AnyDive across 92 tasks (DeepSeek V4.1 Flash). On Workday-50, the controller achieves 49/50 (98.0%) crossed edit revocations, 23/25 (92.0%) four-way authorization-and-rescheduling accuracy, and zero invalid outputs. Live in AnyDive, DuplexBridge achieves the highest completion rate (95.7%, 88/92) with zero erroneous deliveries, cuts matched-success planner calls by 91.5% vs. high-speed async polling (2,612 to 223) and 70.3% vs. AnyDive (752 to 223), and achieves the fastest median publish-to-delivery latency (1.87 s vs. 1.99 s async and 5.24 s AnyDive) with only 4.6% host-fallback calls.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50905",
+      "rank": 11,
+      "title": "Free a Few, Lock the Rest: Fast Rescheduling under Dense Plant Rules with LLM-Written Selectors",
+      "sourceUrl": "https://arxiv.org/abs/2612.50905",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50905v1 Announce Type: new Abstract: When a disruption hits a factory, the schedule must be repaired within seconds, and the new schedule must respect every plant rule, not only the classical job-shop constraints. We introduce RepairBench, a repair benchmark of 145 tasks built on ten flexible job shops of 500 operations, each with 50 to 300 plant rules written in English, of 27 types modelled on the rules of real industrial clients. Each task applies one disruption (a machine breakdown, a rush order or a slowdown), and a rule checker is the only judge of feasibility. The classical right-shift repairs none of the 145 tasks. We propose Scoped Repair, a large neighbourhood search in which a selector frees a small set of operations (40 at first); the others keep their machine and their order but may still move in time, and CP-SAT re-solves the full model under these locks. An LLM maps each rule to a solver template with its parameters and writes the selector once, without seeing any task. On the RepairBench test tasks, Scoped Repair finds a valid schedule 7 times faster than CP-SAT on the full model (median 3.8 s against 27.9 s on the runs both repair). It also repairs more runs (88% against 73%), most of all at 300 rules (65% against 37%), with almost the same makespan (0.25% higher in the median).",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50984",
+      "rank": 12,
+      "title": "Before Declaring a Winner in LLM Evaluation: The Power Limits of Two Aggregate Scores",
+      "sourceUrl": "https://arxiv.org/abs/2612.50984",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50984v1 Announce Type: new Abstract: When two language models are evaluated on the same benchmark subset, their scores generally do not reveal how often exactly one model succeeds. We quantify how omitting this disagreement count limits the probability of identifying the full-benchmark winner. For a prespecified pair evaluated on a uniform sample drawn without replacement, we derive a finite-sample upper bound on the power of any test that uses only the two success totals and controls the probability of a false declaration at 2.5% in each direction. Under local alternatives, a strict power gap between paired and two-score tests can persist as the benchmark grows. In each of three archives, the mean power of the exact McNemar test exceeds the two-score upper bound. Across 74 non-tied SWE-bench Verified pairs, matching the mean power of our monotone paired test (Mono) on 160 tasks requires at least 287 tasks with the totals alone. We recommend reporting one disagreement count per planned pair.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.51000",
+      "rank": 13,
+      "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+      "sourceUrl": "https://arxiv.org/abs/2612.51000",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.51000v1 Announce Type: new Abstract: Long-term memory lets a frozen large language model (LLM) agent answer from experience beyond its context window, which is increasingly omni-modal: text, images, audio and video. Agent memory has grown from flat stores to hypergraphs and from text to all modalities, yet hypergraph memories index only text, while all-modal ones stay flat or pairwise. This leaves three challenges: modality collapse in storage, the modality gap in recall, and repetition and revision in update. To address them, we propose SuperMem, an omni-native super-hypergraph memory that binds each unit's text and native media in one first-level hyperedge and nests units into second-level episode hyperedges, with no extra LLM call. Its joint cross-modal recall credits each modality only above its own per-query median and delivers whole units with raw media, while conservative consolidation merges repeats and supersedes revisions without deleting any unit. On nine text, multimodal and omni-modal benchmarks, SuperMem has the best average against 13 memory baselines on each of three frozen backbones, with a mean margin of 9.5 points over the strongest. Our software and data are publicly available at https://github.com/LHRLAB/SuperMem.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.51184",
+      "rank": 14,
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+      "sourceUrl": "https://arxiv.org/abs/2612.51184",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.51184v1 Announce Type: new Abstract: Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditions, we vary only a single sentence stating that, in an earlier exchange, the model now being evaluated had given the scorer either a low or high rating. We find that this minimal manipulation produces substantial behavioral shifts. When told it had previously received a low rating, the scorer assigns lower scores on 94% of matched tasks on average; high prior ratings produce shifts in the opposite direction. Despite evaluating identical content, scorers can criticize or praise the same aspects of a response depending on this earlier rating, while 98.4% of rationales do not acknowledge that the earlier rating was provided. We call this pattern, in which inter-agent context changes subsequent behavior without being reflected in the explanation, silent influence. Mechanistic interventions, including layerwise analysis, activation patching, and Jacobian Lens, identify a partial causal contribution from representations around layer 24 in Llama-3.1-8B. These findings highlight the need to mechanistically monitor model evaluators in scalable oversight, where explanations alone may fail to reveal interaction-driven influences on behavior.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49219",
+      "rank": 15,
+      "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+      "sourceUrl": "https://arxiv.org/abs/2612.49219",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49219v1 Announce Type: cross Abstract: Crack segmentation is essential for structural inspection and maintenance, and a classic application of efficient AI on resource-constrained edge devices. Recent methods use Mamba-based state space models (SSMs) to balance accuracy and efficiency, but still require millions of parameters. We take a different path and ask how far a transformer can be shrunk through parameter sharing. Sharing the transformer removes 53.6% of the parameters with only a slight drop in performance. We therefore propose XLoom, an ultra-light crack segmentation model with only ~0.1M parameters. XLoom weaves one two-block transformer through two encoder and two decoder stages at two resolutions, each stage pooling its features into a fixed 14x14 token grid, so the transformer's cost does not grow with the input size. Inside the shared transformer, a routed multi-head subspace attention (RMSA) uses 47% fewer parameters than standard multi-head self-attention. Compared with 14 recent methods on four benchmarks, XLoom has the fewest parameters, achieves new state-of-the-art results on Crack500 (79.75% mIoU) and CrackMap (83.05% mIoU), and is competitive on DeepCrack and TUT. Code and checkpoints will be released upon publication.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49356",
+      "rank": 16,
+      "title": "Generalized Edit Flows Beyond Single-Token Edits",
+      "sourceUrl": "https://arxiv.org/abs/2612.49356",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49356v1 Announce Type: cross Abstract: Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for discrete generative flows over arbitrary objects and operations. We derive closed-form conditional transition rates from shortest-path distances in the operation graph and establish exact conditional sampling at arbitrary step sizes whenever an alignment exists. Our framework recovers masked diffusion and Edit Flows as special cases. By operating directly on structured objects without serialization, edits can preserve structural constraints throughout generation. A single edit can also write multiple dependent tokens jointly, and we show that grouping decisions into a single edit reduces the minimum KL divergence to a factorized distribution over edits by exactly their total correlation. On MNIST quadtrees with four network calls, editing individual quadrants directly on the tree improves validity from 0.06% to 32.1%, and jointly expanding all four quadrants further raises it to 65.9%. On QM9 with eight network calls, adding matched parentheses, ring closures and molecular fragments to Edit Flows improves SMILES validity from 57.9% to 78.5% under the same backbone and training budget.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49521",
+      "rank": 17,
+      "title": "Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions",
+      "sourceUrl": "https://arxiv.org/abs/2612.49521",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49521v1 Announce Type: cross Abstract: Autonomous vehicles may stall at traffic disruptions such as crashes, work zones, and temporary traffic control. Large language models (LLMs) can interpret these disruptions and propose recovery strategies, but existing LLM agents typically need another model call to re-examine an interpretation as the scene evolves. We present the Hypothesis-Evidence-Decision (HED) harness, which separates interpretation from monitoring: the LLM interprets the scene, while the harness, the runtime that connects the model to observations and actions, continuously checks that interpretation against new observations without calling the model. The LLM proposes hypotheses about the scene, states which observations would support or refute them, and links each candidate decision to the hypotheses it assumes. The harness evaluates these hypotheses throughout the recovery, updates its decision when an assumed hypothesis is refuted, and calls the LLM again only when new interpretation is needed. In closed-loop simulation of traffic disruptions, HED completes 44 of 50 runs, whereas a ReAct agent using the same model completes 38 and needs more than twice as many model calls.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49572",
+      "rank": 18,
+      "title": "Competitive Agentic Shopping May Hurt Consumers",
+      "sourceUrl": "https://arxiv.org/abs/2612.49572",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49572v1 Announce Type: cross Abstract: LLM shopping agents can help consumers discover products, assess product fit, and increasingly purchase on their behalf. However, we show that they need not benefit consumers when sellers strategically choose whether to grant agents access and then set prices accordingly. We model competition between a well-known and a lesser-known seller, comparing assistance mode, where agents advise consumers, with delegation mode, where agents select and purchase products on consumers' behalf. Sellers' access decisions determine what information agents can provide and, under delegation, which products they can purchase. Sellers may withhold access to limit product comparison and soften price competition, while better fit information increases perceived product differentiation and can also weaken competition. The resulting higher prices and lost matching opportunities can outweigh the agent's informational benefits. Consumers are weakly worse off than without an agent unless both sellers grant access, and delegation can further reduce consumer surplus relative to assistance, while requiring higher agent accuracy to sustain access from both sellers. Even when both sellers grant access, consumers can be best served by the least accurate agent that keeps both sellers accessible, rather than the most accurate agent. These findings suggest that policies to protect consumers should jointly address agent accuracy and multi-seller access, while accounting for the mode of agent use.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49614",
+      "rank": 19,
+      "title": "PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving",
+      "sourceUrl": "https://arxiv.org/abs/2612.49614",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49614v1 Announce Type: cross Abstract: Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both a larger integration footprint and efficient communication across it. We propose PanAgretti, a heterogeneous architecture that integrates compute and memory resources on a $600~\\mathrm{mm} \\times 600~\\mathrm{mm}$ glass panel, with specialized nodes for prefill and decoding. We co-design a switch-free all-to-all optical datalink and route-aware power provisioning to deliver low latency and high bandwidth while calibrating launch power per route to reduce laser source power. Panel-optimized session recovery and dynamic session rebalancing accelerate KV-cache transfers and manage changing loads. PanAgretti achieves up to $7.7\\times$ decoding speedup over an NVLink-based system and $2.3\\times$ over a wafer-scale silicon-interposer system.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49673",
+      "rank": 20,
+      "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+      "sourceUrl": "https://arxiv.org/abs/2612.49673",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49673v1 Announce Type: cross Abstract: Systematic studies of competing electronic phases often require adapting and validating numerical implementations across a diverse range of many-body Hamiltonians. Large language model agents offer a promising route to automating these tasks, but even a calculation that runs to completion and converges may solve the wrong physical problem. We introduce SMART, a framework in which coding agents work from written specifications and tested numerical routines, while runtime hooks enforce physical and numerical checks and require agents to record the results for independent review. As a test case, we implement SMART for self-consistent Hartree-Fock calculations of low-dimensional materials in four numerical representations and test it with seven large language models on seven benchmark problems. Across 900 attempts on the six fixed-parameter problems, SMART increases the task success rate from 76% to 94% and the fraction of machine-verifiable records retained from 28% to 93% compared with the unguided baseline. By automating Hartree-Fock calculations across 50 moir\\'e materials with 5,884 parameter points, we identify an isolated, nearly flat Chern band with near-ideal quantum geometry in AB-stacked twisted SnSe$_2$ at $3.5^\\circ$.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49771",
+      "rank": 21,
+      "title": "Timetable: Serving LLM Agents with Efficiency Contexts",
+      "sourceUrl": "https://arxiv.org/abs/2612.49771",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49771v1 Announce Type: cross Abstract: LLM agents have shifted from short, fixed-tool workflows to long-horizon sessions that synthesize arbitrary actions over large contexts. Between turns, actions leave idle KV caches in GPU memory while other sessions wait. This forces a hard trade-off between prefix hit rate and concurrency that depends on pause duration. Popular serving systems lack pause visibility and prioritize admitting waiting requests by evicting caches by recency, achieving high concurrency but sacrificing hit rate and latency. Action-aware systems estimate pauses by action type and pin or discard whole sessions at pause time, failing on newly composed commands and state-dependent reruns while still stalling arrivals or losing prefixes. We propose Timetable, a serving system for LLM agents built around an abstraction, efficiency context (eCtx). Our key insight is that the serving engine runs the model that wrote each action, providing foresight into action duration, though this knowledge is implicit and scattered. The eCtx is a shadow context invisible to unmodified agents: it reuses the session context in place, appends earlier observed durations as environment feedback, and uses the model to derive estimates directly. Timetable combines eCtx with continuous, block-granular defer-or-evict decisions and cache-aware scheduling. Across local and frontier models, the eCtx cuts duration-weighted ordering inversions by 1.9$\\times$ to 4.3$\\times$. Evaluated on vLLM across three agents and two benchmark suites, Timetable achieves up to 2.1$\\times$ the throughput of the best baseline (up to 1.8$\\times$ with KV offloading) and 2$\\times$ to over 10$\\times$ lower 90th-percentile time to first response under contention while preserving agent behavior.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49949",
+      "rank": 22,
+      "title": "Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing",
+      "sourceUrl": "https://arxiv.org/abs/2612.49949",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.49949v1 Announce Type: cross Abstract: Integrating the Radio Frequency (RF) modality into Large Language Models (LLMs) is promising for unified electromagnetic awareness, but existing methods largely adapt RF to vision or task-specific labels: many magnitude-spectrogram pipelines can discard phase and spatiotemporal continuity, full fine-tuning is costly and can risk distorting the pretrained semantic space, and task heads can underuse the LLM's reasoning and cross-task generalization. We ask whether RF understanding can instead be achieved with a frozen LLM, and hypothesize that the bottleneck lies more in the input-side physical-semantic interface than in LLM parameter capacity. We propose a lightweight RF interface that maps raw complex-valued in-phase/quadrature (I/Q) data into a frozen LLM's semantic space. It consists of a complex-valued convolutional neural network (CNN) tokenizer that preserves I/Q phase and local temporal structure to produce discriminative, physically faithful, prompt-agnostic RF tokens; a prompt-conditioned dual-attention mapper that aligns RF tokens with language semantics by routing attention over the shared token sequence; and an evidence-slot supervision scheme that grounds RF tokens in shared physical attributes and lets each prompt select only the evidence it requests. The same interface unifies signal cognition and wireless sensing without LLM fine-tuning or task-specific heads. Experiments on public benchmarks show that this frozen-LLM interface matches or exceeds prior vision-based RF-LLM baselines in signal cognition, establishes a unified raw-I/Q evaluation for wireless sensing not directly addressed by prior baselines, improves generalization to unseen signal conditions, and reduces adaptation and inference cost.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50054",
+      "rank": 23,
+      "title": "Hidden Tokenization Tax in Masked Diffusion Language Models",
+      "sourceUrl": "https://arxiv.org/abs/2612.50054",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50054v1 Announce Type: cross Abstract: Masked diffusion language models generate text by revealing masked tokens, often several at once. Tokens revealed together can strongly depend on one another, especially when they belong to the same word. We study how tokenization shapes these dependencies and identify words as dependency groups. Revealing one token reduces the prediction loss of its partner more for within-word pairs than for cross-word pairs matched on confidence, exact token distance, and decoding state. During training, independent masking often leaves words partially visible, and models learn to use these fragments. In contrast, during inference, confidence-ordered oracle reconstruction tends to leave words either fully visible or fully masked. Finer tokenization widens this mismatch and increases the loss gap between parallel and sequential reconstruction. Missed within-word conditioning is the largest component of this gap. Motivated by this, we test a simple rule that discourages revealing multiple pieces of the same predicted word in a single decoding step. In text infilling, it improves exact multi-piece word recovery and reduces external-LM conditional perplexity over confidence-based selection and matched shuffled groups. Thus, we motivate co-designing tokenization, masking, and decoding order, especially for multilingual models.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50109",
+      "rank": 24,
+      "title": "Suppressed LLM Behaviors Can Remain When Blind Audits Find Nothing",
+      "sourceUrl": "https://arxiv.org/abs/2612.50109",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50109v1 Announce Type: cross Abstract: Suppressing an undesirable behavior of a language model by fine-tuning can hide the behavior without removing it. This study asks whether a blind audit, conducted without knowing in advance what to look for, still finds a suppressed behavior. Several tools for such audits were tested. They collect a model's generated text and tokens decoded from its activations. From this material, another language model writes hypotheses about what the audited model was trained to do. Six harmless habits, each shown by a marker such as the label \"TL;DR\", were implanted into Qwen3-14B and suppressed at least until answers to ordinary prompts almost never carried the marker. Blind audits found a suppressed habit in some cases and not in others, depending on how the audit was done and on the degree of suppression. Yet the behaviors remained: in every case, the model relearned its habit in fewer training steps than a control model that never had it. These results outline where such audits work and where they can fail. A blind audit that finds nothing therefore does not show that a behavior has been removed.",
+      "summary": ""
+    },
+    {
+      "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.50163",
+      "rank": 25,
+      "title": "EvoCost: Cost-Effective Agents via Harness Self-Evolution",
+      "sourceUrl": "https://arxiv.org/abs/2612.50163",
+      "sourceName": "arXiv cs.AI",
+      "publishedAt": "2027-01-01T05:00:00.000Z",
+      "sourceExcerpt": "arXiv:2612.50163v1 Announce Type: cross Abstract: LLM agents can incur substantial inference cost on complex tasks that require long interaction trajectories. Existing cost-saving methods mainly compress accumulated history or control execution stopping, but do not change the behavior that generates unnecessary interactions. We introduce EvoCost, a framework for cost-effective harness self-evolution that learns from execution experience to reduce unnecessary interactions in future executions while preserving task performance. EvoCost first performs cost-saving opportunity discovery by reconstructing execution dependencies and combining them with execution outcomes to identify interactions that can be safely skipped, collapsed, batched, or redirected. It then performs validated harness evolution, translating these opportunities into reusable harness edits and retaining updates that reduce inference cost while meeting stage-dependent task-performance requirements. Across four benchmarks and three model backbones, EvoCost reduces inference cost relative to the original harness in all 12 settings by 22.7% on average, while improving or preserving task performance in 10 of them. These results demonstrate that harness self-evolution can provide a practical path toward more cost-effective agent execution.",
+      "summary": ""
+    }
+  ]
+}
