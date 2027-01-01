@@ -2861,8 +2861,8 @@
         "sourceUrl": "https://arxiv.org/abs/2612.39937",
         "sourceName": "arXiv cs.AI",
         "publishedAt": "2026-12-25T05:00:00.000Z",
-        "sourceExcerpt": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment. Each method is assigned to the stage it implements and compared while the other stages stay fixed. To our knowledge, PARF is the first framework that assigns existing methods to stages and tests them end to end, from policy to judgment. We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. The single-turn strategy TAP reaches 85-88% ASR on every target and exceeds the three multi-turn strategies on each, while the ASR of Petri varies 18x across targets, so a method ranking measured on one target does not transfer. The four strategies succeed on overlapping sets of prompts: on Claude Sonnet 4.6, TAP alone succeeds on 86.5% of the prompt-objective pairs and the four strategies together on 91.1%. A manual review of 600 responses shows 84.5% agreement between humans and the cross-evaluator that scores all attacks, with lower agreement for multi-turn strategies. Correcting ASR for cross-evaluator errors leaves the rankings unchanged.",
-        "summary": "**What happened:** The authors introduced the Policy‑driven Automated Red‑teaming Framework (PARF), a systematic approach that breaks red‑team testing into four distinct stages—objective generation, prompt generation, attack construction, and response assessment. Each existing method can be mapped to one of these stages, enabling clear comparisons.\n\n**Why it matters:** By covering the entire pipeline from safety policy to attack evaluation, PARF eliminates gaps that have made safety testing fragmented and hard to benchmark. This unified view helps researchers identify weaknesses, improve defenses, and accelerate trustworthy LLM deployment.\n\n**Key stats:**\n- Four defined stages of automated red‑teaming.\n- Provides a common taxonomy for evaluating and comparing safety‑testing methods.\n- Aims to standardize reporting across the field, facilitating reproducibility.\n\n**Source:** https://arxiv.org/abs/2612.39937"
+        "sourceExcerpt": "",
+        "summary": ""
       },
       "selectedAt": "2026-12-25T18:22:26.441Z",
       "platforms": {
@@ -2870,87 +2870,10 @@
           "accountId": "6ac27146281ee799a37065e4",
           "status": "published",
           "idempotencyKey": "efc634be-8bff-4209-aa00-79a9f37b810d",
-          "request": {
-            "content": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.39937\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2026-12-25\nAI-generated narration. #AI #AINews #Shorts",
-            "mediaItems": [
-              {
-                "type": "video",
-                "url": "https://media.zernio.com/temp/1798222978397_4681ad117edc888d_2026-12-25.mp4"
-              }
-            ],
-            "platforms": [
-              {
-                "platform": "youtube",
-                "accountId": "6ac27146281ee799a37065e4",
-                "platformSpecificData": {
-                  "title": "Policy-Driven Automated Red-Teaming Framework for",
-                  "visibility": "public",
-                  "madeForKids": false,
-                  "containsSyntheticMedia": true,
-                  "categoryId": "28"
-                }
-              }
-            ],
-            "publishNow": true
-          },
           "firstSubmittedAt": "2026-12-25T18:23:00.438Z",
           "postId": "6b2eb4851e77a22a7c9e42cb",
           "postUrl": "https://www.youtube.com/watch?v=kj3wfSjPEuU"
         }
-      },
-      "script": {
-        "version": 3,
-        "provider": "extractive",
-        "format": "source-fallback",
-        "angle": "capability",
-        "workingTitle": "Policy-Driven Automated Red-Teaming Framework for",
-        "availability": "unknown",
-        "hookStyle": "question",
-        "sentences": [
-          {
-            "text": "Would you use Policy-Driven Automated Red-Teaming Framework?",
-            "evidenceQuote": "We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment.",
-            "role": "hook",
-            "visual": "example",
-            "displayText": "Would you use Policy-Driven Automated Red-Teaming Framework?"
-          },
-          {
-            "text": "arXiv cs.AI says it compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models.",
-            "evidenceQuote": "We compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models.",
-            "role": "breakthrough",
-            "visual": "example",
-            "displayText": "ArXiv cs.AI says it compare seven generation configurations"
-          },
-          {
-            "text": "arXiv cs.AI says it measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately.",
-            "evidenceQuote": "We measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Target-side tokens separately"
-          },
-          {
-            "text": "Starting from objectives instead of the policy gives a more diverse prompt pool.",
-            "evidenceQuote": "Starting from objectives instead of the policy gives a more diverse prompt pool.",
-            "role": "breakthrough",
-            "visual": "process",
-            "displayText": "Starting from objectives instead of the policy gives"
-          },
-          {
-            "text": "This source excerpt does not confirm public access.",
-            "evidenceQuote": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare.",
-            "role": "impact",
-            "visual": "highlight",
-            "displayText": "does not confirm public access"
-          },
-          {
-            "text": "Would you try Policy-Driven Automated Red-Teaming Framework, or wait for more proof?",
-            "evidenceQuote": "We introduce the Policy-driven Automated Red-teaming Framework (PARF), which defines automated red-teaming in four stages: objective generation, prompt generation, attack construction, and response assessment.",
-            "role": "engagement",
-            "visual": "highlight",
-            "displayText": "Would you try Policy-Driven Automated Red-Teaming Framework"
-          }
-        ],
-        "narration": "Would you use Policy-Driven Automated Red-Teaming Framework? arXiv cs.AI says it compare seven generation configurations and four interaction strategies (one single-turn and three multi-turn) on five safety policies and three target models. arXiv cs.AI says it measure attack success rate (ASR), prompt diversity, and attacker-side token cost, and report target-side tokens separately. Starting from objectives instead of the policy gives a more diverse prompt pool. This source excerpt does not confirm public access. Would you try Policy-Driven Automated Red-Teaming Framework, or wait for more proof?"
       },
       "presentation": {
         "title": "Policy-Driven Automated Red-Teaming Framework for",
@@ -3319,6 +3242,90 @@
         "publicUrl": "https://media.zernio.com/temp/1798745649499_a4ac0fa4b523689c_2026-12-31.mp4",
         "videoSha256": "4a6c35d66dbece767b6b0e68222c1c2e77405da0a5209ad3ac5bc1c938984429",
         "uploadedAt": "2026-12-31T19:34:10.888Z"
+      }
+    },
+    "2027-01-01": {
+      "story": {
+        "id": "arxiv-csai-https%3A%2F%2Farxiv.org%2Fabs%2F2612.49335",
+        "rank": 1,
+        "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+        "sourceUrl": "https://arxiv.org/abs/2612.49335",
+        "sourceName": "arXiv cs.AI",
+        "publishedAt": "2027-01-01T05:00:00.000Z",
+        "sourceExcerpt": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+        "summary": "**What happened:** Researchers unveiled Assayer, an agent‑compiler that runs six‑layer optimization passes—from control flow to model weights—and only ships builds after passing a statistical release gate on fresh held‑out scenarios.\n\n**Why it matters:** Edge deployments suffer silent errors (e.g., unintended writes or misrouted outputs) that standard metrics miss. By enforcing a rigorous release test, Assayer aims to preserve functional correctness while still squeezing performance.\n\n**Key stats:** • Six compilation layers target control flow, prompts, weights, reasoning, model, and decoder.\n• Release gate uses a fresh held‑out scenario set to filter out regressions.\n• Designed for tool‑using LLM agents on resource‑constrained devices.\n\n**Source:** https://arxiv.org/abs/2612.49335"
+      },
+      "selectedAt": "2027-01-01T19:29:54.088Z",
+      "platforms": {
+        "youtube": {
+          "accountId": "6ac27146281ee799a37065e4",
+          "status": "prepared",
+          "idempotencyKey": "3ca5bf51-d3a1-4c96-af33-a0f922527fb5"
+        }
+      },
+      "script": {
+        "version": 3,
+        "provider": "extractive",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "workingTitle": "Assayer: Aggressive Compilation, Conservative",
+        "availability": "unknown",
+        "hookStyle": "question",
+        "sentences": [
+          {
+            "text": "Would you use Assayer?",
+            "evidenceQuote": "We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit.",
+            "role": "hook",
+            "visual": "example",
+            "displayText": "Would you use Assayer?"
+          },
+          {
+            "text": "arXiv cs.AI says The gate rejected three runs that won on speed and accuracy, and it show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents.",
+            "evidenceQuote": "The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents.",
+            "role": "breakthrough",
+            "visual": "example",
+            "displayText": "That the per-example negative-flip criterion used for regression-free"
+          },
+          {
+            "text": "It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+            "evidenceQuote": "It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type.",
+            "role": "breakthrough",
+            "visual": "process",
+            "displayText": "It also passed a student that solved only"
+          },
+          {
+            "text": "This source excerpt does not confirm public access.",
+            "evidenceQuote": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy.",
+            "role": "impact",
+            "visual": "highlight",
+            "displayText": "does not confirm public access"
+          },
+          {
+            "text": "Would you try Assayer, or wait for more proof?",
+            "evidenceQuote": "We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit.",
+            "role": "engagement",
+            "visual": "highlight",
+            "displayText": "Would you try Assayer"
+          }
+        ],
+        "narration": "Would you use Assayer? arXiv cs.AI says The gate rejected three runs that won on speed and accuracy, and it show that the per-example negative-flip criterion used for regression-free model updates cannot pass stochastic agents. It also passed a student that solved only 21% of three request types it never saw in training, so gates for specialized agents must be stratified by request type. This source excerpt does not confirm public access. Would you try Assayer, or wait for more proof?"
+      },
+      "presentation": {
+        "title": "Assayer: Aggressive Compilation, Conservative",
+        "format": "source-fallback",
+        "angle": "workflow",
+        "hookStyle": "question",
+        "availability": "unknown",
+        "duration": 36.55,
+        "wordCount": 81,
+        "scriptVersion": 3
+      },
+      "selectionReason": "A source-backed, measurable change in time, cost, or capability.",
+      "contentHash": "d5cc08f36a3371eeb4b03273dbc9e46e10a25be450b5832123bc80420ad4a026",
+      "media": {
+        "publicUrl": "https://media.zernio.com/temp/1798831829817_ea05364919a9f221_2027-01-01.mp4",
+        "videoSha256": "8abc6e09561e8653143a32dac37ee1bcbe00c6f473ff71925f286fc40b6dfff9",
+        "uploadedAt": "2027-01-01T19:30:30.894Z"
       }
     }
   }
