@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "issueDate": "2027-01-01",
+  "issueUrl": "https://the-gradient-ai-newsletter-lake.vercel.app/archive/2027-01-01",
+  "content": "Today's AI briefing from The Gradient | 2027-01-01\n\n1. Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices\nResearchers unveiled Assayer, an agent‑compiler that runs six‑layer optimization passes—from control flow to model weights—and only ships builds after passing a statistical release gate on fresh held‑out scenarios.\n\n2. Discovering Covert Group-Conditional Behavior in LLMs\nResearchers introduced a pipeline that leverages helper LLMs to compare the behavioral distributions of a target LLM across different user groups. By systematically prompting the model, the system spots subtle, group‑conditional changes introduced through fine‑tuning or prompting.\n\n3. Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction\nResearchers introduced AlignKG, an ontology‑guided system that extracts, canonicalizes, aligns, and completes knowledge graphs from both scholarly articles and practitioner reports, demonstrated on the marketing domain.\n\nRead the full briefing and original sources:\nhttps://the-gradient-ai-newsletter-lake.vercel.app/archive/2027-01-01\n\n#AI #ArtificialIntelligence #TheGradient",
+  "contentHash": "4fdf38031490d6c8cae97d13e06d1651c9be0103eb2934bb7f7f3776dbac6c8a",
+  "accountId": "6ac5a561b3c21905c0edcfba",
+  "organizationUrn": "urn:li:organization:136824048",
+  "idempotencyKey": "02fed5eb-482c-4957-b64e-1fd95c08f1b1",
+  "status": "submitting",
+  "firstSubmittedAt": "2027-01-01T19:26:41.268Z"
+}
