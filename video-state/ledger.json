@@ -3259,7 +3259,7 @@
       "platforms": {
         "youtube": {
           "accountId": "6ac27146281ee799a37065e4",
-          "status": "submitting",
+          "status": "published",
           "idempotencyKey": "3ca5bf51-d3a1-4c96-af33-a0f922527fb5",
           "request": {
             "content": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices\n\nSource: arXiv cs.AI\nhttps://arxiv.org/abs/2612.49335\n\nThe Gradient: https://the-gradient-ai-newsletter-lake.vercel.app/archive/2027-01-01\nAI-generated narration. #AI #AINews #Shorts",
@@ -3284,7 +3284,9 @@
             ],
             "publishNow": true
           },
-          "firstSubmittedAt": "2027-01-01T19:30:32.349Z"
+          "firstSubmittedAt": "2027-01-01T19:30:32.349Z",
+          "postId": "6b37fed9c5bd8d7b4344ff1a",
+          "postUrl": "https://www.youtube.com/watch?v=KqRm4vGNepw"
         }
       },
       "script": {
